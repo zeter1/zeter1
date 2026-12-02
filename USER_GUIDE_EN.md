@@ -28,7 +28,7 @@ Release status varies by project: builds may be regular releases or marked **Pre
 
 | Task | Application and instructions | Download |
 |---|---|---|
-| Record the screen and audio, take screenshots | [Screen Recorder Pro](https://github.com/zeter1/Screen-Recorder-Pro/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/Screen-Recorder-Pro/releases) |
+| Record the screen and audio, take screenshots | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/zeter-screen-recorder/releases) |
 | Dictate text into Windows applications | [VoiceFlow](https://github.com/zeter1/VoiceFlow/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/VoiceFlow/releases) |
 | Translate and voice over videos | [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/Video-Translator-Pro/releases) |
 | Download videos or extract MP3 audio | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/README_EN.md#quick-start) | [Builds](https://github.com/zeter1/ZeTer-Video-Downloader/releases) |
@@ -52,9 +52,9 @@ A ready-made build may differ from the current source revision. FFmpeg, speech m
 
 ### Verifying a downloaded file
 
-Screen Recorder Pro provides an EXE and a checksum file, so it can be used as an example:
+ZeTer Screen Recorder provides an EXE and a checksum file, so it can be used as an example:
 
-1. Download `Screen-Recorder-Pro.exe` and `Screen-Recorder-Pro.sha256.txt` from **the same release** in [Releases](https://github.com/zeter1/Screen-Recorder-Pro/releases).
+1. Download `Screen-Recorder-Pro.exe` and `Screen-Recorder-Pro.sha256.txt` from **the same release** in [Releases](https://github.com/zeter1/zeter-screen-recorder/releases).
 2. Open PowerShell in the folder containing these files and run:
 
 ```powershell

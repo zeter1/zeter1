@@ -54,7 +54,7 @@ This page maps the projects and engineering decisions available for code review.
 
 ## Python Development
 
-### [Screen Recorder Pro](https://github.com/zeter1/Screen-Recorder-Pro)
+### [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder)
 
 **What it is:** a Windows application for screen, system-audio, microphone, and screenshot capture.
 
@@ -147,7 +147,7 @@ This page maps the projects and engineering decisions available for code review.
 If time is limited:
 1. **ZeTer Photo Editor** — deep browser-side engineering.
 2. **ZAP ZONE** — WebGL, modular JavaScript, and AI.
-3. **Screen Recorder Pro** — Python/Windows/multimedia and recovery.
+3. **ZeTer Screen Recorder** — Python/Windows/multimedia and recovery.
 4. **BSOD Investigator** — diagnostics and evidence handling.
 5. **VoiceFlow** — local AI.
 6. **BizPilot** — local-first web architecture.

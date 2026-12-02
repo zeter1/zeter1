@@ -19,4 +19,4 @@ This page helps prepare a reproducible contribution to a public repository liste
 3. In your PR, explain **problem → change → how to verify → limitations**, link the issue, and include a redacted screenshot if useful.
 4. Never bypass CI to obtain a green badge; a successful run for another commit does not validate yours.
 
-**Start here:** [BizPilot](https://github.com/zeter1/BizPilot) · [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) · [Screen Recorder Pro](https://github.com/zeter1/Screen-Recorder-Pro). For using the applications, see the [user guide](USER_GUIDE_EN.md); for reporting a problem, see [support](SUPPORT_EN.md).
+**Start here:** [BizPilot](https://github.com/zeter1/BizPilot) · [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) · [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder). For using the applications, see the [user guide](USER_GUIDE_EN.md); for reporting a problem, see [support](SUPPORT_EN.md).

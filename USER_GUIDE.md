@@ -28,7 +28,7 @@ BizPilot хранит рабочее состояние в браузере. С�
 
 | Задача | Программа и инструкция | Скачать |
 |---|---|---|
-| Записывать экран, звук и делать скриншоты | [Screen Recorder Pro](https://github.com/zeter1/Screen-Recorder-Pro#readme) | [Сборки](https://github.com/zeter1/Screen-Recorder-Pro/releases) |
+| Записывать экран, звук и делать скриншоты | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder#readme) | [Сборки](https://github.com/zeter1/zeter-screen-recorder/releases) |
 | Надиктовывать текст в Windows-приложения | [VoiceFlow](https://github.com/zeter1/VoiceFlow#readme) | [Сборки](https://github.com/zeter1/VoiceFlow/releases) |
 | Переводить и озвучивать видео | [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro#readme) | [Сборки](https://github.com/zeter1/Video-Translator-Pro/releases) |
 | Скачивать видео и извлекать MP3 | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/README.md#быстрый-старт) | [Сборки](https://github.com/zeter1/ZeTer-Video-Downloader/releases) |
@@ -52,9 +52,9 @@ BizPilot хранит рабочее состояние в браузере. С�
 
 ### Как проверить скачанный файл
 
-Пример для Screen Recorder Pro, у которого опубликованы EXE и контрольная сумма:
+Пример для ZeTer Screen Recorder, у которого опубликованы EXE и контрольная сумма:
 
-1. Скачайте `Screen-Recorder-Pro.exe` и `Screen-Recorder-Pro.sha256.txt` из **одного и того же выпуска** в [Releases](https://github.com/zeter1/Screen-Recorder-Pro/releases).
+1. Скачайте `Screen-Recorder-Pro.exe` и `Screen-Recorder-Pro.sha256.txt` из **одного и того же выпуска** в [Releases](https://github.com/zeter1/zeter-screen-recorder/releases).
 2. Откройте PowerShell в папке с этими файлами и выполните:
 
 ```powershell

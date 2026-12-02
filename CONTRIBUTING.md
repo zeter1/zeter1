@@ -19,4 +19,4 @@
 3. В PR опишите **проблему → изменение → как проверить → ограничения**, приложите ссылку на issue и, если нужно, безопасный скриншот.
 4. Не обходите проверки CI ради зелёного статуса. Зелёный CI на другом commit не проверяет ваш патч.
 
-**Быстрые маршруты:** [BizPilot](https://github.com/zeter1/BizPilot) · [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) · [Screen Recorder Pro](https://github.com/zeter1/Screen-Recorder-Pro). Для обычного использования программ начните с [пользовательского руководства](USER_GUIDE.md); для сообщений о неполадках — с [инструкции поддержки](SUPPORT.md).
+**Быстрые маршруты:** [BizPilot](https://github.com/zeter1/BizPilot) · [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) · [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder). Для обычного использования программ начните с [пользовательского руководства](USER_GUIDE.md); для сообщений о неполадках — с [инструкции поддержки](SUPPORT.md).

@@ -117,7 +117,7 @@ Include browser, GPU/WebGL environment, quality mode, approximate FPS, race stag
 
 Include browser, GPU/WebGL environment, graphics quality, weapon/perks/enemy type, and exact action sequence. For performance problems, approximate FPS and the number of active enemies/objects are useful.
 
-### Screen Recorder Pro
+### ZeTer Screen Recorder
 
 Useful details include capture/encoding settings, audio devices, FFmpeg context, timing information, and GPU/monitor information.
 

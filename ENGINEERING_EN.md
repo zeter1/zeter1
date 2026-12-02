@@ -12,7 +12,7 @@ Complex projects preserve the operation stage, inputs, traceback or error code, 
 
 Examples:
 - **BSOD Investigator** combines crash dumps, WinDbg/CDB, Event Log data, driver metadata, and failure history.
-- **Screen Recorder Pro** separates FFmpeg commands, timing, audio devices, capture smoothness, and process lifecycle.
+- **ZeTer Screen Recorder** separates FFmpeg commands, timing, audio devices, capture smoothness, and process lifecycle.
 - **Vacancy Parser Pro** isolates problems by external source.
 - Browser projects keep runtime/rendering failures visible across UI, game loops, and Web APIs.
 
@@ -80,7 +80,7 @@ This is visible in **ZeTer Photo Editor**, **ZAP ZONE**, **CYBER RACE**, and **F
 As projects grow, code is split when doing so reduces coupling and makes future changes easier.
 
 Examples:
-- **Screen Recorder Pro** separates UI, capture, audio, FFmpeg, process management, and diagnostics.
+- **ZeTer Screen Recorder** separates UI, capture, audio, FFmpeg, process management, and diagnostics.
 - **ZeTer OS** uses a modular JavaScript frontend with a separate Python/native bridge.
 - **ZAP ZONE** separates engine, weapons, player state, combat, entities, progression, and runtime.
 - **CYBER RACE** and **Forest Hunter** now go beyond decomposition: AI/combat state evolution is exposed as dependency-injected simulation, and versioned seeded fixtures replay frame sequences deterministically. Structural validators prevent simulation logic from silently collapsing back into runtime.
@@ -125,6 +125,6 @@ Large projects use architecture docs, code maps, `AGENTS.md`, tests, CI, and dia
 
 **Web:** [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) · [BizPilot](https://github.com/zeter1/BizPilot) · [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) · [CYBER RACE](https://github.com/zeter1/CYBER-RACE) · [Forest Hunter](https://github.com/zeter1/ForestHunter)
 
-**Python / Windows:** [Screen Recorder Pro](https://github.com/zeter1/Screen-Recorder-Pro) · [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) · [VoiceFlow](https://github.com/zeter1/VoiceFlow) · [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) · [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) · [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) · [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) · [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
+**Python / Windows:** [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) · [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) · [VoiceFlow](https://github.com/zeter1/VoiceFlow) · [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) · [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) · [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) · [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) · [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
 
 **Hybrid:** [ZeTer OS](https://github.com/zeter1/ZeTer-OS)

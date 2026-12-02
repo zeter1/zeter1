@@ -58,7 +58,7 @@
 
 ## Python Development
 
-### [Screen Recorder Pro](https://github.com/zeter1/Screen-Recorder-Pro)
+### [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder)
 
 **Что это:** Windows-приложение для записи экрана, системного звука, микрофона и скриншотов.
 
@@ -151,7 +151,7 @@
 Если времени мало:
 1. **ZeTer Photo Editor** — глубокая browser-side инженерия.
 2. **ZAP ZONE** — WebGL, modular JavaScript и AI.
-3. **Screen Recorder Pro** — Python/Windows/multimedia и recovery.
+3. **ZeTer Screen Recorder** — Python/Windows/multimedia и recovery.
 4. **BSOD Investigator** — diagnostics и evidence handling.
 5. **VoiceFlow** — local AI.
 6. **BizPilot** — local-first web architecture.
