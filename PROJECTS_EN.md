@@ -46,6 +46,8 @@ This page maps the projects and engineering decisions available for code review.
 
 ### [Forest Hunter](https://github.com/zeter1/ForestHunter)
 
+[Play online](https://dkoles.com/Games/ForestHunter/index.html)
+
 **What it is:** a browser 3D FPS with hunting, progression, loot, contracts, and AI enemies.
 
 **Engineering focus:** state-based AI, InstancedMesh, object pools, spatial collision grid, and real-time entities. Boar state transitions, stochastic damage rolls, reload/deployable timelines, and hit ordering are now replayable contracts with injected RNG. Seeded fixtures validate 150 AI frames and combat timelines before the headless WebGL integration gate; pointer lock, Web Audio, and real GPU behavior remain separate proof layers.

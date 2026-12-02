@@ -50,6 +50,8 @@
 
 ### [Forest Hunter](https://github.com/zeter1/ForestHunter)
 
+[Играть онлайн](https://dkoles.com/Games/ForestHunter/index.html)
+
 **Что это:** браузерный 3D FPS с охотой, progression, loot, contracts и AI-противниками.
 
 **Инженерный акцент:** state-based AI, InstancedMesh, object pools, spatial collision grid и realtime entities. Boar state transitions, stochastic damage rolls, reload/deployable timelines и hit ordering теперь replayable contracts с injected RNG. Seeded scenario fixture проверяет 150 AI-кадров и combat timelines до headless WebGL integration gate; pointer lock, Web Audio и реальный GPU остаются отдельным proof layer.
