@@ -1,6 +1,6 @@
 **Язык / Language:** [Русский](SUPPORT.md) · **English**
 
-[Profile](README_EN.md) · [Applications](USER_GUIDE_EN.md) · [Technical review](REVIEW_GUIDE_EN.md) · **Support**
+[Profile](README_EN.md) · [Applications](USER_GUIDE_EN.md) · [Technical review](REVIEW_GUIDE_EN.md) · **Support** · [Evidence](docs/EVIDENCE_EN.md)
 
 # Support and bug reports
 

@@ -1,0 +1,16 @@
+name: Validate profile
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: node --check scripts/generate.mjs && node --check scripts/refresh.mjs
+      - run: node scripts/generate.mjs --check
+      - run: python3 scripts/validate.py
+      - run: git diff --check

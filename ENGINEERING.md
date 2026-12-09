@@ -1,6 +1,6 @@
 **Язык / Language:** **Русский** · [English](ENGINEERING_EN.md)
 
-[Профиль](README.md) · [Программы](USER_GUIDE.md) · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md)
+[Профиль](README.md) · [Программы](USER_GUIDE.md) · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Доказательства](docs/EVIDENCE.md)
 
 # Инженерный подход
 

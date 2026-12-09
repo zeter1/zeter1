@@ -1,3 +1,11 @@
+## 2026-12-09 — ZeTer Hybrid Portfolio / Гибридное портфолио
+
+- Двуязычный профиль: веб-разработчик и разработчик ПО, полный каталог публичных проектов, оригинальные скриншоты и проверяемые данные; с адаптивным баннером без декоративного логотипа и дублирующего текстового заголовка. / Bilingual profile: Web & Software Developer, complete public project catalog, original screenshots and verifiable data; theme-aware banner without decorative logos or duplicate text heading.
+- Все разработки представлены в одном вертикальном столбце, без карточек в две колонки. / All projects are shown as full-width vertical sections, without a two-column grid.
+- Постоянные ссылки на Releases, отдельный отчёт версий и CI; все контакты открыты сверху и снизу. / Permanent Releases links, separate versions and CI report; all contacts visible at top and bottom.
+- Единый каталог JSON, генерация SVG и README, проверка и плановое обновление метаданных. / Shared JSON catalog, SVG and README generation, validation and scheduled metadata refresh.
+- Сохранены исходные доказательства, история, руководства и контакты; добавлен стандарт оформления приложений. / Preserved evidence, history, guides and contacts; added repository documentation standard.
+
 ## 2026-12-09 — Инженерное портфолио / Engineering portfolio
 
 - Перестроены русская и английская страницы профиля: профессиональное позиционирование, избранные проекты, инженерные кейсы, карта компетенций и датированный срез CI с привязкой к ревизиям. / Restructured both profile pages around professional positioning, selected projects, engineering case studies, technical expertise and dated, revision-specific CI evidence.

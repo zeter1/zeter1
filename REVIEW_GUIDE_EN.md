@@ -1,6 +1,6 @@
 **Язык / Language:** [Русский](REVIEW_GUIDE.md) · **English**
 
-[Profile](README_EN.md) · [Applications](USER_GUIDE_EN.md) · **Technical review** · [Support](SUPPORT_EN.md)
+[Profile](README_EN.md) · [Applications](USER_GUIDE_EN.md) · **Technical review** · [Support](SUPPORT_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
 
 # Technical portfolio review guide
 

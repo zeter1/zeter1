@@ -1,6 +1,6 @@
 **Язык / Language:** [Русский](CONTRIBUTING.md) · **English**
 
-[Profile](README_EN.md) · [Projects](PROJECTS_EN.md) · [Technical review](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md)
+[Profile](README_EN.md) · [Projects](PROJECTS_EN.md) · [Technical review](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
 
 # Propose a change or bug fix
 

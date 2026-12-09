@@ -1,0 +1,207 @@
+{
+  "categories": {
+    "media": [
+      "Графика и видео",
+      "Graphics & media",
+      "#159d90"
+    ],
+    "speech": [
+      "AI и речь",
+      "AI & speech",
+      "#9b83de"
+    ],
+    "workspace": [
+      "Рабочие приложения",
+      "Productivity",
+      "#6ea8fe"
+    ],
+    "systems": [
+      "Системные инструменты",
+      "System tools",
+      "#9aafc4"
+    ],
+    "games": [
+      "3D и симуляции",
+      "3D & simulation",
+      "#edb36b"
+    ]
+  },
+  "projects": [
+    {
+      "repo": "ZeTer-Photo-Editor",
+      "name": "ZeTer Photo Editor",
+      "category": "media",
+      "stack": "JavaScript · Canvas · ICC · PSD/PSB",
+      "ru": "Графический редактор со слоями, масками и управлением цветом.",
+      "en": "Layered image editor with masks and color management.",
+      "demo": "https://dkoles.com/servisi/PhotoEditor/index.html",
+      "screenshot": null,
+      "evidence": "https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md"
+    },
+    {
+      "repo": "zeter-video-editor",
+      "name": "Zeter Video Editor",
+      "category": "media",
+      "stack": "Rust · Tauri · React · TypeScript · FFmpeg",
+      "ru": "Многодорожечный видеоредактор для Windows; статус и возможности разработки — в репозитории.",
+      "en": "Multitrack video editor for Windows; see the repository for development status and features.",
+      "demo": "",
+      "screenshot": null,
+      "evidence": "https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md"
+    },
+    {
+      "repo": "zeter-screen-recorder",
+      "name": "ZeTer Screen Recorder",
+      "category": "media",
+      "stack": "Python · FFmpeg · WinAPI · NVENC",
+      "ru": "Запись экрана и звука, скриншоты, восстановление захвата.",
+      "en": "Screen and audio recording, screenshots and capture recovery.",
+      "demo": "",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png",
+      "evidence": "https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json"
+    },
+    {
+      "repo": "Video-Translator-Pro",
+      "name": "Video Translator Pro",
+      "category": "speech",
+      "stack": "Python · Whisper · TTS · FFmpeg",
+      "ru": "Перевод и озвучивание видео; Pause Sync, очередь и checkpoints.",
+      "en": "Video translation and dubbing; Pause Sync, queue and checkpoints.",
+      "demo": "",
+      "screenshot": null,
+      "evidence": "https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md"
+    },
+    {
+      "repo": "ZeTer-OS",
+      "name": "ZeTer OS",
+      "category": "workspace",
+      "stack": "JavaScript · Python · pywebview",
+      "ru": "Local-first рабочее пространство с окнами, задачами и файлами.",
+      "en": "Local-first workspace with windows, tasks and files.",
+      "demo": "https://dkoles.com/zeteros/index.html",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg",
+      "evidence": "https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md"
+    },
+    {
+      "repo": "CYBER-RACE",
+      "name": "CYBER RACE",
+      "category": "games",
+      "stack": "JavaScript · Three.js · WebGL",
+      "ru": "3D-гонки, автомобильный бой, AI-соперники и replay.",
+      "en": "3D racing, car combat, AI opponents and replay.",
+      "demo": "https://dkoles.com/Games/cyber-race/index.html",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg",
+      "evidence": "https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md"
+    },
+    {
+      "repo": "VoiceFlow",
+      "name": "VoiceFlow",
+      "category": "speech",
+      "stack": "Python · faster-whisper · Windows API",
+      "ru": "Локальная диктовка и вставка текста в активное окно Windows.",
+      "en": "Local dictation and text insertion into the active Windows field.",
+      "demo": "",
+      "screenshot": null,
+      "evidence": "https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md"
+    },
+    {
+      "repo": "BSOD-Investigator",
+      "name": "BSOD Investigator",
+      "category": "systems",
+      "stack": "Python · WinDbg/CDB · Event Log",
+      "ru": "Расследование сбоев Windows с оценкой уверенности диагностических гипотез.",
+      "en": "Windows crash investigation with confidence-rated diagnostic hypotheses.",
+      "demo": "",
+      "screenshot": null,
+      "evidence": "https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md"
+    },
+    {
+      "repo": "BizPilot",
+      "name": "BizPilot",
+      "category": "workspace",
+      "stack": "JavaScript · localStorage",
+      "ru": "Local-first CRM, заказы, счета и прогноз денежного потока.",
+      "en": "Local-first CRM, orders, invoices and cash-flow forecasting.",
+      "demo": "https://dkoles.com/portfolio/bizpilot/index.html",
+      "screenshot": null,
+      "evidence": "https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js"
+    },
+    {
+      "repo": "ZAP-ZONE",
+      "name": "ZAP ZONE",
+      "category": "games",
+      "stack": "JavaScript · Three.js · WebGL",
+      "ru": "Браузерный командный 3D FPS с AI-ботами.",
+      "en": "Browser-based team 3D FPS with AI bots.",
+      "demo": "https://dkoles.com/Games/ZAP_ZONE/index.html",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg",
+      "evidence": null
+    },
+    {
+      "repo": "ForestHunter",
+      "name": "Forest Hunter",
+      "category": "games",
+      "stack": "JavaScript · Three.js · WebGL",
+      "ru": "3D-игра с контрактами, развитием персонажа и боссом.",
+      "en": "3D game with contracts, progression and a boss.",
+      "demo": "https://dkoles.com/Games/ForestHunter/index.html",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg",
+      "evidence": null
+    },
+    {
+      "repo": "ZeTer-Voice",
+      "name": "ZeTer Voice",
+      "category": "speech",
+      "stack": "Python · Windows SAPI · FFmpeg",
+      "ru": "Озвучивание текстов и экспорт MP3 на Windows.",
+      "en": "Text-to-speech and MP3 export on Windows.",
+      "demo": "",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg",
+      "evidence": null
+    },
+    {
+      "repo": "ZeTer-Video-Downloader",
+      "name": "ZeTer Video Downloader",
+      "category": "media",
+      "stack": "Python · yt-dlp · FFmpeg",
+      "ru": "Очередь загрузки и обработки видео и аудио.",
+      "en": "Queued video and audio downloads and processing.",
+      "demo": "",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg",
+      "evidence": null
+    },
+    {
+      "repo": "ZeTer-Media-Converter",
+      "name": "ZeTer Media Converter",
+      "category": "media",
+      "stack": "Python · Tkinter · FFmpeg",
+      "ru": "Конвертация, объединение и проверка медиарезультатов.",
+      "en": "Media conversion, merging and output verification.",
+      "demo": "",
+      "screenshot": null,
+      "evidence": "https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md"
+    },
+    {
+      "repo": "Windows-PC-Locker",
+      "name": "Windows PC Locker",
+      "category": "systems",
+      "stack": "Python · WinAPI · WTS",
+      "ru": "Блокировка Windows и предотвращение сна во время фоновых задач.",
+      "en": "Windows session locking and sleep prevention during background work.",
+      "demo": "",
+      "screenshot": null,
+      "evidence": null
+    },
+    {
+      "repo": "Vacancy-Parser-Pro",
+      "name": "Vacancy Parser Pro",
+      "category": "workspace",
+      "stack": "Python · Tkinter · Excel",
+      "ru": "Агрегирование вакансий, фильтрация, дедупликация и экспорт.",
+      "en": "Job aggregation, filtering, deduplication and export.",
+      "demo": "",
+      "screenshot": null,
+      "evidence": null
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 **Язык / Language:** [Русский](USER_GUIDE.md) · **English**
 
-[Profile](README_EN.md) · **Applications** · [Technical review](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md)
+[Profile](README_EN.md) · **Applications** · [Technical review](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
 
 # Choose, download, and get started
 
