@@ -1,3 +1,9 @@
+## 2026-12-09 — Инженерное портфолио / Engineering portfolio
+
+- Перестроены русская и английская страницы профиля: профессиональное позиционирование, избранные проекты, инженерные кейсы, карта компетенций и датированный срез CI с привязкой к ревизиям. / Restructured both profile pages around professional positioning, selected projects, engineering case studies, technical expertise and dated, revision-specific CI evidence.
+- Сохранены маршруты для пользователей и технических специалистов, публичные контакты и ссылки на полный каталог; отдельные руководства не изменены. / Preserved user and technical-review routes, public contacts and the full project catalog; standalone guides remain unchanged.
+- Разграничены проверки текущей на дату среза ветки, более ранних коммитов и пропущенных этапов упаковки. / Distinguished snapshot-current branch checks, earlier revisions and skipped packaging stages.
+
 ## 2026-12-09 — Ссылки на тесты ZeTer Screen Recorder / Screen Recorder test links
 
 - Исправлены ссылки на проверки сохранения и восстановления захвата в русских и английских README и руководствах технического обзора: файлы перенесены в `tests/`. / Fixed save-safety and capture-recovery links in both profile READMEs and technical review guides; the files are under `tests/`.
