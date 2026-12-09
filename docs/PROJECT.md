@@ -25,3 +25,5 @@ No program is started when editing this repository. Browser application behavior
 `data/projects.json` is the curated bilingual catalog; `data/metadata.json` is the dated API snapshot. `scripts/generate.mjs` owns README and SVG generation. `scripts/refresh.mjs` fetches public repository metadata, up to 30 releases and 30 same-SHA runs; missing CI is unknown, not failure. A fetch failure leaves the prior snapshot unchanged. Run `node scripts/generate.mjs --check` and `python3 scripts/validate.py`. The scheduled workflow runs only on main and may require repository Actions write permission. No app is deployed by this workflow.
 
 `docs/EVIDENCE.md` and `docs/EVIDENCE_EN.md` preserve the pinned technical cases and historical CI slice; archived profiles are under `docs/archive/`. `docs/BRANDING.md` describes the shared README standard; `data/projects.json` can be consumed by dkoles.com independently, without implying a deployed site change.
+
+`docs/STATUS.md` and `docs/STATUS_EN.md` are generated dated release/CI snapshots. Main portfolio cards use permanent `/releases` and `/actions` links; all contact links are visible twice.

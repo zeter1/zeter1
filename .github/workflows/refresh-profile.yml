@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - run: node scripts/generate.mjs && node scripts/generate.mjs --check && python3 scripts/validate.py && git diff --check
       - run: |
-          git add data/metadata.json README.md README_EN.md assets
+          git add data/metadata.json README.md README_EN.md docs/STATUS.md docs/STATUS_EN.md assets
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

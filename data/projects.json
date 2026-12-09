@@ -43,8 +43,8 @@
       "name": "Zeter Video Editor",
       "category": "media",
       "stack": "Rust · Tauri · React · TypeScript · FFmpeg",
-      "ru": "Многодорожечный видеоредактор; Alpha, публичный релиз пока отсутствует.",
-      "en": "Multitrack video editor; alpha source, no public release yet.",
+      "ru": "Многодорожечный видеоредактор для Windows; статус и возможности разработки — в репозитории.",
+      "en": "Multitrack video editor for Windows; see the repository for development status and features.",
       "demo": "",
       "screenshot": null,
       "evidence": "https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md"

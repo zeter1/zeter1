@@ -12,7 +12,7 @@
 
 1. Product title and language navigation (RU / EN where supported).
 2. One-line purpose; actual screenshot when available. Do not insert new decorative logos.
-3. Primary action: verified web demo or Releases, clearly distinguishing stable and pre-release. No download link for unreleased source.
+3. Primary action: verified web demo or Releases, clearly distinguishing stable and pre-release. Use persistent `/releases` links rather than fixed version tags; do not imply an EXE exists before publication. Keep the full public contacts visible at top and bottom; no collapsed sections.
 4. Quick start, requirements, data handling and limitations.
 5. Features, architecture, tests, release history and support.
 6. Link back to [ZeTer portfolio](https://github.com/zeter1/zeter1) and [dkoles.com](https://dkoles.com/).

@@ -13,13 +13,17 @@
 
 I build websites and web applications, Windows desktop software, multimedia tools and local AI solutions. My focus is architecture, data integrity, system integration and verifiable results.
 
-**[Portfolio & live demos](https://dkoles.com/) · [LinkedIn](https://www.linkedin.com/in/zeter/) · [Telegram](https://t.me/zeter1) · [Email](mailto:zeter11@gmail.com)**
+**Contacts & social profiles**
+
+[Website & portfolio](https://dkoles.com/) · [Email](mailto:zeter11@gmail.com) · [Telegram](https://t.me/zeter1) · [LinkedIn](https://www.linkedin.com/in/zeter/)
+
+[Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram group](https://t.me/zeterchat)
 
 [Find an application](USER_GUIDE_EN.md) · [5/15/30-minute review](REVIEW_GUIDE_EN.md) · [Engineering evidence](docs/EVIDENCE_EN.md) · [Project map](PROJECTS_EN.md)
 
 ## ZeTer ecosystem
 
-Complete public GitHub project catalog: live demos, source and published builds. Actual screenshots are from repositories and pinned to revisions.
+Complete public GitHub project catalog: live demos, source and published builds. Actual screenshots are from repositories and pinned to revisions. Release and download links open the current list of all releases, including pre-releases. If a binary is published, it can be downloaded under Assets.
 
 ### Graphics & media
 
@@ -29,13 +33,13 @@ Complete public GitHub project catalog: live demos, source and published builds.
 <strong><a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a></strong><br>
 Layered image editor with masks and color management.<br><sub>JavaScript · Canvas · ICC · PSD/PSB</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Photo-Editor">Source</a> · <a href="https://dkoles.com/servisi/PhotoEditor/index.html">Live demo</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/ZeTer-Photo-Editor/releases">No published release</a><br><a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48249765946">CI: success · 70c7a1f0</a></sub>
+<a href="https://github.com/zeter1/ZeTer-Photo-Editor/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions">CI</a>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a></strong><br>
-Multitrack video editor; alpha source, no public release yet.<br><sub>Rust · Tauri · React · TypeScript · FFmpeg</sub><br><br>
+Multitrack video editor for Windows; see the repository for development status and features.<br><sub>Rust · Tauri · React · TypeScript · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/zeter-video-editor">Source</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/zeter-video-editor/releases">No published release</a><br><a href="https://github.com/zeter1/zeter-video-editor/actions/runs/47623334632">CI: success · 9d171a06</a></sub>
+<a href="https://github.com/zeter1/zeter-video-editor/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/zeter-video-editor/actions">CI</a>
 </td>
 </tr>
 <tr>
@@ -44,14 +48,14 @@ Multitrack video editor; alpha source, no public release yet.<br><sub>Rust · Ta
 <a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder — screenshot" width="100%"></a><br>
 Screen and audio recording, screenshots and capture recovery.<br><sub>Python · FFmpeg · WinAPI · NVENC</sub><br><br>
 <a href="https://github.com/zeter1/zeter-screen-recorder">Source</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-ff9bcc8">Release build-ff9bcc8</a><br><a href="https://github.com/zeter1/zeter-screen-recorder/actions/runs/47542304287">CI: success · 7371ca3f</a></sub>
+<a href="https://github.com/zeter1/zeter-screen-recorder/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/actions">CI</a>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader — screenshot" width="100%"></a><br>
 Queued video and audio downloads and processing.<br><sub>Python · yt-dlp · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Video-Downloader">Source</a><br>
-<sub><a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-e27ca02">Pre-release build-e27ca02</a><br><a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/47627511942">CI: success · e27ca021</a></sub>
+<a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions">CI</a>
 </td>
 </tr>
 <tr>
@@ -59,7 +63,7 @@ Queued video and audio downloads and processing.<br><sub>Python · yt-dlp · FFm
 <strong><a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a></strong><br>
 Media conversion, merging and output verification.<br><sub>Python · Tkinter · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Media-Converter">Source</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5">Release v3.3.5</a><br><a href="https://github.com/zeter1/ZeTer-Media-Converter/actions">CI: no confirmed run for HEAD</a></sub>
+<a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions">CI</a>
 </td>
 <td width="50%"></td>
 </tr>
@@ -73,13 +77,13 @@ Media conversion, merging and output verification.<br><sub>Python · Tkinter · 
 <strong><a href="https://github.com/zeter1/Video-Translator-Pro">Video Translator Pro</a></strong><br>
 Video translation and dubbing; Pause Sync, queue and checkpoints.<br><sub>Python · Whisper · TTS · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/Video-Translator-Pro">Source</a> · <a href="https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/Video-Translator-Pro/releases/tag/build-8685f7a">Pre-release build-8685f7a</a><br><a href="https://github.com/zeter1/Video-Translator-Pro/actions/runs/43923984586">CI: success · fdcc0461</a></sub>
+<a href="https://github.com/zeter1/Video-Translator-Pro/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/Video-Translator-Pro/actions">CI</a>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/zeter1/VoiceFlow">VoiceFlow</a></strong><br>
 Local dictation and text insertion into the active Windows field.<br><sub>Python · faster-whisper · Windows API</sub><br><br>
 <a href="https://github.com/zeter1/VoiceFlow">Source</a> · <a href="https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/VoiceFlow/releases/tag/build-24e5f12">Pre-release build-24e5f12</a><br><a href="https://github.com/zeter1/VoiceFlow/actions">CI: no confirmed run for HEAD</a></sub>
+<a href="https://github.com/zeter1/VoiceFlow/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/VoiceFlow/actions">CI</a>
 </td>
 </tr>
 <tr>
@@ -88,7 +92,7 @@ Local dictation and text insertion into the active Windows field.<br><sub>Python
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice — screenshot" width="100%"></a><br>
 Text-to-speech and MP3 export on Windows.<br><sub>Python · Windows SAPI · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Voice">Source</a><br>
-<sub><a href="https://github.com/zeter1/ZeTer-Voice/releases/tag/build-cbe5869">Pre-release build-cbe5869</a><br><a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/46158694016">CI: success · cbe58693</a></sub>
+<a href="https://github.com/zeter1/ZeTer-Voice/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZeTer-Voice/actions">CI</a>
 </td>
 <td width="50%"></td>
 </tr>
@@ -103,13 +107,13 @@ Text-to-speech and MP3 export on Windows.<br><sub>Python · Windows SAPI · FFmp
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg" alt="ZeTer OS — screenshot" width="100%"></a><br>
 Local-first workspace with windows, tasks and files.<br><sub>JavaScript · Python · pywebview</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-OS">Source</a> · <a href="https://dkoles.com/zeteros/index.html">Live demo</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/ZeTer-OS/releases/tag/build-716b63a5ad809bf1d6ed575decfc476eff60b49c-43907562979-1">Pre-release build-716b63a5ad809bf1d6ed575decfc476eff60b49c-43907562979-1</a><br><a href="https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499">CI: success · 761e3d29</a></sub>
+<a href="https://github.com/zeter1/ZeTer-OS/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZeTer-OS/actions">CI</a>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/zeter1/BizPilot">BizPilot</a></strong><br>
 Local-first CRM, orders, invoices and cash-flow forecasting.<br><sub>JavaScript · localStorage</sub><br><br>
 <a href="https://github.com/zeter1/BizPilot">Source</a> · <a href="https://dkoles.com/portfolio/bizpilot/index.html">Live demo</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/BizPilot/releases">No published release</a><br><a href="https://github.com/zeter1/BizPilot/actions">CI: no confirmed run for HEAD</a></sub>
+<a href="https://github.com/zeter1/BizPilot/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/BizPilot/actions">CI</a>
 </td>
 </tr>
 <tr>
@@ -117,7 +121,7 @@ Local-first CRM, orders, invoices and cash-flow forecasting.<br><sub>JavaScript 
 <strong><a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a></strong><br>
 Job aggregation, filtering, deduplication and export.<br><sub>Python · Tkinter · Excel</sub><br><br>
 <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Source</a><br>
-<sub><a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases/tag/build-0560f78">Pre-release build-0560f78</a><br><a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions">CI: no confirmed run for HEAD</a></sub>
+<a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions">CI</a>
 </td>
 <td width="50%"></td>
 </tr>
@@ -131,13 +135,13 @@ Job aggregation, filtering, deduplication and export.<br><sub>Python · Tkinter 
 <strong><a href="https://github.com/zeter1/BSOD-Investigator">BSOD Investigator</a></strong><br>
 Windows crash investigation with confidence-rated diagnostic hypotheses.<br><sub>Python · WinDbg/CDB · Event Log</sub><br><br>
 <a href="https://github.com/zeter1/BSOD-Investigator">Source</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/BSOD-Investigator/releases/tag/build-14e9327">Pre-release build-14e9327</a><br><a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/43923713878">CI: success · 1f9f13d8</a></sub>
+<a href="https://github.com/zeter1/BSOD-Investigator/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/BSOD-Investigator/actions">CI</a>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a></strong><br>
 Windows session locking and sleep prevention during background work.<br><sub>Python · WinAPI · WTS</sub><br><br>
 <a href="https://github.com/zeter1/Windows-PC-Locker">Source</a><br>
-<sub><a href="https://github.com/zeter1/Windows-PC-Locker/releases/tag/build-5dc6558">Pre-release build-5dc6558</a><br><a href="https://github.com/zeter1/Windows-PC-Locker/actions">CI: no confirmed run for HEAD</a></sub>
+<a href="https://github.com/zeter1/Windows-PC-Locker/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/Windows-PC-Locker/actions">CI</a>
 </td>
 </tr>
 </table>
@@ -151,14 +155,14 @@ Windows session locking and sleep prevention during background work.<br><sub>Pyt
 <a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE — screenshot" width="100%"></a><br>
 3D racing, car combat, AI opponents and replay.<br><sub>JavaScript · Three.js · WebGL</sub><br><br>
 <a href="https://github.com/zeter1/CYBER-RACE">Source</a> · <a href="https://dkoles.com/Games/cyber-race/index.html">Live demo</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a><br>
-<sub><a href="https://github.com/zeter1/CYBER-RACE/releases">No published release</a><br><a href="https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028">CI: success · 3cd24e2e</a></sub>
+<a href="https://github.com/zeter1/CYBER-RACE/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/CYBER-RACE/actions">CI</a>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE — screenshot" width="100%"></a><br>
 Browser-based team 3D FPS with AI bots.<br><sub>JavaScript · Three.js · WebGL</sub><br><br>
 <a href="https://github.com/zeter1/ZAP-ZONE">Source</a> · <a href="https://dkoles.com/Games/ZAP_ZONE/index.html">Live demo</a><br>
-<sub><a href="https://github.com/zeter1/ZAP-ZONE/releases">No published release</a><br><a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/46891864988">CI: success · 831357ce</a></sub>
+<a href="https://github.com/zeter1/ZAP-ZONE/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZAP-ZONE/actions">CI</a>
 </td>
 </tr>
 <tr>
@@ -167,13 +171,13 @@ Browser-based team 3D FPS with AI bots.<br><sub>JavaScript · Three.js · WebGL<
 <a href="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter — screenshot" width="100%"></a><br>
 3D game with contracts, progression and a boss.<br><sub>JavaScript · Three.js · WebGL</sub><br><br>
 <a href="https://github.com/zeter1/ForestHunter">Source</a> · <a href="https://dkoles.com/Games/ForestHunter/index.html">Live demo</a><br>
-<sub><a href="https://github.com/zeter1/ForestHunter/releases">No published release</a><br><a href="https://github.com/zeter1/ForestHunter/actions/runs/47500923048">CI: success · b45daaac</a></sub>
+<a href="https://github.com/zeter1/ForestHunter/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ForestHunter/actions">CI</a>
 </td>
 <td width="50%"></td>
 </tr>
 </table>
 
-<sub>Snapshot: 2026-12-09. CI refers to the shown SHA and one displayed run, not a guarantee of packaging, hardware behavior or binary provenance. Web deployment may differ.</sub>
+[Project status: versions, releases & CI](docs/STATUS_EN.md) — automatically refreshed report. Always use the project's Releases page for downloads.
 
 ## Engineering in practice
 
@@ -202,9 +206,8 @@ The chart uses repository pushed_at dates, not personal commit counts. Languages
 
 Check release status, requirements and checksums. Do not disable Windows protections to run an unverified build.
 
-<details>
-<summary>Other public profiles and community</summary>
+**Contacts & social profiles**
+
+[Website & portfolio](https://dkoles.com/) · [Email](mailto:zeter11@gmail.com) · [Telegram](https://t.me/zeter1) · [LinkedIn](https://www.linkedin.com/in/zeter/)
 
 [Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram group](https://t.me/zeterchat)
-
-</details>
