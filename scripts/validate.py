@@ -1,16 +1,26 @@
 from pathlib import Path
+from datetime import date, timedelta
 import json, re, xml.etree.ElementTree as ET
 root = Path('.')
 data = json.loads((root / 'data/projects.json').read_text(encoding='utf-8'))
-projects = data['projects']
-assert len({p['repo'] for p in projects}) == len(projects)
+dashboard = json.loads((root / 'data/dashboard.json').read_text(encoding='utf-8'))
+curated = {p['repo'] for p in data['projects']}
+assert len(curated) == len(data['projects'])
+projects = dashboard.get('projectScope', sorted(curated))
+assert projects == sorted(set(projects))
+assert all(re.fullmatch(r'[A-Za-z0-9._-]+', name) for name in projects)
 for path in root.glob('assets/**/*.svg'):
     ET.parse(path)
-for f in ['README.md', 'README_EN.md']:
-    text = (root / f).read_text(encoding='utf-8')
+generated_pages = ['README.md', 'README_EN.md', 'docs/STATUS.md', 'docs/STATUS_EN.md',
+                   'docs/DASHBOARD.md', 'docs/DASHBOARD_EN.md']
+for f in generated_pages:
+    page = root / f
+    text = page.read_text(encoding='utf-8')
     for link in re.findall(r'\]\(([^ )]+)\)', text) + re.findall(r'(?:src|srcset|href)="([^"]+)"', text):
         if '://' not in link and not link.startswith(('mailto:', '#')):
-            assert (root / link.split('#')[0]).is_file(), (f, link)
+            assert (page.parent / link.split('#')[0]).is_file(), (f, link)
+for f in ['README.md', 'README_EN.md']:
+    text = (root / f).read_text(encoding='utf-8')
     assert '<details>' not in text and '/releases/tag/' not in text, f
     lang = 'en' if f == 'README_EN.md' else 'ru'
     name, role = ('Dmitry Kolesnichenko', 'Web & Software Developer') if lang == 'en' else ('Дмитрий Колесниченко', 'Веб-разработчик и разработчик ПО')
@@ -29,22 +39,49 @@ for f in ['README.md', 'README_EN.md']:
             assert f'assets/dashboard/{panel}-{lang}-{theme}.svg' in text, (f, panel, theme)
     assert '<table>' not in text and '<td' not in text, (f, 'single-column catalog')
     headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
-    assert len(headings) == len(projects) and set(headings) == {p['repo'] for p in projects}, (f, 'complete project headings')
-    for p in projects:
-        assert f'href="https://github.com/zeter1/{p["repo"]}/releases"' in text, (f,p['repo'])
-        assert f'href="https://github.com/zeter1/{p["repo"]}"' in text, (f,p['repo'])
+    assert len(headings) == len(projects) and set(headings) == set(projects), (f, 'complete project headings')
+    for repo in projects:
+        assert f'href="https://github.com/zeter1/{repo}/releases"' in text, (f,repo)
+        assert f'href="https://github.com/zeter1/{repo}"' in text, (f,repo)
 print(f'Validated local links, SVG XML and {len(projects)} bilingual project sections')
 
 # Verify the published observation and SHA cache, not just generated markup.
-dashboard = json.loads((root / 'data/dashboard.json').read_text(encoding='utf-8'))
 metadata = json.loads((root / 'data/metadata.json').read_text(encoding='utf-8'))
 cache = json.loads((root / 'data/dashboard-commits.json').read_text(encoding='utf-8'))
+traffic_cache = json.loads((root / 'data/dashboard-traffic.json').read_text(encoding='utf-8'))
 assert dashboard['schema'] == 1 and dashboard['asOf'] == metadata['asOf']
-assert set(dashboard['repositories']) == {p['repo'] for p in projects}
+assert set(dashboard['repositories']) == set(metadata['projects']) == set(projects)
+as_of = date.fromisoformat(dashboard['asOf'])
+
+
+def nonnegative(value):
+    return type(value) is int and value >= 0
+
+
+def validate_traffic(row):
+    if row.get('count') is not None:
+        assert nonnegative(row['count'])
+        if 'uniques' in row:
+            assert nonnegative(row['uniques']) and row['uniques'] <= row['count']
+    if 'daily' not in row:
+        return
+    days = row['daily']
+    for key, counts in days.items():
+        assert as_of - timedelta(days=365) <= date.fromisoformat(key) <= as_of
+        assert nonnegative(counts['count'])
+        unique = counts.get('uniques')
+        assert unique is None or nonnegative(unique) and unique <= counts['count']
+    for period in (7, 14, 30, 90, 365):
+        reported = row['windows'][str(period)]
+        actual = [v['count'] for key, v in days.items()
+                  if as_of - timedelta(days=period) <= date.fromisoformat(key) < as_of]
+        assert reported == {'count': sum(actual) if len(actual) == period else None,
+                            'observed': sum(actual) if actual else None, 'days': len(actual)}
+
+
 all_rows = {}
 complete = True
-for p in projects:
-    name = p['repo']
+for name in projects:
     row = dashboard['repositories'][name]
     stats = row.get('commits')
     if stats is None:
@@ -54,10 +91,10 @@ for p in projects:
         assert saved['sha'] == row['sha'] == metadata['projects'][name]['sha'], name
         pairs = dict(saved['rows'])
         assert len(pairs) == len(saved['rows']) == stats['total'], name
-        for sha, date in pairs.items():
-            assert re.fullmatch(r'[0-9a-f]{40}', sha, re.I) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', date), name
-            assert sha not in all_rows or all_rows[sha] == date, name
-            all_rows[sha] = date
+        for sha, commit_day in pairs.items():
+            assert re.fullmatch(r'[0-9a-f]{40}', sha, re.I) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', commit_day), name
+            assert sha not in all_rows or all_rows[sha] == commit_day, name
+            all_rows[sha] = commit_day
         counts = stats['periods']
         assert 0 <= counts['7'] <= counts['30'] <= counts['90'] <= counts['365'] <= stats['total'], name
         assert sum(stats['daily'].values()) == counts['365'], name
@@ -68,10 +105,27 @@ for p in projects:
     coverage = row.get('coverage')
     if coverage is not None:
         assert coverage['sha'] == row['sha'] and 0 <= coverage['covered'] <= coverage['total'] and coverage['total'] > 0, name
+        assert re.fullmatch(rf'https://github\.com/zeter1/{re.escape(name)}/actions/runs/\d+', coverage['url']), name
+        branches, tests = coverage.get('branches'), coverage.get('tests')
+        if branches:
+            assert 0 <= branches['covered'] <= branches['total'] and branches['total'] > 0, name
+        if tests:
+            assert all(nonnegative(tests[k]) for k in ('total', 'passed', 'failed', 'skipped')), name
+            assert tests['total'] == tests['passed'] + tests['failed'] + tests['skipped'], name
     for kind in ('views', 'clones'):
         traffic = (row.get('traffic') or {}).get(kind)
         if traffic is not None:
-            assert type(traffic['count']) is int and traffic['count'] >= 0, (name, kind)
+            validate_traffic(traffic)
+            if 'daily' in traffic:
+                assert traffic['daily'] == traffic_cache[name][kind], (name, kind)
+for kind, row in (dashboard.get('profileTraffic') or {}).get('traffic', {}).items():
+    validate_traffic(row)
+    assert row['daily'] == traffic_cache['zeter1'][kind]
+for kind, row in dashboard.get('traffic', {}).items():
+    validate_traffic(row)
+    sources = [dashboard['repositories'][name]['traffic'][kind]['daily'] for name in projects]
+    common = set.intersection(*(set(source) for source in sources)) if sources else set()
+    assert row['daily'] == {key: {'count': sum(source[key]['count'] for source in sources)} for key in common}, kind
 if complete:
     total = dashboard['commits']
     assert total['total'] == len(all_rows)

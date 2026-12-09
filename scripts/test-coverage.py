@@ -20,4 +20,17 @@ ambiguous = invoke({'coverage-summary.json': '{}', 'coverage.xml': '<coverage/>'
 assert ambiguous.returncode != 0
 invalid = invoke({'coverage.xml': '<coverage lines-covered="12" lines-valid="10"/>'})
 assert invalid.returncode != 0
+with_branches = invoke({
+    'coverage.xml': '<coverage lines-covered="7" lines-valid="10" branches-covered="2" branches-valid="5"/>',
+    'junit.xml': '<testsuites><testsuite><testcase name="a"/><testcase name="b"><failure/></testcase>'
+                 '<testcase name="c"><skipped/></testcase><testcase name="d"><error/></testcase>'
+                 '</testsuite></testsuites>',
+})
+assert with_branches.returncode == 0 and json.loads(with_branches.stdout) == {
+    'covered': 7, 'total': 10, 'branches': {'covered': 2, 'total': 5},
+    'tests': {'total': 4, 'passed': 1, 'failed': 2, 'skipped': 1},
+}
+bad_junit = invoke({'coverage.xml': '<coverage lines-covered="7" lines-valid="10"/>',
+                    'junit.xml': '<testsuite tests="9"><testcase name="a"/></testsuite>'})
+assert bad_junit.returncode != 0
 print('Coverage parser: valid Istanbul and Cobertura; ambiguous/invalid reports rejected')

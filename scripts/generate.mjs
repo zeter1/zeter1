@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {dashboardMarkdown,renderDashboard,dashboardReport} from './dashboard-render.mjs';
+import {projectCatalog as snapshotCatalog} from './dashboard-data.mjs';
 
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 
@@ -44,11 +45,12 @@ function generate(projects,categories,meta,dashboard){
  return f;
 }
 
-function validate(projects,categories,files){if(new Set(projects.map(p=>p.repo)).size!==projects.length)throw Error("Duplicate project");for(const p of projects){if(!/^[A-Za-z0-9_-]+$/.test(p.repo)||!categories[p.category]||!p.ru||!p.en||!p.stack)throw Error("Invalid project "+p.repo);for(const n of ["README.md","README_EN.md"])if(!files[n].includes(`href="https://github.com/zeter1/${p.repo}"`))throw Error("Missing project "+p.repo);}for(const [n,s] of Object.entries(files)){if(!s.endsWith("\n")||/[ \t]+$/m.test(s))throw Error("Whitespace "+n);if(n.endsWith(".svg")&&(!s.startsWith("<svg ")||!s.endsWith("</svg>\n")))throw Error("Invalid SVG "+n);}}
+function validate(projects,categories,files){if(new Set(projects.map(p=>p.repo)).size!==projects.length)throw Error("Duplicate project");for(const p of projects){if(!/^[A-Za-z0-9._-]+$/.test(p.repo)||!categories[p.category]||!p.ru||!p.en||!p.stack)throw Error("Invalid project "+p.repo);for(const n of ["README.md","README_EN.md"])if(!files[n].includes(`href="https://github.com/zeter1/${p.repo}"`))throw Error("Missing project "+p.repo);}for(const [n,s] of Object.entries(files)){if(!s.endsWith("\n")||/[ \t]+$/m.test(s))throw Error("Whitespace "+n);if(n.endsWith(".svg")&&(!s.startsWith("<svg ")||!s.endsWith("</svg>\n")))throw Error("Invalid SVG "+n);}}
 
-const {projects,categories}=JSON.parse(fs.readFileSync('data/projects.json','utf8'));
+const catalog=JSON.parse(fs.readFileSync('data/projects.json','utf8'));
 const meta=JSON.parse(fs.readFileSync('data/metadata.json','utf8'));
 const dashboard=JSON.parse(fs.readFileSync('data/dashboard.json','utf8'));
+const {projects,categories}=snapshotCatalog(catalog,dashboard);
 const files=generate(projects,categories,meta,dashboard);
 validate(projects,categories,files);
 for (const [file,body] of Object.entries(files)) {

@@ -22,7 +22,7 @@ No program is started when editing this repository. Browser application behavior
 
 ## Generated profile
 
-`data/projects.json` is the curated bilingual catalog; `data/metadata.json` is the dated API snapshot. `scripts/generate.mjs` owns README and SVG generation. `scripts/refresh.mjs` fetches public repository metadata, up to 30 releases and 30 same-SHA runs; missing CI is unknown, not failure. A fetch failure leaves the prior snapshot unchanged. Run `node scripts/generate.mjs --check` and `python3 scripts/validate.py`. The scheduled workflow runs only on main and may require repository Actions write permission. No app is deployed by this workflow.
+`data/projects.json` owns curated bilingual descriptions and image links. `data/metadata.json` is the dated API snapshot. `scripts/generate.mjs` owns README and SVG generation. `scripts/refresh.mjs` discovers the public inventory and reads paginated releases and exact-SHA runs. If an essential read fails, GitHub keeps the previous published snapshot. Run `node scripts/generate.mjs --check` and `python3 scripts/validate.py`. The refresh workflow publishes only from main, with repository Actions write permission. It runs daily, on manual dispatch and on changes to the collector in main.
 
 `docs/EVIDENCE.md` and `docs/EVIDENCE_EN.md` preserve the pinned technical cases and historical CI slice; archived profiles are under `docs/archive/`. `docs/BRANDING.md` describes the shared README standard; `data/projects.json` can be consumed by dkoles.com independently, without implying a deployed site change.
 
@@ -30,4 +30,4 @@ No program is started when editing this repository. Browser application behavior
 
 ## Engineering dashboard
 
-`data/dashboard.json` contains the dated snapshot and daily observed history. `data/dashboard-commits.json` caches only GitHub-linked author SHA/date pairs by repository HEAD; `data/dashboard-traffic.json` stores observed daily counts, not unique-user sums. `scripts/dashboard-render.mjs` generates theme-aware SVG panels and bilingual detail reports. Unknown or partial aggregates are never coerced to zero. See `docs/DASHBOARD_METHOD.md` for sources, permissions, cache boundaries and refresh verification.
+`data/dashboard.json` contains the dated snapshot and history. `data/dashboard-commits.json` caches GitHub-linked author SHA/date pairs by repository HEAD. `data/dashboard-traffic.json` stores per-repository and per-day counts and unique counters supplied by GitHub. `scripts/dashboard-data.mjs` defines traffic windows and catalog membership. `scripts/dashboard-render.mjs` generates theme-aware SVG panels and bilingual detail reports. See `docs/DASHBOARD_METHOD.md` for sources, permissions, cache boundaries and refresh verification.

@@ -226,7 +226,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ## ZeTer Engineering Dashboard
 
-Автоматический срез GitHub API по публичному каталогу. Личные коммиты — связанные с аккаунтом zeter1 в основных ветках, без профильного репозитория и повторяющихся SHA. Прочерк означает отсутствие полных данных, а не ноль.
+Автоматический срез GitHub API по открытым проектам. Личные коммиты учитываются по основным веткам, без профильного репозитория и повторяющихся SHA. Прочерк означает отсутствие полных данных.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/overview-ru-dark.svg">
@@ -249,7 +249,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/growth-ru-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/growth-ru-light.svg">
-  <img src="assets/dashboard/growth-ru-light.svg" alt="История роста и трафик" width="100%">
+  <img src="assets/dashboard/growth-ru-light.svg" alt="История роста, трафик и покрытие" width="100%">
 </picture>
 
 [Подробные показатели всех проектов, источники и ограничения](docs/DASHBOARD.md) · [Публичная активность GitHub](https://github.com/zeter1?tab=overview)

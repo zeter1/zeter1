@@ -1,1 +1,2008 @@
-{}
+{
+  "BizPilot": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 3,
+        "uniques": 3
+      },
+      "2026-12-02": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-04": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "BSOD-Investigator": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 6,
+        "uniques": 5
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 3,
+        "uniques": 3
+      },
+      "2026-12-02": {
+        "count": 4,
+        "uniques": 3
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "CYBER-RACE": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 3,
+        "uniques": 3
+      },
+      "2026-12-02": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "ForestHunter": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 90,
+        "uniques": 5
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 13,
+        "uniques": 3
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 71,
+        "uniques": 27
+      },
+      "2026-12-03": {
+        "count": 45,
+        "uniques": 24
+      },
+      "2026-12-04": {
+        "count": 44,
+        "uniques": 25
+      },
+      "2026-12-05": {
+        "count": 26,
+        "uniques": 9
+      },
+      "2026-12-06": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "Vacancy-Parser-Pro": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 4,
+        "uniques": 2
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-02": {
+        "count": 4,
+        "uniques": 4
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "Video-Translator-Pro": {
+    "views": {
+      "2026-11-25": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 4,
+        "uniques": 3
+      },
+      "2026-11-30": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-01": {
+        "count": 4,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 4,
+        "uniques": 2
+      },
+      "2026-12-06": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 4,
+        "uniques": 1
+      },
+      "2026-12-08": {
+        "count": 2,
+        "uniques": 1
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 3,
+        "uniques": 3
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 6,
+        "uniques": 3
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "VoiceFlow": {
+    "views": {
+      "2026-11-25": {
+        "count": 3,
+        "uniques": 1
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 4,
+        "uniques": 3
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-30": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-01": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "Windows-PC-Locker": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 5,
+        "uniques": 2
+      },
+      "2026-11-28": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-29": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "ZAP-ZONE": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-29": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 6,
+        "uniques": 2
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-02": {
+        "count": 4,
+        "uniques": 3
+      },
+      "2026-12-03": {
+        "count": 12,
+        "uniques": 8
+      },
+      "2026-12-04": {
+        "count": 44,
+        "uniques": 7
+      },
+      "2026-12-05": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "ZeTer-Media-Converter": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-06": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "ZeTer-OS": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 7,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-01": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "ZeTer-Photo-Editor": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 11,
+        "uniques": 9
+      },
+      "2026-12-06": {
+        "count": 47,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 265,
+        "uniques": 103
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 3,
+        "uniques": 1
+      },
+      "2026-11-28": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-29": {
+        "count": 3,
+        "uniques": 1
+      },
+      "2026-11-30": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-01": {
+        "count": 6,
+        "uniques": 4
+      },
+      "2026-12-02": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 3,
+        "uniques": 3
+      },
+      "2026-12-04": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 612,
+        "uniques": 102
+      },
+      "2026-12-06": {
+        "count": 398,
+        "uniques": 44
+      },
+      "2026-12-07": {
+        "count": 79,
+        "uniques": 37
+      },
+      "2026-12-08": {
+        "count": 19,
+        "uniques": 8
+      }
+    }
+  },
+  "zeter-screen-recorder": {
+    "views": {
+      "2026-11-25": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 8,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 70,
+        "uniques": 3
+      },
+      "2026-12-03": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 55,
+        "uniques": 2
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 4,
+        "uniques": 2
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-02": {
+        "count": 18,
+        "uniques": 10
+      },
+      "2026-12-03": {
+        "count": 12,
+        "uniques": 7
+      },
+      "2026-12-04": {
+        "count": 34,
+        "uniques": 19
+      },
+      "2026-12-05": {
+        "count": 50,
+        "uniques": 17
+      },
+      "2026-12-06": {
+        "count": 16,
+        "uniques": 9
+      },
+      "2026-12-07": {
+        "count": 14,
+        "uniques": 8
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "ZeTer-Video-Downloader": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-28": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 14,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 16,
+        "uniques": 8
+      },
+      "2026-11-26": {
+        "count": 6,
+        "uniques": 5
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 6,
+        "uniques": 3
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 4,
+        "uniques": 4
+      },
+      "2026-12-03": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 2,
+        "uniques": 1
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 5,
+        "uniques": 3
+      },
+      "2026-12-07": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "zeter-video-editor": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 63,
+        "uniques": 31
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-28": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-11-29": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 96,
+        "uniques": 38
+      },
+      "2026-12-06": {
+        "count": 65,
+        "uniques": 25
+      },
+      "2026-12-07": {
+        "count": 34,
+        "uniques": 17
+      },
+      "2026-12-08": {
+        "count": 7,
+        "uniques": 5
+      }
+    }
+  },
+  "ZeTer-Voice": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-28": {
+        "count": 4,
+        "uniques": 3
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 4,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 4,
+        "uniques": 2
+      },
+      "2026-11-26": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 4,
+        "uniques": 3
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-01": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 6,
+        "uniques": 6
+      },
+      "2026-12-03": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-05": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  },
+  "zeter1": {
+    "views": {
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-04": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "clones": {
+      "2026-11-25": {
+        "count": 4,
+        "uniques": 2
+      },
+      "2026-11-26": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 6,
+        "uniques": 4
+      },
+      "2026-12-03": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 14,
+        "uniques": 8
+      },
+      "2026-12-05": {
+        "count": 5,
+        "uniques": 4
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      }
+    }
+  }
+}

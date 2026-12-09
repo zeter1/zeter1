@@ -2,28 +2,26 @@ import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {aggregate} from './dashboard-render.mjs';
+import {DAY, day, epoch, integer, isDate, mergeTraffic, trafficWindows, combineTrafficDays} from './dashboard-data.mjs';
+export {mergeTraffic} from './dashboard-data.mjs';
 
-const OWNER='zeter1', DAY=86400000, ROOT='https://api.github.com';
-const accountToken=process.env.DASHBOARD_READ_TOKEN || process.env.GH_TOKEN || '';
-const isDate=v=>typeof v==='string' && /^\d{4}-\d{2}-\d{2}$/.test(v) && Number.isFinite(Date.parse(v+'T00:00:00Z'));
-const epoch=d=>Date.parse(d+'T00:00:00Z');
-const day=ms=>new Date(ms).toISOString().slice(0,10);
-const integer=v=>Number.isSafeInteger(v)&&v>=0;
+const OWNER='zeter1', ROOT='https://api.github.com';
+const readToken=process.env.DASHBOARD_READ_TOKEN;
+const workflowToken=process.env.GH_TOKEN;
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 let requests=0;
 const budget=850;
-const counts=new Map();
-async function request(path,{binary=false,privateRead=false}={}){
+class CollectionLimit extends Error {}
+async function request(path,{binary=false,traffic=false}={}){
  const u=new URL(path,ROOT);
  if(u.origin!==ROOT||u.username||u.password)throw Error('Invalid API endpoint');
- const label=u.pathname.replace(/^\/repos\/zeter1\//,'');
- const tokens=privateRead?[accountToken]:accountToken?[accountToken,'']:[ ''];
+ const tokens=[...new Set(traffic?[readToken||workflowToken||'']:[readToken,workflowToken,''].filter(t=>t!==undefined))];
  let last='unavailable';
  for(const token of tokens){
   for(let retry=0;retry<3;retry++){
-   if(++requests>budget)throw Error('request budget exhausted');
+   if(++requests>budget)throw new CollectionLimit('request budget exhausted');
    const headers={Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'zeter-dashboard'};
    if(token)headers.Authorization='Bearer '+token;
    let r;
@@ -33,13 +31,19 @@ async function request(path,{binary=false,privateRead=false}={}){
     const body=await r.json();return {body,link:r.headers.get('link')};
    }
    last='HTTP '+r.status;
-   if([202,429,500,502,503,504].includes(r.status)&&retry<2){await delay(1000*(retry+1));continue;}
-   if(r.status===403&&r.headers.get('x-ratelimit-remaining')==='0')throw Error('rate limit exhausted');
+   if([403,429].includes(r.status)&&r.headers.get('x-ratelimit-remaining')==='0')throw new CollectionLimit('GitHub primary rate limit exhausted');
+   const retryAfter=r.headers.get('retry-after');
+   const secondary=r.status===429||r.status===403&&(retryAfter!==null||/secondary rate limit/i.test(await r.text()));
+   if(secondary){
+    const wait=retryAfter===null?60000*(retry+1):/^\d+$/.test(retryAfter)?Number(retryAfter)*1000:Date.parse(retryAfter)-Date.now();
+    if(retry<2&&Number.isFinite(wait)&&wait<=60000){await delay(Math.max(1000,wait));continue;}
+    throw new CollectionLimit('GitHub secondary rate limit exhausted');
+   }
+   if([202,500,502,503,504].includes(r.status)&&retry<2){await delay(1000*(retry+1));continue;}
    if(![401,403,404].includes(r.status))throw Error(last);
    break;
   }
  }
- counts.set(label,last);
  throw Error(last);
 }
 async function get(path,opt){return (await request(path,opt)).body;}
@@ -60,7 +64,7 @@ async function pages(path,key=null){
 }
 async function optional(row,key,fn){
  try{return await fn();}
- catch(e){row.unavailable.push(key+': '+String(e.message).slice(0,140));return null;}
+ catch(e){if(e instanceof CollectionLimit)throw e;row.unavailable.push(key+': '+String(e.message).slice(0,140));return null;}
 }
 export function normalizeCommits(items){
  const seen=new Map();
@@ -111,46 +115,100 @@ export function summarizeCI(list){
  const ids=new Map(list.map(r=>[r.id,r]));if(ids.has(undefined))throw Error('invalid workflow ID');
  let success=0,failure=0,other=0;for(const r of ids.values()){if(r.status!=='completed')continue;if(r.conclusion==='success')success++;else if(r.conclusion==='failure')failure++;else other++;}return {success,failure,other};
 }
-export function mergeTraffic(previous,observations,asOf){
- const result={...previous};for(const x of observations){const date=x.timestamp?.slice(0,10);if(!isDate(date)||!integer(x.count))throw Error('invalid traffic observation');result[date]=x.count;}
- const first=epoch(asOf)-364*DAY;
- return Object.fromEntries(Object.entries(result).filter(([d,n])=>isDate(d)&&integer(n)&&epoch(d)>=first&&epoch(d)<=epoch(asOf)).sort((a,b)=>a[0].localeCompare(b[0])));
-}
 export function updateHistory(previous,entry){
- const m=new Map(previous.map(x=>[x.date,x]));m.set(entry.date,entry);
+ const m=new Map(previous.map(x=>[x.date,x]));
+ const prior=m.get(entry.date);
+ if(prior?.scope&&!prior.scopeChanged&&JSON.stringify(prior.scope)===JSON.stringify(entry.scope)){
+  const coverage=prior.coverage||entry.coverage?{coverage:{...prior.coverage,...entry.coverage}}:{};
+  entry={...prior,...Object.fromEntries(Object.entries(entry).filter(([,v])=>v!==null)),...coverage};
+ }
+ m.set(entry.date,entry);
  return [...m.values()].filter(x=>isDate(x.date)).sort((a,b)=>a.date.localeCompare(b.date)).slice(-400);
 }
+
+export function retainPublicHistory(history, publicScope){
+ const allowed=new Set(publicScope);
+ return history.map(row=>{
+  if(!row.scope?.some(repo=>!allowed.has(repo)))return row;
+  const {scope,coverage,...observation}=row;
+  return {...observation,scope:scope.filter(repo=>allowed.has(repo)),scopeChanged:true,
+   coverage:Object.fromEntries(Object.entries(coverage??{}).filter(([repo])=>allowed.has(repo)))};
+ });
+}
 async function coverage(key,headRuns,row){
- const successful=headRuns.filter(r=>r.status==='completed'&&r.conclusion==='success');
+ const successful=headRuns.filter(r=>r.status==='completed'&&r.conclusion==='success'
+  &&['push','workflow_dispatch','schedule'].includes(r.event)&&r.head_repository?.full_name?.toLowerCase()===key.toLowerCase());
  for(const run of successful.slice(0,5)){
   const artifacts=await pages('/repos/'+key+'/actions/runs/'+run.id+'/artifacts','artifacts');
-  const candidates=artifacts.filter(a=>!a.expired&&/^(?:zeter-)?coverage(?:[-_].*)?$/i.test(a.name)&&integer(a.size_in_bytes)&&a.size_in_bytes<=10*1024*1024);
+  const candidates=artifacts.filter(a=>!a.expired&&/^(?:zeter-)?coverage(?:[-_].*)?$/i.test(a.name)&&integer(a.id)&&integer(a.size_in_bytes)&&a.size_in_bytes<=10*1024*1024)
+   .sort((a,b)=>Number(b.name==='zeter-coverage')-Number(a.name==='zeter-coverage')||a.name.localeCompare(b.name));
   for(const a of candidates.slice(0,3)){
-   const blob=await request('/repos/'+key+'/actions/artifacts/'+a.id+'/zip',{binary:true,privateRead:true});
-   const p=spawnSync('python3',['scripts/read-coverage.py'],{input:blob,maxBuffer:16384,timeout:10000});
+   let blob;
+   try{blob=await request('/repos/'+key+'/actions/artifacts/'+a.id+'/zip',{binary:true});}
+   catch(e){if(e instanceof CollectionLimit)throw e;continue;}
+   const python=process.platform==='win32'?'python':'python3';
+   const p=spawnSync(python,['scripts/read-coverage.py'],{input:blob,maxBuffer:16384,timeout:10000,env:{PATH:process.env.PATH}});
    if(p.status!==0)continue;
    const v=JSON.parse(p.stdout.toString('utf8'));
-   if(integer(v.covered)&&integer(v.total)&&v.total>0&&v.covered<=v.total)return {...v,url:'https://github.com/'+key+'/actions/runs/'+run.id,sha:row.sha};
+   if(integer(v.covered)&&integer(v.total)&&v.total>0&&v.covered<=v.total)return {...v,url:'https://github.com/'+key+'/actions/runs/'+run.id,sha:row.sha,branch:row.defaultBranch,checkedAt:run.updated_at??null,artifact:a.name};
   }
  }
  throw Error('no supported exact-head coverage artifact');
 }
+async function collectTraffic(key, row, nextTraffic, asOf, prior){
+ const repo=key.split('/')[1];
+ row.traffic={};
+ nextTraffic[repo]??={};
+ for(const type of ['views','clones']){
+  let daily=mergeTraffic(nextTraffic[repo][type],[],asOf);
+  const latest=await optional(row,'traffic '+type,async()=>{
+   const v=await get(`/repos/${key}/traffic/${type}?per=day`,{traffic:true});
+   if(!integer(v.count)||!integer(v.uniques)||v.uniques>v.count||!Array.isArray(v[type]))throw Error('invalid traffic');
+   daily=mergeTraffic(daily,v[type],asOf);
+   return {count:v.count,uniques:v.uniques,asOf};
+  });
+  const saved=prior?.[type];
+  const previousWindow=isDate(saved?.asOf)&&integer(saved.count)&&integer(saved.uniques)
+   ?{count:saved.count,uniques:saved.uniques,asOf:saved.asOf}:null;
+  nextTraffic[repo][type]=daily;
+  row.traffic[type]={...latest??previousWindow,daily,windows:trafficWindows(daily,asOf)};
+ }
+}
 async function collect(){
- const {projects}=read('data/projects.json'),previous=read('data/dashboard.json'),cache=read('data/dashboard-commits.json'),trafficCache=read('data/dashboard-traffic.json');
- const asOf=day(Date.now()),base=epoch(asOf),meta={asOf,projects:{}},dashboard={schema:1,asOf,followers:null,commits:null,repositories:{},history:[]},nextCache={},nextTraffic={...trafficCache};
+ const previous=read('data/dashboard.json'),cache=read('data/dashboard-commits.json'),trafficCache=read('data/dashboard-traffic.json');
+ const inventory=await pages(`/users/${OWNER}/repos?type=owner`);
+ const publicRepos=inventory.filter(r=>r.private===false&&r.owner?.login?.toLowerCase()===OWNER&&r.name.toLowerCase()!==OWNER);
+ if(!publicRepos.length||publicRepos.some(r=>!/^[A-Za-z0-9._-]+$/.test(r.name)||['.','..'].includes(r.name)))throw Error('invalid public repository inventory');
+ const projects=publicRepos.map(r=>({repo:r.name}));
+ const projectScope=projects.map(p=>p.repo).sort();
+ const asOf=day(Date.now()),base=epoch(asOf),meta={asOf,projects:Object.create(null)},dashboard={schema:1,asOf,projectScope,followers:null,commits:null,repositories:Object.create(null),history:[]},nextCache=Object.create(null),nextTraffic=Object.create(null);
+ const allowedTraffic=new Set([...projectScope,OWNER]);
+ for(const [repo,kinds] of Object.entries(trafficCache)){
+  if(!allowedTraffic.has(repo))continue;
+  const saved=Object.fromEntries(['views','clones'].map(type=>[type,mergeTraffic(kinds[type],[],asOf)]));
+  if(Object.values(saved).some(daily=>Object.keys(daily).length))nextTraffic[repo]=saved;
+ }
  const records=[];
  // Essential metadata is collected before optional, potentially expensive requests.
  for(const p of projects){
-  const key=OWNER+'/'+p.repo,info=await get('/repos/'+key),head=await get('/repos/'+key+'/branches/'+encodeURIComponent(info.default_branch)),sha=head.commit?.sha;
-  if(!/^[a-f0-9]{40}$/i.test(sha??''))throw Error('missing HEAD '+p.repo);
-  const row={sha,updated:info.pushed_at?.slice(0,10)??null,stars:integer(info.stargazers_count)?info.stargazers_count:null,forks:integer(info.forks_count)?info.forks_count:null,unavailable:[]};
+  const key=OWNER+'/'+p.repo,info=await get('/repos/'+key);
+  if(info.private!==false||info.owner?.login?.toLowerCase()!==OWNER)throw Error('repository scope changed during refresh');
+  let sha=null;
+  try{
+   const head=await get('/repos/'+key+'/branches/'+encodeURIComponent(info.default_branch));
+   sha=head.commit?.sha;
+   if(!/^[a-f0-9]{40}$/i.test(sha??''))throw Error('missing HEAD '+p.repo);
+  }catch(e){
+   if(e.message!=='HTTP 404'||(await pages('/repos/'+key+'/branches')).length)throw e;
+  }
+  const row={sha,defaultBranch:info.default_branch,primaryLanguage:info.language??null,updated:info.pushed_at?.slice(0,10)??null,stars:integer(info.stargazers_count)?info.stargazers_count:null,forks:integer(info.forks_count)?info.forks_count:null,unavailable:[]};
   const releases=await pages('/repos/'+key+'/releases');
   for(const r of releases)if(!r.draft&&(!Array.isArray(r.assets)||r.assets.length>=30))r.assets=await pages('/repos/'+key+'/releases/'+r.id+'/assets');
   row.releases=summarizeReleases(releases);
   const sorted=releases.filter(r=>!r.draft).sort((a,b)=>String(b.published_at??b.created_at).localeCompare(String(a.published_at??a.created_at)));
   const rel=r=>r?{tag:r.tag_name,url:r.html_url,prerelease:r.prerelease}:null;
-  const runs=await optional(row,'exact HEAD CI',()=>pages('/repos/'+key+'/actions/runs?head_sha='+sha+'&branch='+encodeURIComponent(info.default_branch),'workflow_runs'));
-  const headRuns=(runs??[]).filter(r=>r.head_sha===sha);
+  const runs=sha?await optional(row,'exact HEAD CI',()=>pages('/repos/'+key+'/actions/runs?head_sha='+sha+'&branch='+encodeURIComponent(info.default_branch),'workflow_runs')):null;
+  const headRuns=(runs??[]).filter(r=>r.head_sha===sha&&r.head_branch===row.defaultBranch);
   const run=headRuns[0];
   meta.projects[p.repo]={sha,updated:row.updated,language:info.language??null,stars:row.stars,forks:row.forks,latest:rel(sorted[0]),stable:rel(sorted.find(r=>!r.prerelease)),ci:run?{status:run.status,conclusion:run.conclusion,url:run.html_url}:null};
   dashboard.repositories[p.repo]=row;
@@ -160,6 +218,7 @@ async function collect(){
  // Run in order so the public API budget and rate-limit behavior are deterministic.
  for(const {p,key,row,headRuns} of records){
   const commitRows=await optional(row,'commits',async()=>{
+   if(!row.sha)return [];
    const saved=cache[p.repo];
    if(saved?.sha===row.sha&&Array.isArray(saved.rows)&&saved.rows.every(x=>Array.isArray(x)&&/^[a-f0-9]{40}$/i.test(x[0])&&isDate(x[1])))return mergeCommits([saved.rows]);
    return normalizeCommits(await pages('/repos/'+key+'/commits?sha='+row.sha+'&author='+OWNER));
@@ -170,18 +229,34 @@ async function collect(){
   row.issues=await optional(row,'issues',async()=>summarizeIssues(await pages('/repos/'+key+'/issues?state=all')));
   const range=encodeURIComponent(day(base-29*DAY)+'T00:00:00Z..'+asOf+'T23:59:59Z');
   row.ci=await optional(row,'30-day CI',async()=>summarizeCI(await pages('/repos/'+key+'/actions/runs?created='+range,'workflow_runs')));
-  row.traffic={};
-  for(const type of ['views','clones']){
-   row.traffic[type]=await optional(row,'traffic '+type,async()=>{const v=await get('/repos/'+key+'/traffic/'+type,{privateRead:true});if(!integer(v.count)||!Array.isArray(v[type]))throw Error('invalid traffic');
-    nextTraffic[p.repo]??={};nextTraffic[p.repo][type]=mergeTraffic(nextTraffic[p.repo][type]??{},v[type],asOf);return {count:v.count};});
-  }
+  await collectTraffic(key,row,nextTraffic,asOf,previous.repositories?.[p.repo]?.traffic);
   row.coverage=await optional(row,'coverage',()=>coverage(key,headRuns,row));
+  const savedCoverage=previous.repositories?.[p.repo]?.coverage;
+  if(!row.coverage&&savedCoverage?.sha===row.sha
+   &&(savedCoverage.branch===undefined||savedCoverage.branch===row.defaultBranch))row.coverage=savedCoverage;
   console.log(p.repo+': '+(row.commits?row.commits.total+' linked commits':'commits unavailable')+'; '+row.unavailable.length+' unavailable sources');
  }
  if(projects.every(p=>dashboard.repositories[p.repo].commits!==null))dashboard.commits=summarizeCommits(mergeCommits(projects.map(p=>nextCache[p.repo].rows)),asOf);
  const a=aggregate(dashboard,projects);
- dashboard.history=updateHistory(previous.history??[],{date:asOf,stars:a.stars,forks:a.forks,commits:dashboard.commits?.total??null,downloads:a.downloads,releases:a.releases,followers:dashboard.followers});
- // No writes occur before every essential repository/relase read has succeeded.
+ dashboard.traffic=Object.fromEntries(['views','clones'].map(type=>{
+  const daily=combineTrafficDays(a.rows.map(row=>row.traffic[type].daily));
+  return [type,{daily,windows:trafficWindows(daily,asOf)}];
+ }));
+ const profile={unavailable:[]};
+ await collectTraffic(`${OWNER}/${OWNER}`,profile,nextTraffic,asOf,previous.profileTraffic?.traffic);
+ dashboard.profileTraffic=profile;
+ dashboard.history=retainPublicHistory(updateHistory(previous.history??[],{
+  date:asOf,scope:projectScope,projects:projects.length,stars:a.stars,forks:a.forks,commits:dashboard.commits?.total??null,
+  downloads:a.downloads,releases:a.releases,followers:dashboard.followers,views:a.views,clones:a.clones,
+  pulls:a.merged===null?null:{merged:a.merged,open:a.openPR,closedUnmerged:a.closedPR},
+  issues:a.openIssues===null?null:{open:a.openIssues,closed:a.closedIssues},
+  ci:a.success===null?null:{success:a.success,failure:a.failure,other:a.other},
+  coverage:Object.fromEntries(projects.flatMap(p=>{
+   const report=dashboard.repositories[p.repo].coverage;
+   return report?[[p.repo,report]]:[];
+  })),
+ }),projectScope);
+ // Publish only after every essential repository and release read succeeds.
  write('data/metadata.json',meta);write('data/dashboard.json',dashboard);write('data/dashboard-commits.json',nextCache);write('data/dashboard-traffic.json',nextTraffic);
  console.log('Dashboard refresh: '+projects.length+' projects, '+requests+' API requests, commits '+a.known.commits+'/'+a.n+', languages '+a.known.languages+'/'+a.n+', traffic views '+a.known.views+'/'+a.n);
 }
