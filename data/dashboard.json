@@ -21,22 +21,22 @@
   ],
   "followers": 0,
   "commits": {
-    "total": 1830,
+    "total": 1834,
     "periods": {
-      "7": 58,
-      "30": 205,
-      "90": 1743,
-      "365": 1830
+      "7": 62,
+      "30": 209,
+      "90": 1747,
+      "365": 1834
     },
     "daily": {
       "2026-09-25": 200,
+      "2026-12-09": 27,
       "2026-10-26": 12,
       "2026-11-16": 46,
       "2026-10-11": 213,
       "2026-09-24": 44,
       "2026-08-12": 29,
       "2026-09-16": 76,
-      "2026-12-09": 23,
       "2026-08-16": 56,
       "2026-09-13": 10,
       "2026-11-19": 3,
@@ -129,7 +129,7 @@
       },
       {
         "month": "2026-12",
-        "count": 71
+        "count": 75
       }
     ],
     "activeDays": 52,
@@ -139,13 +139,15 @@
   },
   "repositories": {
     "BizPilot": {
-      "sha": "dbf46945bf313306fa56762b22a85bddfc5e007e",
+      "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
+      "defaultBranch": "main",
       "primaryLanguage": "JavaScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
       "unavailable": [
-        "coverage: no supported exact-head coverage artifact"
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
       ],
       "releases": {
         "count": 0,
@@ -155,15 +157,16 @@
         "assets": 0
       },
       "commits": {
-        "total": 10,
+        "total": 12,
         "periods": {
-          "7": 0,
-          "30": 1,
-          "90": 10,
-          "365": 10
+          "7": 2,
+          "30": 3,
+          "90": 12,
+          "365": 12
         },
         "daily": {
           "2026-09-25": 7,
+          "2026-12-09": 2,
           "2026-10-26": 1,
           "2026-11-16": 1,
           "2026-10-11": 1
@@ -215,11 +218,11 @@
           },
           {
             "month": "2026-12",
-            "count": 0
+            "count": 2
           }
         ],
-        "activeDays": 4,
-        "currentStreak": 0,
+        "activeDays": 5,
+        "currentStreak": 1,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -230,8 +233,8 @@
         "Shell": 3010
       },
       "pulls": {
-        "merged": 1,
-        "open": 1,
+        "merged": 2,
+        "open": 0,
         "closedUnmerged": 0
       },
       "issues": {
@@ -239,7 +242,7 @@
         "closed": 0
       },
       "ci": {
-        "success": 2,
+        "success": 3,
         "failure": 0,
         "other": 0
       },
@@ -425,15 +428,37 @@
           }
         }
       },
-      "coverage": null
+      "coverage": {
+        "covered": 184,
+        "total": 3189,
+        "branches": {
+          "covered": 52,
+          "total": 85
+        },
+        "tests": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        },
+        "url": "https://github.com/zeter1/BizPilot/actions/runs/48271411928",
+        "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
+        "branch": "main",
+        "checkedAt": "2026-12-09T09:30:45Z",
+        "artifact": "zeter-coverage"
+      }
     },
     "BSOD-Investigator": {
       "sha": "87a9803c8d8c88337dd16d9ad281520bcd3ba515",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -719,18 +744,21 @@
         "total": 2802,
         "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276",
         "sha": "87a9803c8d8c88337dd16d9ad281520bcd3ba515",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:17:27Z",
         "artifact": "zeter-coverage"
       }
     },
     "CYBER-RACE": {
-      "sha": "3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a",
+      "sha": "3f03acb1cbf31479ffe4d8ba52f5c169b835b1a2",
+      "defaultBranch": "main",
       "primaryLanguage": "JavaScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
       "unavailable": [
-        "coverage: no supported exact-head coverage artifact"
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
       ],
       "releases": {
         "count": 0,
@@ -740,17 +768,18 @@
         "assets": 0
       },
       "commits": {
-        "total": 12,
+        "total": 13,
         "periods": {
-          "7": 0,
-          "30": 4,
-          "90": 12,
-          "365": 12
+          "7": 1,
+          "30": 5,
+          "90": 13,
+          "365": 13
         },
         "daily": {
           "2026-11-16": 3,
           "2026-09-25": 7,
           "2026-11-19": 1,
+          "2026-12-09": 1,
           "2026-10-11": 1
         },
         "months": [
@@ -800,11 +829,11 @@
           },
           {
             "month": "2026-12",
-            "count": 0
+            "count": 1
           }
         ],
-        "activeDays": 4,
-        "currentStreak": 0,
+        "activeDays": 5,
+        "currentStreak": 1,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -814,8 +843,8 @@
         "HTML": 51658
       },
       "pulls": {
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closedUnmerged": 0
       },
       "issues": {
@@ -823,7 +852,7 @@
         "closed": 0
       },
       "ci": {
-        "success": 2,
+        "success": 4,
         "failure": 1,
         "other": 4
       },
@@ -1009,16 +1038,36 @@
           }
         }
       },
-      "coverage": null
+      "coverage": {
+        "covered": 3375,
+        "total": 7550,
+        "branches": {
+          "covered": 1797,
+          "total": 2065
+        },
+        "tests": {
+          "total": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": 0
+        },
+        "url": "https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319",
+        "sha": "3f03acb1cbf31479ffe4d8ba52f5c169b835b1a2",
+        "branch": "main",
+        "checkedAt": "2026-12-09T09:38:49Z",
+        "artifact": "zeter-coverage"
+      }
     },
     "ForestHunter": {
       "sha": "5a9762ef824e271d76e6d40cb273e9c15faa09d7",
+      "defaultBranch": "main",
       "primaryLanguage": "JavaScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
       "unavailable": [
-        "coverage: no supported exact-head coverage artifact"
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
       ],
       "releases": {
         "count": 0,
@@ -1113,7 +1162,7 @@
         "closed": 0
       },
       "ci": {
-        "success": 16,
+        "success": 17,
         "failure": 0,
         "other": 1
       },
@@ -1299,15 +1348,37 @@
           }
         }
       },
-      "coverage": null
+      "coverage": {
+        "covered": 569,
+        "total": 3462,
+        "branches": {
+          "covered": 207,
+          "total": 340
+        },
+        "tests": {
+          "total": 3,
+          "passed": 3,
+          "failed": 0,
+          "skipped": 0
+        },
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/48270837546",
+        "sha": "5a9762ef824e271d76e6d40cb273e9c15faa09d7",
+        "branch": "main",
+        "checkedAt": "2026-12-09T09:31:35Z",
+        "artifact": "zeter-coverage"
+      }
     },
     "Vacancy-Parser-Pro": {
       "sha": "dbaf56400e1c9e88007ba661648084d2e115e0a1",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -1593,17 +1664,22 @@
         "total": 3281,
         "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48269195766",
         "sha": "dbaf56400e1c9e88007ba661648084d2e115e0a1",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:18:15Z",
         "artifact": "zeter-coverage"
       }
     },
     "Video-Translator-Pro": {
       "sha": "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -1891,17 +1967,22 @@
         "total": 9654,
         "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671",
         "sha": "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:25:55Z",
         "artifact": "zeter-coverage"
       }
     },
     "VoiceFlow": {
       "sha": "62ecfe016cd04e12dd7c7f142b0c5e0ff4ef0b25",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -2186,17 +2267,22 @@
         "total": 4390,
         "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48269149806",
         "sha": "62ecfe016cd04e12dd7c7f142b0c5e0ff4ef0b25",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:17:33Z",
         "artifact": "zeter-coverage"
       }
     },
     "Windows-PC-Locker": {
       "sha": "6dd56aa43deb14b0ffa74431eec2df2c5aa382a6",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -2486,17 +2572,22 @@
         },
         "url": "https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786",
         "sha": "6dd56aa43deb14b0ffa74431eec2df2c5aa382a6",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:17:58Z",
         "artifact": "zeter-coverage"
       }
     },
     "ZAP-ZONE": {
       "sha": "22e64fd707ae01ecce2072b4c3d6576a3d852fd8",
+      "defaultBranch": "main",
       "primaryLanguage": "JavaScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 0,
         "stable": 0,
@@ -2797,17 +2888,22 @@
         },
         "url": "https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563",
         "sha": "22e64fd707ae01ecce2072b4c3d6576a3d852fd8",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:27:26Z",
         "artifact": "zeter-coverage"
       }
     },
     "ZeTer-Media-Converter": {
       "sha": "db083b72f408aa9f83b37b1dd1e4b7000e96a9bf",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 1,
@@ -3091,17 +3187,22 @@
         },
         "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727",
         "sha": "db083b72f408aa9f83b37b1dd1e4b7000e96a9bf",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:18:19Z",
         "artifact": "zeter-coverage"
       }
     },
     "ZeTer-OS": {
       "sha": "0b82db55f4b4c044c3f48f25f559708e402b5521",
+      "defaultBranch": "main",
       "primaryLanguage": "JavaScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -3401,18 +3502,21 @@
         },
         "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954",
         "sha": "0b82db55f4b4c044c3f48f25f559708e402b5521",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:28:32Z",
         "artifact": "zeter-coverage"
       }
     },
     "ZeTer-Photo-Editor": {
-      "sha": "dfdb851ca73561d0032b2269edc5db1d1272be2d",
+      "sha": "6cea3e0cc349391bbb06b7a6b3a804e3b3f5c81e",
+      "defaultBranch": "main",
       "primaryLanguage": "JavaScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
       "unavailable": [
-        "coverage: no supported exact-head coverage artifact"
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
       ],
       "releases": {
         "count": 0,
@@ -3422,12 +3526,12 @@
         "assets": 0
       },
       "commits": {
-        "total": 975,
+        "total": 976,
         "periods": {
-          "7": 24,
-          "30": 110,
-          "90": 975,
-          "365": 975
+          "7": 25,
+          "30": 111,
+          "90": 976,
+          "365": 976
         },
         "daily": {
           "2026-11-15": 10,
@@ -3462,7 +3566,7 @@
           "2026-10-20": 13,
           "2026-11-07": 14,
           "2026-10-07": 10,
-          "2026-12-09": 2
+          "2026-12-09": 3
         },
         "months": [
           {
@@ -3511,7 +3615,7 @@
           },
           {
             "month": "2026-12",
-            "count": 24
+            "count": 25
           }
         ],
         "activeDays": 33,
@@ -3528,8 +3632,8 @@
         "Batchfile": 68
       },
       "pulls": {
-        "merged": 434,
-        "open": 9,
+        "merged": 435,
+        "open": 8,
         "closedUnmerged": 3
       },
       "issues": {
@@ -3537,7 +3641,7 @@
         "closed": 2
       },
       "ci": {
-        "success": 288,
+        "success": 290,
         "failure": 10,
         "other": 45
       },
@@ -3723,16 +3827,30 @@
           }
         }
       },
-      "coverage": null
+      "coverage": {
+        "covered": 26987,
+        "total": 35362,
+        "branches": {
+          "covered": 10022,
+          "total": 13213
+        },
+        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285",
+        "sha": "6cea3e0cc349391bbb06b7a6b3a804e3b3f5c81e",
+        "branch": "main",
+        "checkedAt": "2026-12-09T09:40:15Z",
+        "artifact": "zeter-coverage"
+      }
     },
     "zeter-screen-recorder": {
       "sha": "807c02dffcf4613f087ad59c294ddb8178dff8bc",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
       "unavailable": [
-        "coverage: no supported exact-head coverage artifact"
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
       ],
       "releases": {
         "count": 1,
@@ -4020,15 +4138,31 @@
           }
         }
       },
-      "coverage": null
+      "coverage": {
+        "covered": 10164,
+        "total": 19326,
+        "branches": {
+          "covered": 2811,
+          "total": 5950
+        },
+        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960",
+        "sha": "807c02dffcf4613f087ad59c294ddb8178dff8bc",
+        "branch": "main",
+        "checkedAt": "2026-12-09T09:29:47Z",
+        "artifact": "zeter-coverage"
+      }
     },
     "ZeTer-Video-Downloader": {
       "sha": "0b8051487df078927ef5de6c24a340aebd4fc17b",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -4321,17 +4455,21 @@
         },
         "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883",
         "sha": "0b8051487df078927ef5de6c24a340aebd4fc17b",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:18:14Z",
         "artifact": "zeter-coverage"
       }
     },
     "zeter-video-editor": {
       "sha": "9d171a064f17e1e8750d7b7fbc78c777ac1db49e",
+      "defaultBranch": "main",
       "primaryLanguage": "TypeScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
       "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
         "coverage: no supported exact-head coverage artifact"
       ],
       "releases": {
@@ -4632,11 +4770,15 @@
     },
     "ZeTer-Voice": {
       "sha": "bfcba294f47419f1a7dfed19b3044c08129f11cf",
+      "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
       "stars": 1,
       "forks": 1,
-      "unavailable": [],
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403"
+      ],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -4927,6 +5069,7 @@
         },
         "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048",
         "sha": "bfcba294f47419f1a7dfed19b3044c08129f11cf",
+        "branch": "main",
         "checkedAt": "2026-12-09T09:24:06Z",
         "artifact": "zeter-coverage"
       }
@@ -4956,15 +5099,15 @@
       "projects": 16,
       "stars": 1,
       "forks": 1,
-      "commits": 1830,
+      "commits": 1834,
       "downloads": 59,
       "releases": 10,
       "followers": 0,
       "views": 394,
       "clones": 2249,
       "pulls": {
-        "merged": 582,
-        "open": 52,
+        "merged": 585,
+        "open": 49,
         "closedUnmerged": 8
       },
       "issues": {
@@ -4972,7 +5115,7 @@
         "closed": 3
       },
       "ci": {
-        "success": 433,
+        "success": 439,
         "failure": 44,
         "other": 71
       },
@@ -4982,6 +5125,7 @@
           "total": 2802,
           "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276",
           "sha": "87a9803c8d8c88337dd16d9ad281520bcd3ba515",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:17:27Z",
           "artifact": "zeter-coverage"
         },
@@ -4990,6 +5134,7 @@
           "total": 3281,
           "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48269195766",
           "sha": "dbaf56400e1c9e88007ba661648084d2e115e0a1",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:18:15Z",
           "artifact": "zeter-coverage"
         },
@@ -4998,6 +5143,7 @@
           "total": 9654,
           "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671",
           "sha": "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:25:55Z",
           "artifact": "zeter-coverage"
         },
@@ -5006,6 +5152,7 @@
           "total": 4390,
           "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48269149806",
           "sha": "62ecfe016cd04e12dd7c7f142b0c5e0ff4ef0b25",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:17:33Z",
           "artifact": "zeter-coverage"
         },
@@ -5018,6 +5165,7 @@
           },
           "url": "https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786",
           "sha": "6dd56aa43deb14b0ffa74431eec2df2c5aa382a6",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:17:58Z",
           "artifact": "zeter-coverage"
         },
@@ -5036,6 +5184,7 @@
           },
           "url": "https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563",
           "sha": "22e64fd707ae01ecce2072b4c3d6576a3d852fd8",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:27:26Z",
           "artifact": "zeter-coverage"
         },
@@ -5048,6 +5197,7 @@
           },
           "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727",
           "sha": "db083b72f408aa9f83b37b1dd1e4b7000e96a9bf",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:18:19Z",
           "artifact": "zeter-coverage"
         },
@@ -5060,6 +5210,7 @@
           },
           "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954",
           "sha": "0b82db55f4b4c044c3f48f25f559708e402b5521",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:28:32Z",
           "artifact": "zeter-coverage"
         },
@@ -5072,6 +5223,7 @@
           },
           "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883",
           "sha": "0b8051487df078927ef5de6c24a340aebd4fc17b",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:18:14Z",
           "artifact": "zeter-coverage"
         },
@@ -5084,7 +5236,91 @@
           },
           "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048",
           "sha": "bfcba294f47419f1a7dfed19b3044c08129f11cf",
+          "branch": "main",
           "checkedAt": "2026-12-09T09:24:06Z",
+          "artifact": "zeter-coverage"
+        },
+        "BizPilot": {
+          "covered": 184,
+          "total": 3189,
+          "branches": {
+            "covered": 52,
+            "total": 85
+          },
+          "tests": {
+            "total": 1,
+            "passed": 1,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/BizPilot/actions/runs/48271411928",
+          "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:30:45Z",
+          "artifact": "zeter-coverage"
+        },
+        "CYBER-RACE": {
+          "covered": 3375,
+          "total": 7550,
+          "branches": {
+            "covered": 1797,
+            "total": 2065
+          },
+          "tests": {
+            "total": 28,
+            "passed": 28,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319",
+          "sha": "3f03acb1cbf31479ffe4d8ba52f5c169b835b1a2",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:38:49Z",
+          "artifact": "zeter-coverage"
+        },
+        "ForestHunter": {
+          "covered": 569,
+          "total": 3462,
+          "branches": {
+            "covered": 207,
+            "total": 340
+          },
+          "tests": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/ForestHunter/actions/runs/48270837546",
+          "sha": "5a9762ef824e271d76e6d40cb273e9c15faa09d7",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:31:35Z",
+          "artifact": "zeter-coverage"
+        },
+        "ZeTer-Photo-Editor": {
+          "covered": 26987,
+          "total": 35362,
+          "branches": {
+            "covered": 10022,
+            "total": 13213
+          },
+          "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285",
+          "sha": "6cea3e0cc349391bbb06b7a6b3a804e3b3f5c81e",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:40:15Z",
+          "artifact": "zeter-coverage"
+        },
+        "zeter-screen-recorder": {
+          "covered": 10164,
+          "total": 19326,
+          "branches": {
+            "covered": 2811,
+            "total": 5950
+          },
+          "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960",
+          "sha": "807c02dffcf4613f087ad59c294ddb8178dff8bc",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:29:47Z",
           "artifact": "zeter-coverage"
         }
       }
@@ -5239,7 +5475,10 @@
     }
   },
   "profileTraffic": {
-    "unavailable": [],
+    "unavailable": [
+      "traffic views: HTTP 403",
+      "traffic clones: HTTP 403"
+    ],
     "traffic": {
       "views": {
         "count": 2,

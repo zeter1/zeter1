@@ -1,6 +1,6 @@
 {
   "BizPilot": {
-    "sha": "dbf46945bf313306fa56762b22a85bddfc5e007e",
+    "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
     "rows": [
       [
         "278d98ddfc419f993d6c9ecb467c721f033cbcc4",
@@ -11,12 +11,20 @@
         "2026-09-25"
       ],
       [
+        "43c600d092af5db3f420aca2fc3d66ca72082645",
+        "2026-12-09"
+      ],
+      [
         "4e5950cbb711ded452c62bae4cc147ffdabb7502",
         "2026-09-25"
       ],
       [
         "7a9bed637e19715055e63e0211bc941aeeb50843",
         "2026-09-25"
+      ],
+      [
+        "9670104e57beed3b00e6b1cedb8eebf110b1dbb9",
+        "2026-12-09"
       ],
       [
         "bad704878a7193cbeffa3c91d7ea179cf52232e2",
@@ -174,7 +182,7 @@
     ]
   },
   "CYBER-RACE": {
-    "sha": "3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a",
+    "sha": "3f03acb1cbf31479ffe4d8ba52f5c169b835b1a2",
     "rows": [
       [
         "1363d73568bc155cda7fd3424be0bf5afb143399",
@@ -191,6 +199,10 @@
       [
         "3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a",
         "2026-11-19"
+      ],
+      [
+        "3f03acb1cbf31479ffe4d8ba52f5c169b835b1a2",
+        "2026-12-09"
       ],
       [
         "49ebd429ffc283125fdd39710be9cdde766a21e4",
@@ -1999,7 +2011,7 @@
     ]
   },
   "ZeTer-Photo-Editor": {
-    "sha": "dfdb851ca73561d0032b2269edc5db1d1272be2d",
+    "sha": "6cea3e0cc349391bbb06b7a6b3a804e3b3f5c81e",
     "rows": [
       [
         "00018bc51e00d856b41ab0389eba12948bb72d56",
@@ -3656,6 +3668,10 @@
       [
         "6cc2499182ce514c5e75ef421907fefcb17db0f2",
         "2026-10-15"
+      ],
+      [
+        "6cea3e0cc349391bbb06b7a6b3a804e3b3f5c81e",
+        "2026-12-09"
       ],
       [
         "6cef8dd0814eda2819bdb906231b149170da2897",

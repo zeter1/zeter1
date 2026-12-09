@@ -11,26 +11,26 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 
 | Metric | Value |
 | --- | ---: |
-| Commits (all time) | 1830 |
-| Commits over 7 days | 58 |
-| Commits over 30 days | 205 |
-| Commits over 90 days | 1743 |
-| Commits over 365 days | 1830 |
+| Commits (all time) | 1834 |
+| Commits over 7 days | 62 |
+| Commits over 30 days | 209 |
+| Commits over 90 days | 1747 |
+| Commits over 365 days | 1834 |
 | Active days (365) | 52 |
 | Current streak (365) | 1 |
 | Longest streak (365) | 11 |
 | Release asset downloads | 59 |
 | Non-prerelease releases | 2 |
 | Pre-releases | 8 |
-| Open PRs | 52 |
-| Merged PRs | 582 |
+| Open PRs | 49 |
+| Merged PRs | 585 |
 | Closed unmerged PRs | 8 |
 | Open issues | 1 |
 | Closed issues | 3 |
-| Successful CI (30 days) | 433 |
+| Successful CI (30 days) | 439 |
 | Failed CI (30 days) | 44 |
 | Other completed CI (30 days) | 71 |
-| CI success rate | 90.8% |
+| CI success rate | 90.9% |
 | Views (14 days) | 394 |
 | Clones (14 days) | 2249 |
 | Followers | 0 |
@@ -41,17 +41,17 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 
 | Project | Commits total / 30d | Releases / pre | Downloads | PR merged / open | Issues open / closed | CI success / failure |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 975 / 110 | 0 / 0 | 0 | 434 / 9 | 0 / 2 | 288 / 10 |
+| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 976 / 111 | 0 / 0 | 0 | 435 / 8 | 0 / 2 | 290 / 10 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 256 / 33 | 0 / 0 | 0 | 88 / 35 | 1 / 1 | 67 / 27 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 52 / 10 | 1 / 0 | 13 | 5 / 1 | 0 / 0 | 15 / 2 |
 | [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 36 / 3 | 0 / 1 | 12 | 1 / 0 | 0 / 0 | 3 / 0 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 3 | 0 / 1 | 6 | 1 / 0 | 0 / 0 | 4 / 0 |
-| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 12 / 4 | 0 / 0 | 0 | 0 / 1 | 0 / 0 | 2 / 1 |
+| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 5 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 4 / 1 |
 | [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 69 / 3 | 0 / 1 | 10 | 1 / 1 | 0 / 0 | 2 / 0 |
 | [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 31 / 3 | 0 / 1 | 8 | 1 / 1 | 0 / 0 | 5 / 0 |
-| [BizPilot](https://github.com/zeter1/BizPilot) | 10 / 1 | 0 / 0 | 0 | 1 / 1 | 0 / 0 | 2 / 0 |
+| [BizPilot](https://github.com/zeter1/BizPilot) | 12 / 3 | 0 / 0 | 0 | 2 / 0 | 0 / 0 | 3 / 0 |
 | [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 194 / 2 | 0 / 0 | 0 | 35 / 1 | 0 / 0 | 4 / 0 |
-| [Forest Hunter](https://github.com/zeter1/ForestHunter) | 27 / 18 | 0 / 0 | 0 | 8 / 0 | 0 / 0 | 16 / 0 |
+| [Forest Hunter](https://github.com/zeter1/ForestHunter) | 27 / 18 | 0 / 0 | 0 | 8 / 0 | 0 / 0 | 17 / 0 |
 | [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | 24 / 2 | 0 / 1 | 4 | 2 / 0 | 0 / 0 | 12 / 1 |
 | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | 37 / 4 | 0 / 1 | 2 | 2 / 0 | 0 / 0 | 5 / 3 |
 | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | 11 / 3 | 1 / 0 | 1 | 1 / 0 | 0 / 0 | 2 / 0 |
@@ -137,17 +137,17 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | Project | Lines | Branches | Tests: total / passed / failed / skipped | Checked (UTC) | SHA / CI |
 | --- | ---: | ---: | ---: | --- | --- |
-| ZeTer Photo Editor | — | — | — | — | — |
+| ZeTer Photo Editor | 76.3% (26987/35362) | 75.8% (10022/13213) | — | 2026-12-09 | [`6cea3e0cc349`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285) |
 | Zeter Video Editor | — | — | — | — | — |
-| ZeTer Screen Recorder | — | — | — | — | — |
+| ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | — | 2026-12-09 | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
 | Video Translator Pro | 65.5% (6323/9654) | — | — | 2026-12-09 | [`2cdb82aebb83`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671) |
 | ZeTer OS | 27.7% (12937/46727) | 61.3% (3464/5648) | — | 2026-12-09 | [`0b82db55f4b4`](https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954) |
-| CYBER RACE | — | — | — | — | — |
+| CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | 28 / 28 / 0 / 0 | 2026-12-09 | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | VoiceFlow | 26.7% (1174/4390) | — | — | 2026-12-09 | [`62ecfe016cd0`](https://github.com/zeter1/VoiceFlow/actions/runs/48269149806) |
 | BSOD Investigator | 28.9% (811/2802) | — | — | 2026-12-09 | [`87a9803c8d8c`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276) |
-| BizPilot | — | — | — | — | — |
+| BizPilot | 5.8% (184/3189) | 61.2% (52/85) | 1 / 1 / 0 / 0 | 2026-12-09 | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | 333 / 333 / 0 / 0 | 2026-12-09 | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
-| Forest Hunter | — | — | — | — | — |
+| Forest Hunter | 16.4% (569/3462) | 60.9% (207/340) | 3 / 3 / 0 / 0 | 2026-12-09 | [`5a9762ef824e`](https://github.com/zeter1/ForestHunter/actions/runs/48270837546) |
 | ZeTer Voice | 66.5% (5924/8911) | 52.1% (1452/2786) | — | 2026-12-09 | [`bfcba294f474`](https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048) |
 | ZeTer Video Downloader | 62.5% (6475/10364) | 55.4% (1864/3364) | — | 2026-12-09 | [`0b8051487df0`](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883) |
 | ZeTer Media Converter | 17.4% (700/4014) | 2.0% (23/1170) | — | 2026-12-09 | [`db083b72f408`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727) |
@@ -158,11 +158,16 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | UTC date | Project | Lines | Branches | SHA / CI |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-09 | ZeTer Photo Editor | 76.3% (26987/35362) | 75.8% (10022/13213) | [`6cea3e0cc349`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285) |
+| 2026-12-09 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
 | 2026-12-09 | Video Translator Pro | 65.5% (6323/9654) | — | [`2cdb82aebb83`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671) |
 | 2026-12-09 | ZeTer OS | 27.7% (12937/46727) | 61.3% (3464/5648) | [`0b82db55f4b4`](https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954) |
+| 2026-12-09 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-09 | VoiceFlow | 26.7% (1174/4390) | — | [`62ecfe016cd0`](https://github.com/zeter1/VoiceFlow/actions/runs/48269149806) |
 | 2026-12-09 | BSOD Investigator | 28.9% (811/2802) | — | [`87a9803c8d8c`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276) |
+| 2026-12-09 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-09 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
+| 2026-12-09 | Forest Hunter | 16.4% (569/3462) | 60.9% (207/340) | [`5a9762ef824e`](https://github.com/zeter1/ForestHunter/actions/runs/48270837546) |
 | 2026-12-09 | ZeTer Voice | 66.5% (5924/8911) | 52.1% (1452/2786) | [`bfcba294f474`](https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048) |
 | 2026-12-09 | ZeTer Video Downloader | 62.5% (6475/10364) | 55.4% (1864/3364) | [`0b8051487df0`](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883) |
 | 2026-12-09 | ZeTer Media Converter | 17.4% (700/4014) | 2.0% (23/1170) | [`db083b72f408`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727) |
@@ -187,7 +192,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | UTC date | Projects | Stars | Forks | Followers | Commits | Downloads | Releases | Views 14d | Clones 14d | Merged PRs | Open issues | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-09 | 16 | 1 | 1 | 0 | 1830 | 59 | 10 | 394 | 2249 | 582 | 1 | 433 / 44 |
+| 2026-12-09 | 16 | 1 | 1 | 0 | 1834 | 59 | 10 | 394 | 2249 | 585 | 1 | 439 / 44 |
 
 ## Methodology and limitations
 
@@ -201,9 +206,38 @@ History is real daily observations only; removed releases and rewritten history 
 
 ## Unavailable sources
 
-- ZeTer Photo Editor: coverage: no supported exact-head coverage artifact
+- ZeTer Photo Editor: traffic views: HTTP 403
+- ZeTer Photo Editor: traffic clones: HTTP 403
+- Zeter Video Editor: traffic views: HTTP 403
+- Zeter Video Editor: traffic clones: HTTP 403
 - Zeter Video Editor: coverage: no supported exact-head coverage artifact
-- ZeTer Screen Recorder: coverage: no supported exact-head coverage artifact
-- CYBER RACE: coverage: no supported exact-head coverage artifact
-- BizPilot: coverage: no supported exact-head coverage artifact
-- Forest Hunter: coverage: no supported exact-head coverage artifact
+- ZeTer Screen Recorder: traffic views: HTTP 403
+- ZeTer Screen Recorder: traffic clones: HTTP 403
+- Video Translator Pro: traffic views: HTTP 403
+- Video Translator Pro: traffic clones: HTTP 403
+- ZeTer OS: traffic views: HTTP 403
+- ZeTer OS: traffic clones: HTTP 403
+- CYBER RACE: traffic views: HTTP 403
+- CYBER RACE: traffic clones: HTTP 403
+- VoiceFlow: traffic views: HTTP 403
+- VoiceFlow: traffic clones: HTTP 403
+- BSOD Investigator: traffic views: HTTP 403
+- BSOD Investigator: traffic clones: HTTP 403
+- BizPilot: traffic views: HTTP 403
+- BizPilot: traffic clones: HTTP 403
+- ZAP ZONE: traffic views: HTTP 403
+- ZAP ZONE: traffic clones: HTTP 403
+- Forest Hunter: traffic views: HTTP 403
+- Forest Hunter: traffic clones: HTTP 403
+- ZeTer Voice: traffic views: HTTP 403
+- ZeTer Voice: traffic clones: HTTP 403
+- ZeTer Video Downloader: traffic views: HTTP 403
+- ZeTer Video Downloader: traffic clones: HTTP 403
+- ZeTer Media Converter: traffic views: HTTP 403
+- ZeTer Media Converter: traffic clones: HTTP 403
+- Windows PC Locker: traffic views: HTTP 403
+- Windows PC Locker: traffic clones: HTTP 403
+- Vacancy Parser Pro: traffic views: HTTP 403
+- Vacancy Parser Pro: traffic clones: HTTP 403
+- zeter1: traffic views: HTTP 403
+- zeter1: traffic clones: HTTP 403
