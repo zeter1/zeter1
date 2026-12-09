@@ -1,6 +1,6 @@
 ## 2026-12-09 — ZeTer Hybrid Portfolio / Гибридное портфолио
 
-- Двуязычный профиль с карточками, оригинальными скриншотами, проверяемыми данными и ссылками на демо. / Bilingual profile with cards, repository screenshots, verifiable metadata and live-demo links.
+- Двуязычный профиль: веб-разработчик и разработчик ПО, полный каталог публичных проектов, оригинальные скриншоты и проверяемые данные; без декоративных логотипов. / Bilingual profile: Web & Software Developer, complete public project catalog, original screenshots and verifiable data; no decorative logos.
 - Единый каталог JSON, генерация SVG и README, проверка и плановое обновление метаданных. / Shared JSON catalog, SVG and README generation, validation and scheduled metadata refresh.
 - Сохранены исходные доказательства, история, руководства и контакты; добавлен стандарт оформления приложений. / Preserved evidence, history, guides and contacts; added repository documentation standard.
 

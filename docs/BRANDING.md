@@ -5,13 +5,13 @@
 ## Design / Дизайн
 
 - Navy `#0b1321`, surface `#142133`, teal `#43d6c6`, violet `#a99bff`; light background `#eef4f7`.
-- Native Markdown headings, accessible image alt text, two-column cards, compact technology labels; avoid fake metrics and remote tracking counters.
-- Real screenshots must come from a verified app or repository and be labeled as screenshots. Brand SVGs are not product screenshots. Prefer commit-pinned screenshot URLs.
+- Native Markdown headings, accessible image alt text, two-column text entries, compact technology labels; avoid fake metrics and remote tracking counters.
+- Use real screenshots only, sourced from a verified app or repository. Prefer commit-pinned screenshot URLs. Do not generate decorative project logos, placeholder screenshots or branded SVG cards.
 
 ## Application README contract / Стандарт README приложения
 
 1. Product title and language navigation (RU / EN where supported).
-2. One-line purpose; actual screenshot when available.
+2. One-line purpose; actual screenshot when available. Do not insert new decorative logos.
 3. Primary action: verified web demo or Releases, clearly distinguishing stable and pre-release. No download link for unreleased source.
 4. Quick start, requirements, data handling and limitations.
 5. Features, architecture, tests, release history and support.

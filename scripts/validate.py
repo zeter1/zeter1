@@ -12,5 +12,5 @@ for f in ['README.md', 'README_EN.md']:
         if '://' not in link and not link.startswith(('mailto:', '#')):
             assert (root / link.split('#')[0]).is_file(), (f, link)
     for p in projects:
-        assert f'assets/cards/{p["repo"]}.svg' in text, (f,p['repo'])
+        assert f'href="https://github.com/zeter1/{p["repo"]}"' in text, (f,p['repo'])
 print(f'Validated local links, SVG XML and {len(projects)} bilingual cards')

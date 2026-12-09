@@ -3,13 +3,15 @@
 
 # Дмитрий Колесниченко
 
+**Веб-разработчик и разработчик ПО**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-ru-light.svg">
-  <img src="assets/hero-ru-light.svg" alt="Дмитрий Колесниченко — разработчик ПО" width="100%">
+  <img src="assets/hero-ru-light.svg" alt="Дмитрий Колесниченко — Веб-разработчик и разработчик ПО" width="100%">
 </picture>
 
-Разрабатываю веб- и Windows-приложения, мультимедийные инструменты и локальные AI-решения. Фокус — архитектура, сохранность данных, системные интеграции и проверяемые результаты.
+Разрабатываю сайты и веб-приложения, настольное ПО для Windows, мультимедийные инструменты и локальные AI-решения. Фокус — архитектура, сохранность данных, системные интеграции и проверяемые результаты.
 
 **[Портфолио и онлайн-демо](https://dkoles.com/) · [LinkedIn](https://www.linkedin.com/in/zeter/) · [Telegram](https://t.me/zeter1) · [Email](mailto:zeter11@gmail.com)**
 
@@ -17,22 +19,20 @@
 
 ## Экосистема ZeTer
 
-Онлайн-демо, исходники и опубликованные сборки. Скриншоты взяты из репозиториев и закреплены за ревизиями; брендовые SVG не изображают интерфейс.
+Полный каталог публичных разработок на GitHub: онлайн-демо, исходники и опубликованные сборки. Реальные скриншоты взяты из репозиториев и закреплены за ревизиями.
 
 ### Графика и видео
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/ZeTer-Photo-Editor"><img src="assets/cards/ZeTer-Photo-Editor.svg" alt="ZeTer Photo Editor" width="100%"></a><br>
-<strong>ZeTer Photo Editor</strong><br>
+<strong><a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a></strong><br>
 Графический редактор со слоями, масками и управлением цветом.<br><sub>JavaScript · Canvas · ICC · PSD/PSB</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Photo-Editor">Код</a> · <a href="https://dkoles.com/servisi/PhotoEditor/index.html">Демо</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/ZeTer-Photo-Editor/releases">Нет опубликованного релиза</a><br><a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48249765946">CI: success · 70c7a1f0</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/zeter-video-editor"><img src="assets/cards/zeter-video-editor.svg" alt="Zeter Video Editor" width="100%"></a><br>
-<strong>Zeter Video Editor</strong><br>
+<strong><a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a></strong><br>
 Многодорожечный видеоредактор; Alpha, публичный релиз пока отсутствует.<br><sub>Rust · Tauri · React · TypeScript · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/zeter-video-editor">Код</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/zeter-video-editor/releases">Нет опубликованного релиза</a><br><a href="https://github.com/zeter1/zeter-video-editor/actions/runs/47623334632">CI: success · 9d171a06</a></sub>
@@ -40,17 +40,15 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/zeter-screen-recorder"><img src="assets/cards/zeter-screen-recorder.svg" alt="ZeTer Screen Recorder" width="100%"></a><br>
+<strong><a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder — скриншот" width="100%"></a><br>
-<strong>ZeTer Screen Recorder</strong><br>
 Запись экрана и звука, скриншоты, восстановление захвата.<br><sub>Python · FFmpeg · WinAPI · NVENC</sub><br><br>
 <a href="https://github.com/zeter1/zeter-screen-recorder">Код</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-ff9bcc8">Релиз build-ff9bcc8</a><br><a href="https://github.com/zeter1/zeter-screen-recorder/actions/runs/47542304287">CI: success · 7371ca3f</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/ZeTer-Video-Downloader"><img src="assets/cards/ZeTer-Video-Downloader.svg" alt="ZeTer Video Downloader" width="100%"></a><br>
+<strong><a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader — скриншот" width="100%"></a><br>
-<strong>ZeTer Video Downloader</strong><br>
 Очередь загрузки и обработки видео и аудио.<br><sub>Python · yt-dlp · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Video-Downloader">Код</a><br>
 <sub><a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-e27ca02">Предрелиз build-e27ca02</a><br><a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/47627511942">CI: success · e27ca021</a></sub>
@@ -58,8 +56,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/ZeTer-Media-Converter"><img src="assets/cards/ZeTer-Media-Converter.svg" alt="ZeTer Media Converter" width="100%"></a><br>
-<strong>ZeTer Media Converter</strong><br>
+<strong><a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a></strong><br>
 Конвертация, объединение и проверка медиарезультатов.<br><sub>Python · Tkinter · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Media-Converter">Код</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5">Релиз v3.3.5</a><br><a href="https://github.com/zeter1/ZeTer-Media-Converter/actions">CI: нет подтверждения для HEAD</a></sub>
@@ -73,15 +70,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/Video-Translator-Pro"><img src="assets/cards/Video-Translator-Pro.svg" alt="Video Translator Pro" width="100%"></a><br>
-<strong>Video Translator Pro</strong><br>
+<strong><a href="https://github.com/zeter1/Video-Translator-Pro">Video Translator Pro</a></strong><br>
 Перевод и озвучивание видео; Pause Sync, очередь и checkpoints.<br><sub>Python · Whisper · TTS · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/Video-Translator-Pro">Код</a> · <a href="https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/Video-Translator-Pro/releases/tag/build-8685f7a">Предрелиз build-8685f7a</a><br><a href="https://github.com/zeter1/Video-Translator-Pro/actions/runs/43923984586">CI: success · fdcc0461</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/VoiceFlow"><img src="assets/cards/VoiceFlow.svg" alt="VoiceFlow" width="100%"></a><br>
-<strong>VoiceFlow</strong><br>
+<strong><a href="https://github.com/zeter1/VoiceFlow">VoiceFlow</a></strong><br>
 Локальная диктовка и вставка текста в активное окно Windows.<br><sub>Python · faster-whisper · Windows API</sub><br><br>
 <a href="https://github.com/zeter1/VoiceFlow">Код</a> · <a href="https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/VoiceFlow/releases/tag/build-24e5f12">Предрелиз build-24e5f12</a><br><a href="https://github.com/zeter1/VoiceFlow/actions">CI: нет подтверждения для HEAD</a></sub>
@@ -89,9 +84,8 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/ZeTer-Voice"><img src="assets/cards/ZeTer-Voice.svg" alt="ZeTer Voice" width="100%"></a><br>
+<strong><a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice — скриншот" width="100%"></a><br>
-<strong>ZeTer Voice</strong><br>
 Озвучивание текстов и экспорт MP3 на Windows.<br><sub>Python · Windows SAPI · FFmpeg</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-Voice">Код</a><br>
 <sub><a href="https://github.com/zeter1/ZeTer-Voice/releases/tag/build-cbe5869">Предрелиз build-cbe5869</a><br><a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/46158694016">CI: success · cbe58693</a></sub>
@@ -105,16 +99,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/ZeTer-OS"><img src="assets/cards/ZeTer-OS.svg" alt="ZeTer OS" width="100%"></a><br>
+<strong><a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg" alt="ZeTer OS — скриншот" width="100%"></a><br>
-<strong>ZeTer OS</strong><br>
 Local-first рабочее пространство с окнами, задачами и файлами.<br><sub>JavaScript · Python · pywebview</sub><br><br>
 <a href="https://github.com/zeter1/ZeTer-OS">Код</a> · <a href="https://dkoles.com/zeteros/index.html">Демо</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/ZeTer-OS/releases/tag/build-716b63a5ad809bf1d6ed575decfc476eff60b49c-43907562979-1">Предрелиз build-716b63a5ad809bf1d6ed575decfc476eff60b49c-43907562979-1</a><br><a href="https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499">CI: success · 761e3d29</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/BizPilot"><img src="assets/cards/BizPilot.svg" alt="BizPilot" width="100%"></a><br>
-<strong>BizPilot</strong><br>
+<strong><a href="https://github.com/zeter1/BizPilot">BizPilot</a></strong><br>
 Local-first CRM, заказы, счета и прогноз денежного потока.<br><sub>JavaScript · localStorage</sub><br><br>
 <a href="https://github.com/zeter1/BizPilot">Код</a> · <a href="https://dkoles.com/portfolio/bizpilot/index.html">Демо</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/BizPilot/releases">Нет опубликованного релиза</a><br><a href="https://github.com/zeter1/BizPilot/actions">CI: нет подтверждения для HEAD</a></sub>
@@ -122,8 +114,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/Vacancy-Parser-Pro"><img src="assets/cards/Vacancy-Parser-Pro.svg" alt="Vacancy Parser Pro" width="100%"></a><br>
-<strong>Vacancy Parser Pro</strong><br>
+<strong><a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a></strong><br>
 Агрегирование вакансий, фильтрация, дедупликация и экспорт.<br><sub>Python · Tkinter · Excel</sub><br><br>
 <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Код</a><br>
 <sub><a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases/tag/build-0560f78">Предрелиз build-0560f78</a><br><a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions">CI: нет подтверждения для HEAD</a></sub>
@@ -137,15 +128,13 @@ Local-first CRM, заказы, счета и прогноз денежного �
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/BSOD-Investigator"><img src="assets/cards/BSOD-Investigator.svg" alt="BSOD Investigator" width="100%"></a><br>
-<strong>BSOD Investigator</strong><br>
+<strong><a href="https://github.com/zeter1/BSOD-Investigator">BSOD Investigator</a></strong><br>
 Расследование сбоев Windows с оценкой уверенности диагностических гипотез.<br><sub>Python · WinDbg/CDB · Event Log</sub><br><br>
 <a href="https://github.com/zeter1/BSOD-Investigator">Код</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/BSOD-Investigator/releases/tag/build-14e9327">Предрелиз build-14e9327</a><br><a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/43923713878">CI: success · 1f9f13d8</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/Windows-PC-Locker"><img src="assets/cards/Windows-PC-Locker.svg" alt="Windows PC Locker" width="100%"></a><br>
-<strong>Windows PC Locker</strong><br>
+<strong><a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a></strong><br>
 Блокировка Windows и предотвращение сна во время фоновых задач.<br><sub>Python · WinAPI · WTS</sub><br><br>
 <a href="https://github.com/zeter1/Windows-PC-Locker">Код</a><br>
 <sub><a href="https://github.com/zeter1/Windows-PC-Locker/releases/tag/build-5dc6558">Предрелиз build-5dc6558</a><br><a href="https://github.com/zeter1/Windows-PC-Locker/actions">CI: нет подтверждения для HEAD</a></sub>
@@ -158,17 +147,15 @@ Local-first CRM, заказы, счета и прогноз денежного �
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/CYBER-RACE"><img src="assets/cards/CYBER-RACE.svg" alt="CYBER RACE" width="100%"></a><br>
+<strong><a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE — скриншот" width="100%"></a><br>
-<strong>CYBER RACE</strong><br>
 3D-гонки, автомобильный бой, AI-соперники и replay.<br><sub>JavaScript · Three.js · WebGL</sub><br><br>
 <a href="https://github.com/zeter1/CYBER-RACE">Код</a> · <a href="https://dkoles.com/Games/cyber-race/index.html">Демо</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Технический обзор</a><br>
 <sub><a href="https://github.com/zeter1/CYBER-RACE/releases">Нет опубликованного релиза</a><br><a href="https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028">CI: success · 3cd24e2e</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/ZAP-ZONE"><img src="assets/cards/ZAP-ZONE.svg" alt="ZAP ZONE" width="100%"></a><br>
+<strong><a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE — скриншот" width="100%"></a><br>
-<strong>ZAP ZONE</strong><br>
 Браузерный командный 3D FPS с AI-ботами.<br><sub>JavaScript · Three.js · WebGL</sub><br><br>
 <a href="https://github.com/zeter1/ZAP-ZONE">Код</a> · <a href="https://dkoles.com/Games/ZAP_ZONE/index.html">Демо</a><br>
 <sub><a href="https://github.com/zeter1/ZAP-ZONE/releases">Нет опубликованного релиза</a><br><a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/46891864988">CI: success · 831357ce</a></sub>
@@ -176,9 +163,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/zeter1/ForestHunter"><img src="assets/cards/ForestHunter.svg" alt="Forest Hunter" width="100%"></a><br>
+<strong><a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a></strong><br>
 <a href="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter — скриншот" width="100%"></a><br>
-<strong>Forest Hunter</strong><br>
 3D-игра с контрактами, развитием персонажа и боссом.<br><sub>JavaScript · Three.js · WebGL</sub><br><br>
 <a href="https://github.com/zeter1/ForestHunter">Код</a> · <a href="https://dkoles.com/Games/ForestHunter/index.html">Демо</a><br>
 <sub><a href="https://github.com/zeter1/ForestHunter/releases">Нет опубликованного релиза</a><br><a href="https://github.com/zeter1/ForestHunter/actions/runs/47500923048">CI: success · b45daaac</a></sub>
