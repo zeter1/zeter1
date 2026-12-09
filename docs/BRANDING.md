@@ -5,7 +5,7 @@
 ## Design / Дизайн
 
 - Navy `#0b1321`, surface `#142133`, teal `#43d6c6`, violet `#a99bff`; light background `#eef4f7`.
-- Native Markdown headings, accessible image alt text, two-column text entries, compact technology labels; avoid fake metrics and remote tracking counters.
+- One native Markdown name and professional role, no duplicate graphic banner; accessible image alt text, two-column text entries, compact technology labels; avoid fake metrics and remote tracking counters.
 - Use real screenshots only, sourced from a verified app or repository. Prefer commit-pinned screenshot URLs. Do not generate decorative project logos, placeholder screenshots or branded SVG cards.
 
 ## Application README contract / Стандарт README приложения

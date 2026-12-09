@@ -5,12 +5,6 @@
 
 **Веб-разработчик и разработчик ПО**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-ru-light.svg">
-  <img src="assets/hero-ru-light.svg" alt="Дмитрий Колесниченко — Веб-разработчик и разработчик ПО" width="100%">
-</picture>
-
 Разрабатываю сайты и веб-приложения, настольное ПО для Windows, мультимедийные инструменты и локальные AI-решения. Фокус — архитектура, сохранность данных, системные интеграции и проверяемые результаты.
 
 **Контакты и социальные сети**

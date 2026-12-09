@@ -5,12 +5,6 @@
 
 **Web & Software Developer**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg">
-  <img src="assets/hero-en-light.svg" alt="Dmitry Kolesnichenko — Web &amp; Software Developer" width="100%">
-</picture>
-
 I build websites and web applications, Windows desktop software, multimedia tools and local AI solutions. My focus is architecture, data integrity, system integration and verifiable results.
 
 **Contacts & social profiles**

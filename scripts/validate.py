@@ -11,7 +11,7 @@ for f in ['README.md', 'README_EN.md']:
     for link in re.findall(r'\]\(([^ )]+)\)', text) + re.findall(r'(?:src|srcset|href)="([^"]+)"', text):
         if '://' not in link and not link.startswith(('mailto:', '#')):
             assert (root / link.split('#')[0]).is_file(), (f, link)
-    assert '<details>' not in text and '/releases/tag/' not in text, f
+    assert '<details>' not in text and '/releases/tag/' not in text and '<picture>' not in text and 'assets/hero-' not in text, f
     for contact in re.findall(r'\]\((https://[^)]+|mailto:[^)]+)\)', text.split('## ', 1)[0]):
         if contact.startswith('mailto:') or any(domain in contact for domain in ['dkoles.com/', 'linkedin.com/', 't.me/', 'facebook.com/', 'vk.ru/', 'instagram.com/', 'tenchat.ru/', 'x.com/', 'threads.com/', 'ok.ru/']):
             assert text.count(']('+contact+')') >= 2, (f, contact)
