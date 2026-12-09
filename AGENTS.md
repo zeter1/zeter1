@@ -11,3 +11,5 @@ This repository owns the GitHub profile and project navigation, not the applicat
 - Edit `data/projects.json` and `scripts/generate.mjs`, then run `node scripts/generate.mjs`; never hand-edit generated entrypoints.
 - Run `node scripts/generate.mjs --check` and `python3 scripts/validate.py`; see `docs/BRANDING.md` and `docs/PROJECT.md`.
 - Do not invent screenshots or report CI from a different SHA as current.
+
+- Do not infer metrics from missing or partial API data. Preserve SHA-deduplicated account commit scope, date windows, and actual observation history; see `docs/DASHBOARD_METHOD.md`.

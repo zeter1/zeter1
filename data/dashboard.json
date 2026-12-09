@@ -1,0 +1,2005 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-09",
+  "followers": 0,
+  "commits": {
+    "total": 1809,
+    "periods": {
+      "7": 37,
+      "30": 184,
+      "90": 1722,
+      "365": 1809
+    },
+    "daily": {
+      "2026-11-15": 13,
+      "2026-09-26": 58,
+      "2026-10-22": 81,
+      "2026-09-25": 200,
+      "2026-10-15": 76,
+      "2026-10-01": 30,
+      "2026-11-02": 6,
+      "2026-10-10": 100,
+      "2026-10-23": 26,
+      "2026-11-11": 16,
+      "2026-10-18": 44,
+      "2026-11-03": 18,
+      "2026-11-16": 46,
+      "2026-10-14": 82,
+      "2026-09-27": 44,
+      "2026-10-19": 40,
+      "2026-11-24": 26,
+      "2026-10-16": 6,
+      "2026-09-29": 68,
+      "2026-10-11": 213,
+      "2026-09-28": 42,
+      "2026-12-05": 24,
+      "2026-10-26": 12,
+      "2026-11-23": 24,
+      "2026-10-08": 11,
+      "2026-11-04": 10,
+      "2026-09-24": 44,
+      "2026-10-02": 6,
+      "2026-12-06": 9,
+      "2026-10-20": 15,
+      "2026-11-07": 19,
+      "2026-10-07": 16,
+      "2026-12-09": 2,
+      "2026-10-06": 38,
+      "2026-10-13": 15,
+      "2026-10-12": 51,
+      "2026-11-20": 6,
+      "2026-11-19": 3,
+      "2026-09-23": 6,
+      "2026-08-15": 1,
+      "2026-09-16": 76,
+      "2026-09-21": 13,
+      "2026-09-12": 4,
+      "2026-08-12": 29,
+      "2026-09-13": 10,
+      "2026-12-03": 2,
+      "2026-08-16": 56,
+      "2026-09-30": 44,
+      "2026-10-03": 12,
+      "2026-10-09": 2,
+      "2026-12-02": 13,
+      "2026-08-23": 1
+    },
+    "months": [
+      {
+        "month": "2026-01",
+        "count": 0
+      },
+      {
+        "month": "2026-02",
+        "count": 0
+      },
+      {
+        "month": "2026-03",
+        "count": 0
+      },
+      {
+        "month": "2026-04",
+        "count": 0
+      },
+      {
+        "month": "2026-05",
+        "count": 0
+      },
+      {
+        "month": "2026-06",
+        "count": 0
+      },
+      {
+        "month": "2026-07",
+        "count": 0
+      },
+      {
+        "month": "2026-08",
+        "count": 87
+      },
+      {
+        "month": "2026-09",
+        "count": 609
+      },
+      {
+        "month": "2026-10",
+        "count": 876
+      },
+      {
+        "month": "2026-11",
+        "count": 187
+      },
+      {
+        "month": "2026-12",
+        "count": 50
+      }
+    ],
+    "activeDays": 52,
+    "currentStreak": 1,
+    "longestStreak": 11,
+    "futureDated": 0
+  },
+  "repositories": {
+    "ZeTer-Photo-Editor": {
+      "sha": "70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684",
+      "updated": "2026-12-09",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 0,
+        "stable": 0,
+        "pre": 0,
+        "downloads": 0,
+        "assets": 0
+      },
+      "commits": {
+        "total": 974,
+        "periods": {
+          "7": 23,
+          "30": 109,
+          "90": 974,
+          "365": 974
+        },
+        "daily": {
+          "2026-11-15": 10,
+          "2026-09-26": 58,
+          "2026-10-22": 71,
+          "2026-09-25": 95,
+          "2026-10-15": 64,
+          "2026-10-01": 17,
+          "2026-11-02": 6,
+          "2026-10-10": 97,
+          "2026-10-23": 24,
+          "2026-11-11": 12,
+          "2026-10-18": 44,
+          "2026-11-03": 18,
+          "2026-11-16": 22,
+          "2026-10-14": 52,
+          "2026-09-27": 44,
+          "2026-10-19": 36,
+          "2026-11-24": 22,
+          "2026-10-16": 6,
+          "2026-09-29": 34,
+          "2026-10-11": 90,
+          "2026-09-28": 11,
+          "2026-12-05": 15,
+          "2026-10-26": 9,
+          "2026-11-23": 20,
+          "2026-10-08": 11,
+          "2026-11-04": 10,
+          "2026-09-24": 25,
+          "2026-10-02": 6,
+          "2026-12-06": 7,
+          "2026-10-20": 13,
+          "2026-11-07": 14,
+          "2026-10-07": 10,
+          "2026-12-09": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 0
+          },
+          {
+            "month": "2026-09",
+            "count": 267
+          },
+          {
+            "month": "2026-10",
+            "count": 550
+          },
+          {
+            "month": "2026-11",
+            "count": 134
+          },
+          {
+            "month": "2026-12",
+            "count": 23
+          }
+        ],
+        "activeDays": 33,
+        "currentStreak": 1,
+        "longestStreak": 6,
+        "futureDated": 0
+      },
+      "languages": {
+        "JavaScript": 7014797,
+        "CSS": 53399,
+        "Python": 49027,
+        "HTML": 44130,
+        "Shell": 282,
+        "Batchfile": 68
+      },
+      "pulls": {
+        "merged": 433,
+        "open": 9,
+        "closedUnmerged": 3
+      },
+      "issues": {
+        "open": 0,
+        "closed": 2
+      },
+      "ci": {
+        "success": 286,
+        "failure": 10,
+        "other": 45
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "zeter-video-editor": {
+      "sha": "9d171a064f17e1e8750d7b7fbc78c777ac1db49e",
+      "updated": "2026-12-06",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 0,
+        "stable": 0,
+        "pre": 0,
+        "downloads": 0,
+        "assets": 0
+      },
+      "commits": {
+        "total": 256,
+        "periods": {
+          "7": 2,
+          "30": 33,
+          "90": 256,
+          "365": 256
+        },
+        "daily": {
+          "2026-10-06": 38,
+          "2026-10-13": 15,
+          "2026-10-11": 92,
+          "2026-10-12": 51,
+          "2026-11-16": 8,
+          "2026-10-07": 6,
+          "2026-11-24": 4,
+          "2026-11-20": 6,
+          "2026-11-11": 4,
+          "2026-12-05": 1,
+          "2026-10-14": 12,
+          "2026-11-15": 3,
+          "2026-11-23": 4,
+          "2026-10-15": 3,
+          "2026-11-07": 4,
+          "2026-10-10": 2,
+          "2026-12-06": 1,
+          "2026-11-19": 2
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 0
+          },
+          {
+            "month": "2026-09",
+            "count": 0
+          },
+          {
+            "month": "2026-10",
+            "count": 219
+          },
+          {
+            "month": "2026-11",
+            "count": 35
+          },
+          {
+            "month": "2026-12",
+            "count": 2
+          }
+        ],
+        "activeDays": 18,
+        "currentStreak": 0,
+        "longestStreak": 6,
+        "futureDated": 0
+      },
+      "languages": {
+        "TypeScript": 1430799,
+        "Rust": 819811,
+        "CSS": 46494,
+        "JavaScript": 20195,
+        "PowerShell": 14625,
+        "HTML": 305
+      },
+      "pulls": {
+        "merged": 88,
+        "open": 34,
+        "closedUnmerged": 4
+      },
+      "issues": {
+        "open": 1,
+        "closed": 1
+      },
+      "ci": {
+        "success": 67,
+        "failure": 26,
+        "other": 20
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "zeter-screen-recorder": {
+      "sha": "7371ca3f011ade4e8bdbb5afc638fd7358b66da5",
+      "updated": "2026-12-05",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 1,
+        "pre": 0,
+        "downloads": 13,
+        "assets": 2
+      },
+      "commits": {
+        "total": 51,
+        "periods": {
+          "7": 8,
+          "30": 9,
+          "90": 43,
+          "365": 51
+        },
+        "daily": {
+          "2026-09-23": 6,
+          "2026-08-15": 1,
+          "2026-09-16": 9,
+          "2026-09-21": 13,
+          "2026-09-24": 1,
+          "2026-09-12": 3,
+          "2026-08-12": 7,
+          "2026-09-13": 1,
+          "2026-12-05": 6,
+          "2026-11-16": 1,
+          "2026-10-11": 1,
+          "2026-12-03": 2
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 8
+          },
+          {
+            "month": "2026-09",
+            "count": 33
+          },
+          {
+            "month": "2026-10",
+            "count": 1
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 8
+          }
+        ],
+        "activeDays": 12,
+        "currentStreak": 0,
+        "longestStreak": 2,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 2285897,
+        "PowerShell": 4221,
+        "Batchfile": 195
+      },
+      "pulls": {
+        "merged": 4,
+        "open": 1,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 12,
+        "failure": 2,
+        "other": 1
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "Video-Translator-Pro": {
+      "sha": "fdcc0461ada5574478ded9e76d1d588976b16f3b",
+      "updated": "2026-11-16",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 12,
+        "assets": 2
+      },
+      "commits": {
+        "total": 34,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 23,
+          "365": 34
+        },
+        "daily": {
+          "2026-08-16": 11,
+          "2026-09-16": 8,
+          "2026-09-29": 4,
+          "2026-10-11": 4,
+          "2026-09-24": 2,
+          "2026-10-14": 2,
+          "2026-09-13": 1,
+          "2026-09-12": 1,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 11
+          },
+          {
+            "month": "2026-09",
+            "count": 16
+          },
+          {
+            "month": "2026-10",
+            "count": 6
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 9,
+        "currentStreak": 0,
+        "longestStreak": 2,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 1278696,
+        "Batchfile": 4389
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 1,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "ZeTer-OS": {
+      "sha": "761e3d29c8778b7d4f2659ff11a6bc03a63baff6",
+      "updated": "2026-12-09",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 6,
+        "assets": 2
+      },
+      "commits": {
+        "total": 53,
+        "periods": {
+          "7": 1,
+          "30": 2,
+          "90": 46,
+          "365": 53
+        },
+        "daily": {
+          "2026-10-14": 16,
+          "2026-10-15": 8,
+          "2026-09-16": 6,
+          "2026-10-10": 1,
+          "2026-09-13": 2,
+          "2026-10-19": 4,
+          "2026-09-24": 2,
+          "2026-10-11": 1,
+          "2026-10-22": 2,
+          "2026-12-09": 1,
+          "2026-08-12": 6,
+          "2026-08-16": 1,
+          "2026-10-20": 2,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 7
+          },
+          {
+            "month": "2026-09",
+            "count": 10
+          },
+          {
+            "month": "2026-10",
+            "count": 34
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 1
+          }
+        ],
+        "activeDays": 14,
+        "currentStreak": 1,
+        "longestStreak": 2,
+        "futureDated": 0
+      },
+      "languages": {
+        "JavaScript": 3796863,
+        "Python": 982786,
+        "CSS": 432705,
+        "HTML": 25897,
+        "Batchfile": 15291,
+        "PowerShell": 6924
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 2,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "CYBER-RACE": {
+      "sha": "3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a",
+      "updated": "2026-11-19",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 0,
+        "stable": 0,
+        "pre": 0,
+        "downloads": 0,
+        "assets": 0
+      },
+      "commits": {
+        "total": 12,
+        "periods": {
+          "7": 0,
+          "30": 4,
+          "90": 12,
+          "365": 12
+        },
+        "daily": {
+          "2026-11-16": 3,
+          "2026-09-25": 7,
+          "2026-11-19": 1,
+          "2026-10-11": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 0
+          },
+          {
+            "month": "2026-09",
+            "count": 7
+          },
+          {
+            "month": "2026-10",
+            "count": 1
+          },
+          {
+            "month": "2026-11",
+            "count": 4
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 4,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "JavaScript": 820345,
+        "CSS": 83558,
+        "HTML": 51658
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 2,
+        "failure": 1,
+        "other": 4
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "VoiceFlow": {
+      "sha": "b6c11cf7971ccd3d04dc8a979c0854513870e766",
+      "updated": "2026-12-09",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 10,
+        "assets": 2
+      },
+      "commits": {
+        "total": 67,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 42,
+          "365": 67
+        },
+        "daily": {
+          "2026-08-16": 25,
+          "2026-09-25": 27,
+          "2026-09-24": 4,
+          "2026-09-16": 8,
+          "2026-09-13": 1,
+          "2026-11-16": 1,
+          "2026-10-11": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 25
+          },
+          {
+            "month": "2026-09",
+            "count": 40
+          },
+          {
+            "month": "2026-10",
+            "count": 1
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 7,
+        "currentStreak": 0,
+        "longestStreak": 2,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 416830
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 1,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 0,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "BSOD-Investigator": {
+      "sha": "1f9f13d863bbac9d0f2185889ea35795c675b247",
+      "updated": "2026-12-09",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 8,
+        "assets": 2
+      },
+      "commits": {
+        "total": 29,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 17,
+          "365": 29
+        },
+        "daily": {
+          "2026-09-24": 2,
+          "2026-08-12": 11,
+          "2026-09-16": 12,
+          "2026-11-16": 1,
+          "2026-10-11": 1,
+          "2026-08-16": 1,
+          "2026-09-13": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 12
+          },
+          {
+            "month": "2026-09",
+            "count": 15
+          },
+          {
+            "month": "2026-10",
+            "count": 1
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 7,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 229698,
+        "Batchfile": 7894
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 1,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 3,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "BizPilot": {
+      "sha": "dbf46945bf313306fa56762b22a85bddfc5e007e",
+      "updated": "2026-11-16",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 0,
+        "stable": 0,
+        "pre": 0,
+        "downloads": 0,
+        "assets": 0
+      },
+      "commits": {
+        "total": 10,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 10,
+          "365": 10
+        },
+        "daily": {
+          "2026-09-25": 7,
+          "2026-10-26": 1,
+          "2026-11-16": 1,
+          "2026-10-11": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 0
+          },
+          {
+            "month": "2026-09",
+            "count": 7
+          },
+          {
+            "month": "2026-10",
+            "count": 2
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 4,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "JavaScript": 321401,
+        "HTML": 136347,
+        "CSS": 127981,
+        "Shell": 3010
+      },
+      "pulls": {
+        "merged": 1,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 0,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "ZAP-ZONE": {
+      "sha": "831357ce8fb257f737fb9ac1ae50a44cda29b19e",
+      "updated": "2026-12-02",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 0,
+        "stable": 0,
+        "pre": 0,
+        "downloads": 0,
+        "assets": 0
+      },
+      "commits": {
+        "total": 193,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 193,
+          "365": 193
+        },
+        "daily": {
+          "2026-09-25": 56,
+          "2026-09-30": 44,
+          "2026-10-03": 12,
+          "2026-09-28": 31,
+          "2026-10-01": 13,
+          "2026-09-29": 30,
+          "2026-10-09": 2,
+          "2026-11-07": 1,
+          "2026-10-11": 3,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 0
+          },
+          {
+            "month": "2026-09",
+            "count": 161
+          },
+          {
+            "month": "2026-10",
+            "count": 30
+          },
+          {
+            "month": "2026-11",
+            "count": 2
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 10,
+        "currentStreak": 0,
+        "longestStreak": 4,
+        "futureDated": 0
+      },
+      "languages": {
+        "JavaScript": 1395239,
+        "Python": 157480,
+        "CSS": 101934,
+        "HTML": 45774
+      },
+      "pulls": {
+        "merged": 34,
+        "open": 1,
+        "closedUnmerged": 1
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 2,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "ForestHunter": {
+      "sha": "b45daaac046b8853a518df1b4cbad85ff484098a",
+      "updated": "2026-12-05",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 0,
+        "stable": 0,
+        "pre": 0,
+        "downloads": 0,
+        "assets": 0
+      },
+      "commits": {
+        "total": 25,
+        "periods": {
+          "7": 2,
+          "30": 16,
+          "90": 25,
+          "365": 25
+        },
+        "daily": {
+          "2026-12-02": 13,
+          "2026-09-25": 8,
+          "2026-12-05": 2,
+          "2026-10-11": 1,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 0
+          },
+          {
+            "month": "2026-09",
+            "count": 8
+          },
+          {
+            "month": "2026-10",
+            "count": 1
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 15
+          }
+        ],
+        "activeDays": 5,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "JavaScript": 269449,
+        "HTML": 27408,
+        "CSS": 12428
+      },
+      "pulls": {
+        "merged": 7,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 15,
+        "failure": 0,
+        "other": 1
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "ZeTer-Voice": {
+      "sha": "cbe5869325763bd906370077ec50390542e27206",
+      "updated": "2026-12-01",
+      "stars": 1,
+      "forks": 1,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 4,
+        "assets": 2
+      },
+      "commits": {
+        "total": 23,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 17,
+          "365": 23
+        },
+        "daily": {
+          "2026-09-16": 7,
+          "2026-10-26": 2,
+          "2026-10-15": 1,
+          "2026-09-13": 1,
+          "2026-08-16": 6,
+          "2026-10-11": 2,
+          "2026-09-24": 3,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 6
+          },
+          {
+            "month": "2026-09",
+            "count": 11
+          },
+          {
+            "month": "2026-10",
+            "count": 5
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 8,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 1188191,
+        "Batchfile": 5788
+      },
+      "pulls": {
+        "merged": 1,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 10,
+        "failure": 1,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "ZeTer-Video-Downloader": {
+      "sha": "e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03",
+      "updated": "2026-12-06",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 2,
+        "assets": 2
+      },
+      "commits": {
+        "total": 35,
+        "periods": {
+          "7": 1,
+          "30": 2,
+          "90": 28,
+          "365": 35
+        },
+        "daily": {
+          "2026-08-16": 6,
+          "2026-09-16": 7,
+          "2026-10-22": 8,
+          "2026-09-24": 3,
+          "2026-10-11": 5,
+          "2026-08-23": 1,
+          "2026-09-13": 1,
+          "2026-10-23": 2,
+          "2026-12-06": 1,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 7
+          },
+          {
+            "month": "2026-09",
+            "count": 11
+          },
+          {
+            "month": "2026-10",
+            "count": 15
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 1
+          }
+        ],
+        "activeDays": 10,
+        "currentStreak": 0,
+        "longestStreak": 2,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 1201303,
+        "Batchfile": 4164
+      },
+      "pulls": {
+        "merged": 1,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 3,
+        "failure": 3,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "ZeTer-Media-Converter": {
+      "sha": "4a9f9af710dd70c3bd05ca47688e616ac35f6da5",
+      "updated": "2026-11-16",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 1,
+        "pre": 0,
+        "downloads": 1,
+        "assets": 4
+      },
+      "commits": {
+        "total": 9,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 9,
+          "365": 9
+        },
+        "daily": {
+          "2026-10-11": 8,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 0
+          },
+          {
+            "month": "2026-09",
+            "count": 0
+          },
+          {
+            "month": "2026-10",
+            "count": 8
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 2,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 476814
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 0,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "Windows-PC-Locker": {
+      "sha": "be7a56c251e3ebd83ee0a9a2eb0eaad532f4c073",
+      "updated": "2026-12-09",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 2,
+        "assets": 3
+      },
+      "commits": {
+        "total": 19,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 13,
+          "365": 19
+        },
+        "daily": {
+          "2026-10-11": 1,
+          "2026-08-16": 6,
+          "2026-09-13": 1,
+          "2026-09-16": 9,
+          "2026-09-24": 1,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 6
+          },
+          {
+            "month": "2026-09",
+            "count": 11
+          },
+          {
+            "month": "2026-10",
+            "count": 1
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 6,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 65896,
+        "PowerShell": 23261,
+        "Batchfile": 2456
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 1,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 1,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    },
+    "Vacancy-Parser-Pro": {
+      "sha": "295fb79db6dcbbfc31af37c9845e593d13667594",
+      "updated": "2026-12-09",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "traffic views: HTTP 403",
+        "traffic clones: HTTP 403",
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 1,
+        "assets": 3
+      },
+      "commits": {
+        "total": 19,
+        "periods": {
+          "7": 0,
+          "30": 1,
+          "90": 14,
+          "365": 19
+        },
+        "daily": {
+          "2026-09-24": 1,
+          "2026-09-13": 1,
+          "2026-11-16": 1,
+          "2026-08-12": 5,
+          "2026-09-16": 10,
+          "2026-10-11": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 5
+          },
+          {
+            "month": "2026-09",
+            "count": 12
+          },
+          {
+            "month": "2026-10",
+            "count": 1
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 0
+          }
+        ],
+        "activeDays": 6,
+        "currentStreak": 0,
+        "longestStreak": 1,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 324762,
+        "PowerShell": 17478,
+        "Batchfile": 1476
+      },
+      "pulls": {
+        "merged": 0,
+        "open": 1,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 1,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": null,
+        "clones": null
+      },
+      "coverage": null
+    }
+  },
+  "history": [
+    {
+      "date": "2026-12-09",
+      "stars": 1,
+      "forks": 1,
+      "commits": 1809,
+      "downloads": 59,
+      "releases": 10,
+      "followers": 0
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+## 2026-12-09 — ZeTer Engineering Dashboard
+
+- Расширенная двуязычная панель GitHub API: коммиты, активность, релизы, загрузки, языки, PR, Issues, CI, трафик, наблюдаемая история и покрытие при наличии отчётов. / Bilingual API dashboard: commits, activity, releases, downloads, languages, PRs, issues, CI, traffic, observed history and coverage when available.
+- Собственные SVG для двух тем; неизвестные показатели явно обозначаются. / Native SVGs for both themes; unknown metrics are explicit.
+
 ## 2026-12-09 — ZeTer Hybrid Portfolio / Гибридное портфолио
 
 - Двуязычный профиль: веб-разработчик и разработчик ПО, полный каталог публичных проектов, оригинальные скриншоты и проверяемые данные; с адаптивным баннером без декоративного логотипа и дублирующего текстового заголовка. / Bilingual profile: Web & Software Developer, complete public project catalog, original screenshots and verifiable data; theme-aware banner without decorative logos or duplicate text heading.
