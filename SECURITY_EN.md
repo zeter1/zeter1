@@ -1,6 +1,6 @@
 **Язык / Language:** [Русский](SECURITY.md) · **English**
 
-[Profile](README_EN.md) · [Support](SUPPORT_EN.md) · [Contributing](CONTRIBUTING_EN.md)
+[Profile](README_EN.md) · [Support](SUPPORT_EN.md) · [Contributing](CONTRIBUTING_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
 
 # Security: reporting a potential vulnerability
 

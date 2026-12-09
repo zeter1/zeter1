@@ -1,3 +1,9 @@
+## 2026-12-09 — ZeTer Hybrid Portfolio / Гибридное портфолио
+
+- Двуязычный профиль с карточками, оригинальными скриншотами, проверяемыми данными и ссылками на демо. / Bilingual profile with cards, repository screenshots, verifiable metadata and live-demo links.
+- Единый каталог JSON, генерация SVG и README, проверка и плановое обновление метаданных. / Shared JSON catalog, SVG and README generation, validation and scheduled metadata refresh.
+- Сохранены исходные доказательства, история, руководства и контакты; добавлен стандарт оформления приложений. / Preserved evidence, history, guides and contacts; added repository documentation standard.
+
 ## 2026-12-09 — Инженерное портфолио / Engineering portfolio
 
 - Перестроены русская и английская страницы профиля: профессиональное позиционирование, избранные проекты, инженерные кейсы, карта компетенций и датированный срез CI с привязкой к ревизиям. / Restructured both profile pages around professional positioning, selected projects, engineering case studies, technical expertise and dated, revision-specific CI evidence.

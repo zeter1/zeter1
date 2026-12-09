@@ -1,6 +1,6 @@
 **Язык / Language:** **Русский** · [English](USER_GUIDE_EN.md)
 
-[Профиль](README.md) · **Программы** · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md)
+[Профиль](README.md) · **Программы** · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [Доказательства](docs/EVIDENCE.md)
 
 # Выбор, скачивание и запуск
 

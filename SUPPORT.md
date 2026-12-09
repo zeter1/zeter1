@@ -1,6 +1,6 @@
 **Язык / Language:** **Русский** · [English](SUPPORT_EN.md)
 
-[Профиль](README.md) · [Программы](USER_GUIDE.md) · [Технический обзор](REVIEW_GUIDE.md) · **Поддержка**
+[Профиль](README.md) · [Программы](USER_GUIDE.md) · [Технический обзор](REVIEW_GUIDE.md) · **Поддержка** · [Доказательства](docs/EVIDENCE.md)
 
 # Поддержка и сообщения об ошибках
 

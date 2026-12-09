@@ -1,6 +1,6 @@
 **Язык / Language:** **Русский** · [English](PROJECTS_EN.md)
 
-[Профиль](README.md) · [Программы](USER_GUIDE.md) · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md)
+[Профиль](README.md) · [Программы](USER_GUIDE.md) · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Доказательства](docs/EVIDENCE.md)
 
 # Карта проектов
 

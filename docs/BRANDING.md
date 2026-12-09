@@ -1,0 +1,24 @@
+# ZeTer — Hybrid Engineering Portfolio + Software Brand
+
+[Русский профиль](../README.md) · [English profile](../README_EN.md)
+
+## Design / Дизайн
+
+- Navy `#0b1321`, surface `#142133`, teal `#43d6c6`, violet `#a99bff`; light background `#eef4f7`.
+- Native Markdown headings, accessible image alt text, two-column cards, compact technology labels; avoid fake metrics and remote tracking counters.
+- Real screenshots must come from a verified app or repository and be labeled as screenshots. Brand SVGs are not product screenshots. Prefer commit-pinned screenshot URLs.
+
+## Application README contract / Стандарт README приложения
+
+1. Product title and language navigation (RU / EN where supported).
+2. One-line purpose; actual screenshot when available.
+3. Primary action: verified web demo or Releases, clearly distinguishing stable and pre-release. No download link for unreleased source.
+4. Quick start, requirements, data handling and limitations.
+5. Features, architecture, tests, release history and support.
+6. Link back to [ZeTer portfolio](https://github.com/zeter1/zeter1) and [dkoles.com](https://dkoles.com/).
+
+Preserve repository-specific rules, licensing, history, release/version policy, and technical proof. Make changes in independent branches/PRs; do not overwrite existing manuals. Do not claim that a passing workflow covers all runtime scenarios. Do not link to a missing English translation.
+
+## Website integration / Интеграция сайта
+
+`data/projects.json` is a public, curated data contract. A site can fetch it at `https://raw.githubusercontent.com/zeter1/zeter1/main/data/projects.json` after merge, using its own cache and fallback. Render localized `ru`/`en` fields, repo and verified demo links; use metadata only with its snapshot date. The website itself is outside this repository and is not changed here.

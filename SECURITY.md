@@ -1,6 +1,6 @@
 **Язык / Language:** **Русский** · [English](SECURITY_EN.md)
 
-[Профиль](README.md) · [Поддержка](SUPPORT.md) · [Вклад в проекты](CONTRIBUTING.md)
+[Профиль](README.md) · [Поддержка](SUPPORT.md) · [Вклад в проекты](CONTRIBUTING.md) · [Доказательства](docs/EVIDENCE.md)
 
 # Безопасность: как сообщить о потенциальной уязвимости
 

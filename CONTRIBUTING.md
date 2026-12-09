@@ -1,6 +1,6 @@
 **Язык / Language:** **Русский** · [English](CONTRIBUTING_EN.md)
 
-[Профиль](README.md) · [Проекты](PROJECTS.md) · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md)
+[Профиль](README.md) · [Проекты](PROJECTS.md) · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Доказательства](docs/EVIDENCE.md)
 
 # Как предложить улучшение или исправление
 

@@ -7,3 +7,7 @@ This repository owns the GitHub profile and project navigation, not the applicat
 - Verify project features, release availability and startup instructions against the relevant repository; avoid fixed project counts and unsupported proficiency claims.
 - Release links must distinguish pre-release builds from stable releases. Do not infer that dependencies are bundled from the presence of an executable.
 - Preserve public contact links and existing history. Document accepted changes once in root CHANGELOG.md.
+
+- Edit `data/projects.json` and `scripts/generate.mjs`, then run `node scripts/generate.mjs`; never hand-edit generated entrypoints.
+- Run `node scripts/generate.mjs --check` and `python3 scripts/validate.py`; see `docs/BRANDING.md` and `docs/PROJECT.md`.
+- Do not invent screenshots or report CI from a different SHA as current.

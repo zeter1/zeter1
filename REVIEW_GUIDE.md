@@ -1,6 +1,6 @@
 **Язык / Language:** **Русский** · [English](REVIEW_GUIDE_EN.md)
 
-[Профиль](README.md) · [Программы](USER_GUIDE.md) · **Технический обзор** · [Поддержка](SUPPORT.md)
+[Профиль](README.md) · [Программы](USER_GUIDE.md) · **Технический обзор** · [Поддержка](SUPPORT.md) · [Доказательства](docs/EVIDENCE.md)
 
 # Гайд по техническому просмотру портфолио
 
