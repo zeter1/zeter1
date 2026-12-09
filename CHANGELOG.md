@@ -1,3 +1,9 @@
+## 2026-12-09T12:17:57+03:00 — Трафик и покрытие ZeTer / ZeTer traffic and coverage
+
+- Добавлены дневные данные GitHub Traffic, периодические итоги и уникальные счётчики по репозиториям, а также графики популярности, доступности источников и покрытия. / Added daily GitHub Traffic, period totals and repository-scoped unique counts, with popularity, source availability and coverage charts.
+- Сборщик находит публичные репозитории и читает покрытие строк, ветвей и результаты тестов из артефактов нужного SHA. История хранит состав каталога и ссылки на запуски. / The collector discovers public repositories and reads line coverage, branch coverage and test results from exact-SHA artifacts. History records repository scope and source runs.
+- Обновление после изменений сборщика проходит через штатный Actions workflow с проверкой данных перед публикацией. / Collector changes trigger the existing Actions refresh with validation before publication.
+
 ## 2026-12-09 — ZeTer Engineering Dashboard
 
 - Расширенная двуязычная панель GitHub API: коммиты, активность, релизы, загрузки, языки, PR, Issues, CI, трафик, наблюдаемая история и покрытие при наличии отчётов. / Bilingual API dashboard: commits, activity, releases, downloads, languages, PRs, issues, CI, traffic, observed history and coverage when available.

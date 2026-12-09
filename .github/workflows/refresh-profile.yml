@@ -1,5 +1,11 @@
 name: Refresh profile metadata
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-profile.yml'
+      - 'scripts/**'
+      - 'data/projects.json'
   schedule:
     - cron: '35 5 * * *'
   workflow_dispatch:

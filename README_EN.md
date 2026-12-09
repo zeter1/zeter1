@@ -226,7 +226,7 @@ I use ChatGPT/Codex as development tools; I review diffs, automated tests and ma
 
 ## ZeTer Engineering Dashboard
 
-Automatic GitHub API snapshot for the public catalog. Personal commits are linked to zeter1 on default branches, excluding the profile repository and duplicate SHAs. A dash means incomplete or unavailable data, not zero.
+Automatic GitHub API snapshot for public projects. Personal commits are counted on default branches, excluding the profile repository and duplicate SHAs. A dash marks incomplete or unavailable data.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/overview-en-dark.svg">
@@ -249,7 +249,7 @@ Automatic GitHub API snapshot for the public catalog. Personal commits are linke
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/growth-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/growth-en-light.svg">
-  <img src="assets/dashboard/growth-en-light.svg" alt="Growth and traffic" width="100%">
+  <img src="assets/dashboard/growth-en-light.svg" alt="Growth, traffic and coverage" width="100%">
 </picture>
 
 [Full per-project metrics, sources and limitations](docs/DASHBOARD_EN.md) · [Public GitHub activity](https://github.com/zeter1?tab=overview)
