@@ -24,7 +24,10 @@ for f in ['README.md', 'README_EN.md']:
     for contact in re.findall(r'\]\((https://[^)]+|mailto:[^)]+)\)', text.split('## ', 1)[0]):
         if contact.startswith('mailto:') or any(domain in contact for domain in ['dkoles.com/', 'linkedin.com/', 't.me/', 'facebook.com/', 'vk.ru/', 'instagram.com/', 'tenchat.ru/', 'x.com/', 'threads.com/', 'ok.ru/']):
             assert text.count(']('+contact+')') >= 2, (f, contact)
+    assert '<table>' not in text and '<td' not in text, (f, 'single-column catalog')
+    headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
+    assert len(headings) == len(projects) and set(headings) == {p['repo'] for p in projects}, (f, 'complete project headings')
     for p in projects:
         assert f'href="https://github.com/zeter1/{p["repo"]}/releases"' in text, (f,p['repo'])
         assert f'href="https://github.com/zeter1/{p["repo"]}"' in text, (f,p['repo'])
-print(f'Validated local links, SVG XML and {len(projects)} bilingual cards')
+print(f'Validated local links, SVG XML and {len(projects)} bilingual project sections')

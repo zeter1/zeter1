@@ -5,7 +5,7 @@
 ## Design / Дизайн
 
 - Navy `#0b1321`, surface `#142133`, teal `#43d6c6`, violet `#a99bff`; light background `#eef4f7`.
-- One accessible, theme-aware text banner with name and professional role; no duplicate text heading or decorative logo; accessible image alt text, two-column text entries, compact technology labels; avoid fake metrics and remote tracking counters.
+- One accessible, theme-aware text banner with name and professional role; no duplicate text heading or decorative logo; accessible image alt text, single-column project sections, one visible heading per project, compact technology labels; avoid fake metrics and remote tracking counters.
 - Use real screenshots only, sourced from a verified app or repository. Prefer commit-pinned screenshot URLs. Do not generate decorative project logos, placeholder screenshots or branded SVG cards.
 
 ## Application README contract / Стандарт README приложения
