@@ -1,3 +1,8 @@
+## 2026-12-09 — Ссылки на тесты ZeTer Screen Recorder / Screen Recorder test links
+
+- Исправлены ссылки на проверки сохранения и восстановления захвата в русских и английских README и руководствах технического обзора: файлы перенесены в `tests/`. / Fixed save-safety and capture-recovery links in both profile READMEs and technical review guides; the files are under `tests/`.
+- Проверены целевые файлы в ветке `main` ZeTer Screen Recorder. / Verified both target files on the Screen Recorder `main` branch.
+
 ## 2026-12-02T20:14:17+03:00 - ZeTer Screen Recorder
 
 - Обновлены название и ссылки на репозиторий и Windows-сборки в русских и английских материалах профиля.
