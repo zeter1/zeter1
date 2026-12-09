@@ -21,16 +21,16 @@
   ],
   "followers": 0,
   "commits": {
-    "total": 1842,
+    "total": 1843,
     "periods": {
-      "7": 70,
-      "30": 217,
-      "90": 1755,
-      "365": 1842
+      "7": 71,
+      "30": 218,
+      "90": 1756,
+      "365": 1843
     },
     "daily": {
       "2026-09-25": 200,
-      "2026-12-09": 35,
+      "2026-12-09": 36,
       "2026-10-26": 12,
       "2026-11-16": 46,
       "2026-10-11": 213,
@@ -129,7 +129,7 @@
       },
       {
         "month": "2026-12",
-        "count": 83
+        "count": 84
       }
     ],
     "activeDays": 52,
@@ -1140,7 +1140,7 @@
         "futureDated": 0
       },
       "languages": {
-        "JavaScript": 269449,
+        "JavaScript": 269547,
         "HTML": 27408,
         "CSS": 12428
       },
@@ -2661,7 +2661,7 @@
         "futureDated": 0
       },
       "languages": {
-        "JavaScript": 1395239,
+        "JavaScript": 1395687,
         "Python": 157480,
         "CSS": 101934,
         "HTML": 45774
@@ -3604,7 +3604,7 @@
         "futureDated": 0
       },
       "languages": {
-        "JavaScript": 7014797,
+        "JavaScript": 7015957,
         "CSS": 53399,
         "Python": 49027,
         "HTML": 44130,
@@ -3613,7 +3613,7 @@
       },
       "pulls": {
         "merged": 435,
-        "open": 8,
+        "open": 9,
         "closedUnmerged": 3
       },
       "issues": {
@@ -3915,7 +3915,7 @@
         "futureDated": 0
       },
       "languages": {
-        "Python": 2285897,
+        "Python": 2286139,
         "PowerShell": 4221,
         "Batchfile": 195
       },
@@ -4435,15 +4435,13 @@
       }
     },
     "zeter-video-editor": {
-      "sha": "9d171a064f17e1e8750d7b7fbc78c777ac1db49e",
+      "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
       "defaultBranch": "main",
       "primaryLanguage": "TypeScript",
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "coverage: no supported exact-head coverage artifact"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 0,
         "stable": 0,
@@ -4452,12 +4450,12 @@
         "assets": 0
       },
       "commits": {
-        "total": 256,
+        "total": 257,
         "periods": {
-          "7": 2,
-          "30": 33,
-          "90": 256,
-          "365": 256
+          "7": 3,
+          "30": 34,
+          "90": 257,
+          "365": 257
         },
         "daily": {
           "2026-10-06": 38,
@@ -4476,6 +4474,7 @@
           "2026-10-15": 3,
           "2026-11-07": 4,
           "2026-10-10": 2,
+          "2026-12-09": 1,
           "2026-12-06": 1,
           "2026-11-19": 2
         },
@@ -4526,11 +4525,11 @@
           },
           {
             "month": "2026-12",
-            "count": 2
+            "count": 3
           }
         ],
-        "activeDays": 18,
-        "currentStreak": 0,
+        "activeDays": 19,
+        "currentStreak": 1,
         "longestStreak": 6,
         "futureDated": 0
       },
@@ -4543,8 +4542,8 @@
         "HTML": 305
       },
       "pulls": {
-        "merged": 88,
-        "open": 35,
+        "merged": 89,
+        "open": 34,
         "closedUnmerged": 4
       },
       "issues": {
@@ -4552,7 +4551,7 @@
         "closed": 1
       },
       "ci": {
-        "success": 67,
+        "success": 69,
         "failure": 27,
         "other": 20
       },
@@ -4738,7 +4737,25 @@
           }
         }
       },
-      "coverage": null
+      "coverage": {
+        "covered": 3360,
+        "total": 3956,
+        "branches": {
+          "covered": 3360,
+          "total": 4218
+        },
+        "tests": {
+          "total": 401,
+          "passed": 401,
+          "failed": 0,
+          "skipped": 0
+        },
+        "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391",
+        "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
+        "branch": "main",
+        "checkedAt": "2026-12-09T10:27:02Z",
+        "artifact": "zeter-coverage"
+      }
     },
     "ZeTer-Voice": {
       "sha": "bfcba294f47419f1a7dfed19b3044c08129f11cf",
@@ -4830,7 +4847,7 @@
         "futureDated": 0
       },
       "languages": {
-        "Python": 1188191,
+        "Python": 1188192,
         "Batchfile": 5788
       },
       "pulls": {
@@ -5068,14 +5085,14 @@
       "projects": 16,
       "stars": 1,
       "forks": 1,
-      "commits": 1842,
+      "commits": 1843,
       "downloads": 59,
       "releases": 10,
       "followers": 0,
       "views": 394,
       "clones": 2249,
       "pulls": {
-        "merged": 589,
+        "merged": 590,
         "open": 49,
         "closedUnmerged": 8
       },
@@ -5084,7 +5101,7 @@
         "closed": 3
       },
       "ci": {
-        "success": 447,
+        "success": 449,
         "failure": 44,
         "other": 71
       },
@@ -5306,6 +5323,25 @@
           "sha": "807c02dffcf4613f087ad59c294ddb8178dff8bc",
           "branch": "main",
           "checkedAt": "2026-12-09T09:29:47Z",
+          "artifact": "zeter-coverage"
+        },
+        "zeter-video-editor": {
+          "covered": 3360,
+          "total": 3956,
+          "branches": {
+            "covered": 3360,
+            "total": 4218
+          },
+          "tests": {
+            "total": 401,
+            "passed": 401,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391",
+          "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
+          "branch": "main",
+          "checkedAt": "2026-12-09T10:27:02Z",
           "artifact": "zeter-coverage"
         }
       }

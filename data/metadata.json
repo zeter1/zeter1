@@ -242,7 +242,7 @@
       }
     },
     "zeter-video-editor": {
-      "sha": "9d171a064f17e1e8750d7b7fbc78c777ac1db49e",
+      "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
       "updated": "2026-12-09",
       "language": "TypeScript",
       "stars": 0,
@@ -252,7 +252,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/47623334632"
+        "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391"
       }
     },
     "ZeTer-Voice": {

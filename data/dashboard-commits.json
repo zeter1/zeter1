@@ -6318,7 +6318,7 @@
     ]
   },
   "zeter-video-editor": {
-    "sha": "9d171a064f17e1e8750d7b7fbc78c777ac1db49e",
+    "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
     "rows": [
       [
         "000bda6cac83bd026eacaed2c90e4ed8628c03f8",
@@ -6907,6 +6907,10 @@
       [
         "9332345e94ce6814e52adc9fb6f705c47dca76f1",
         "2026-10-11"
+      ],
+      [
+        "93e374a05d1a3189a64905a9a969938fa42b45fd",
+        "2026-12-09"
       ],
       [
         "94fc80581659e5c87af1a2015bd75752dfb172bc",
