@@ -12,14 +12,16 @@ const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 let requests=0;
+let anonymousRateLimited=false;
 const budget=850;
 class CollectionLimit extends Error {}
-async function request(path,{binary=false,traffic=false}={}){
+export async function request(path,{binary=false,traffic=false}={}){
  const u=new URL(path,ROOT);
  if(u.origin!==ROOT||u.username||u.password)throw Error('Invalid API endpoint');
- const tokens=[...new Set(traffic?[readToken||workflowToken||'']:[readToken,workflowToken,''].filter(t=>t!==undefined))];
+ const tokens=[...new Set(traffic?[readToken||workflowToken||'']:[readToken,workflowToken,...(binary?[]:[''])].filter(t=>t!==undefined))];
  let last='unavailable';
  for(const token of tokens){
+  if(!token&&anonymousRateLimited){last='GitHub anonymous primary rate limit exhausted';continue;}
   for(let retry=0;retry<3;retry++){
    if(++requests>budget)throw new CollectionLimit('request budget exhausted');
    const headers={Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'zeter-dashboard'};
@@ -31,7 +33,12 @@ async function request(path,{binary=false,traffic=false}={}){
     const body=await r.json();return {body,link:r.headers.get('link')};
    }
    last='HTTP '+r.status;
-   if([403,429].includes(r.status)&&r.headers.get('x-ratelimit-remaining')==='0')throw new CollectionLimit('GitHub primary rate limit exhausted');
+   if([403,429].includes(r.status)&&r.headers.get('x-ratelimit-remaining')==='0'){
+    if(token)throw new CollectionLimit('GitHub authenticated primary rate limit exhausted at '+u.pathname);
+    anonymousRateLimited=true;
+    last='GitHub anonymous primary rate limit exhausted';
+    break;
+   }
    const retryAfter=r.headers.get('retry-after');
    const secondary=r.status===429||r.status===403&&(retryAfter!==null||/secondary rate limit/i.test(await r.text()));
    if(secondary){

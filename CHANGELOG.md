@@ -3,6 +3,7 @@
 - Добавлены дневные данные GitHub Traffic, периодические итоги и уникальные счётчики по репозиториям, а также графики популярности, доступности источников и покрытия. / Added daily GitHub Traffic, period totals and repository-scoped unique counts, with popularity, source availability and coverage charts.
 - Сборщик находит публичные репозитории и читает покрытие строк, ветвей и результаты тестов из артефактов нужного SHA. История хранит состав каталога и ссылки на запуски. / The collector discovers public repositories and reads line coverage, branch coverage and test results from exact-SHA artifacts. History records repository scope and source runs.
 - Обновление после изменений сборщика проходит через штатный Actions workflow с проверкой данных перед публикацией. / Collector changes trigger the existing Actions refresh with validation before publication.
+- Исчерпание анонимного лимита GitHub помечает необязательные источники недоступными и сохраняет запросы с авторизацией. / Exhaustion of the anonymous GitHub quota leaves authenticated reads available and marks affected optional sources unavailable.
 
 ## 2026-12-09 — ZeTer Engineering Dashboard
 

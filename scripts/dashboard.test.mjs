@@ -39,6 +39,26 @@ test('a repository leaving the public inventory is removed from historical detai
  ]);
  assert.equal(rows[0].scope.length,2);
 });
+test('exhausting anonymous API capacity leaves authenticated reads available',async t=>{
+ const keys=['DASHBOARD_READ_TOKEN','GH_TOKEN'];
+ const original=Object.fromEntries(keys.map(key=>[key,process.env[key]]));
+ delete process.env.DASHBOARD_READ_TOKEN;
+ process.env.GH_TOKEN='fixture-token';
+ let request;
+ try{({request}=await import('./refresh.mjs?anonymous-limit-test'));}
+ finally{for(const key of keys){if(original[key]===undefined)delete process.env[key];else process.env[key]=original[key];}}
+ const attempts=[];
+ t.mock.method(globalThis,'fetch',async (url,{headers})=>{
+  attempts.push([url.pathname,Boolean(headers.Authorization)]);
+  if(url.pathname==='/accessible')return Response.json({ok:true});
+  if(headers.Authorization)return new Response('forbidden',{status:403});
+  return new Response('rate limited',{status:429,headers:{'x-ratelimit-remaining':'0'}});
+ });
+ await assert.rejects(request('/restricted'),/anonymous primary rate limit/);
+ assert.deepEqual((await request('/accessible')).body,{ok:true});
+ await assert.rejects(request('/restricted-again'),/anonymous primary rate limit/);
+ assert.deepEqual(attempts,[['/restricted',true],['/restricted',false],['/accessible',true],['/restricted-again',true]]);
+});
 test('missing is not zero; complete data renders all projects',()=>{
  const p=[{repo:'A',name:'A'},{repo:'B',name:'B'}];
  const d={asOf:'2026-12-09',repositories:{A:{stars:1,releases:{count:1,downloads:2,stable:1,pre:0},ci:{success:1,failure:0,other:0}},B:{stars:2}}};
