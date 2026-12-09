@@ -16,6 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node --test scripts/dashboard.test.mjs
+      - run: python3 scripts/test-coverage.py
       - run: node scripts/refresh.mjs
         env:
           GH_TOKEN: ${{ github.token }}
