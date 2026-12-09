@@ -145,10 +145,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 0,
         "stable": 0,
@@ -455,10 +452,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -756,10 +750,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 0,
         "stable": 0,
@@ -1065,10 +1056,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 0,
         "stable": 0,
@@ -1375,10 +1363,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -1676,10 +1661,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -1979,10 +1961,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -2279,10 +2258,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -2584,10 +2560,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 0,
         "stable": 0,
@@ -2900,10 +2873,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 1,
@@ -3199,10 +3169,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -3514,10 +3481,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 0,
         "stable": 0,
@@ -3848,10 +3812,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 1,
@@ -4159,10 +4120,7 @@
       "updated": "2026-12-09",
       "stars": 0,
       "forks": 0,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -4468,8 +4426,6 @@
       "stars": 0,
       "forks": 0,
       "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403",
         "coverage: no supported exact-head coverage artifact"
       ],
       "releases": {
@@ -4775,10 +4731,7 @@
       "updated": "2026-12-09",
       "stars": 1,
       "forks": 1,
-      "unavailable": [
-        "traffic views: HTTP 403",
-        "traffic clones: HTTP 403"
-      ],
+      "unavailable": [],
       "releases": {
         "count": 1,
         "stable": 0,
@@ -5475,10 +5428,7 @@
     }
   },
   "profileTraffic": {
-    "unavailable": [
-      "traffic views: HTTP 403",
-      "traffic clones: HTTP 403"
-    ],
+    "unavailable": [],
     "traffic": {
       "views": {
         "count": 2,

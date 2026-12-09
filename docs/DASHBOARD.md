@@ -206,38 +206,4 @@
 
 ## Недоступные источники
 
-- ZeTer Photo Editor: traffic views: HTTP 403
-- ZeTer Photo Editor: traffic clones: HTTP 403
-- Zeter Video Editor: traffic views: HTTP 403
-- Zeter Video Editor: traffic clones: HTTP 403
 - Zeter Video Editor: coverage: no supported exact-head coverage artifact
-- ZeTer Screen Recorder: traffic views: HTTP 403
-- ZeTer Screen Recorder: traffic clones: HTTP 403
-- Video Translator Pro: traffic views: HTTP 403
-- Video Translator Pro: traffic clones: HTTP 403
-- ZeTer OS: traffic views: HTTP 403
-- ZeTer OS: traffic clones: HTTP 403
-- CYBER RACE: traffic views: HTTP 403
-- CYBER RACE: traffic clones: HTTP 403
-- VoiceFlow: traffic views: HTTP 403
-- VoiceFlow: traffic clones: HTTP 403
-- BSOD Investigator: traffic views: HTTP 403
-- BSOD Investigator: traffic clones: HTTP 403
-- BizPilot: traffic views: HTTP 403
-- BizPilot: traffic clones: HTTP 403
-- ZAP ZONE: traffic views: HTTP 403
-- ZAP ZONE: traffic clones: HTTP 403
-- Forest Hunter: traffic views: HTTP 403
-- Forest Hunter: traffic clones: HTTP 403
-- ZeTer Voice: traffic views: HTTP 403
-- ZeTer Voice: traffic clones: HTTP 403
-- ZeTer Video Downloader: traffic views: HTTP 403
-- ZeTer Video Downloader: traffic clones: HTTP 403
-- ZeTer Media Converter: traffic views: HTTP 403
-- ZeTer Media Converter: traffic clones: HTTP 403
-- Windows PC Locker: traffic views: HTTP 403
-- Windows PC Locker: traffic clones: HTTP 403
-- Vacancy Parser Pro: traffic views: HTTP 403
-- Vacancy Parser Pro: traffic clones: HTTP 403
-- zeter1: traffic views: HTTP 403
-- zeter1: traffic clones: HTTP 403
