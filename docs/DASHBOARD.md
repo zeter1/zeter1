@@ -11,11 +11,11 @@
 
 | Метрика | Значение |
 | --- | ---: |
-| Коммиты (всё время) | 1834 |
-| Коммиты за 7 дней | 62 |
-| Коммиты за 30 дней | 209 |
-| Коммиты за 90 дней | 1747 |
-| Коммиты за 365 дней | 1834 |
+| Коммиты (всё время) | 1842 |
+| Коммиты за 7 дней | 70 |
+| Коммиты за 30 дней | 217 |
+| Коммиты за 90 дней | 1755 |
+| Коммиты за 365 дней | 1842 |
 | Активные дни (365) | 52 |
 | Текущая серия (365) | 1 |
 | Длиннейшая серия (365) | 11 |
@@ -23,14 +23,14 @@
 | Обычные релизы | 2 |
 | Предрелизы | 8 |
 | Открытые PR | 49 |
-| Объединённые PR | 585 |
+| Объединённые PR | 589 |
 | Закрытые без merge PR | 8 |
 | Открытые Issues | 1 |
 | Закрытые Issues | 3 |
-| Успешные CI (30 дней) | 439 |
+| Успешные CI (30 дней) | 447 |
 | Ошибочные CI (30 дней) | 44 |
 | Прочие завершённые CI (30 дней) | 71 |
-| Доля успешных CI | 90.9% |
+| Доля успешных CI | 91.0% |
 | Просмотры (14 дней) | 394 |
 | Клонирования (14 дней) | 2249 |
 | Подписчики | 0 |
@@ -44,11 +44,11 @@
 | [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 976 / 111 | 0 / 0 | 0 | 435 / 8 | 0 / 2 | 290 / 10 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 256 / 33 | 0 / 0 | 0 | 88 / 35 | 1 / 1 | 67 / 27 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 52 / 10 | 1 / 0 | 13 | 5 / 1 | 0 / 0 | 15 / 2 |
-| [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 36 / 3 | 0 / 1 | 12 | 1 / 0 | 0 / 0 | 3 / 0 |
+| [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 38 / 5 | 0 / 1 | 12 | 2 / 0 | 0 / 0 | 5 / 0 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 3 | 0 / 1 | 6 | 1 / 0 | 0 / 0 | 4 / 0 |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 5 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 4 / 1 |
-| [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 69 / 3 | 0 / 1 | 10 | 1 / 1 | 0 / 0 | 2 / 0 |
-| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 31 / 3 | 0 / 1 | 8 | 1 / 1 | 0 / 0 | 5 / 0 |
+| [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 71 / 5 | 0 / 1 | 10 | 2 / 1 | 0 / 0 | 4 / 0 |
+| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 33 / 5 | 0 / 1 | 8 | 2 / 1 | 0 / 0 | 7 / 0 |
 | [BizPilot](https://github.com/zeter1/BizPilot) | 12 / 3 | 0 / 0 | 0 | 2 / 0 | 0 / 0 | 3 / 0 |
 | [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 194 / 2 | 0 / 0 | 0 | 35 / 1 | 0 / 0 | 4 / 0 |
 | [Forest Hunter](https://github.com/zeter1/ForestHunter) | 27 / 18 | 0 / 0 | 0 | 8 / 0 | 0 / 0 | 17 / 0 |
@@ -56,7 +56,7 @@
 | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | 37 / 4 | 0 / 1 | 2 | 2 / 0 | 0 / 0 | 5 / 3 |
 | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | 11 / 3 | 1 / 0 | 1 | 1 / 0 | 0 / 0 | 2 / 0 |
 | [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | 21 / 3 | 0 / 1 | 2 | 1 / 1 | 0 / 0 | 3 / 0 |
-| [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | 21 / 3 | 0 / 1 | 1 | 1 / 1 | 0 / 0 | 3 / 0 |
+| [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | 23 / 5 | 0 / 1 | 1 | 2 / 1 | 0 / 0 | 5 / 0 |
 
 ## Трафик GitHub
 
@@ -140,11 +140,11 @@
 | ZeTer Photo Editor | 76.3% (26987/35362) | 75.8% (10022/13213) | — | 2026-12-09 | [`6cea3e0cc349`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285) |
 | Zeter Video Editor | — | — | — | — | — |
 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | — | 2026-12-09 | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| Video Translator Pro | 65.5% (6323/9654) | — | — | 2026-12-09 | [`2cdb82aebb83`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671) |
+| Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | — | 2026-12-09 | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | ZeTer OS | 27.7% (12937/46727) | 61.3% (3464/5648) | — | 2026-12-09 | [`0b82db55f4b4`](https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954) |
 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | 28 / 28 / 0 / 0 | 2026-12-09 | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| VoiceFlow | 26.7% (1174/4390) | — | — | 2026-12-09 | [`62ecfe016cd0`](https://github.com/zeter1/VoiceFlow/actions/runs/48269149806) |
-| BSOD Investigator | 28.9% (811/2802) | — | — | 2026-12-09 | [`87a9803c8d8c`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276) |
+| VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | — | 2026-12-09 | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | — | 2026-12-09 | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | 1 / 1 / 0 / 0 | 2026-12-09 | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | 333 / 333 / 0 / 0 | 2026-12-09 | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
 | Forest Hunter | 16.4% (569/3462) | 60.9% (207/340) | 3 / 3 / 0 / 0 | 2026-12-09 | [`5a9762ef824e`](https://github.com/zeter1/ForestHunter/actions/runs/48270837546) |
@@ -152,7 +152,7 @@
 | ZeTer Video Downloader | 62.5% (6475/10364) | 55.4% (1864/3364) | — | 2026-12-09 | [`0b8051487df0`](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883) |
 | ZeTer Media Converter | 17.4% (700/4014) | 2.0% (23/1170) | — | 2026-12-09 | [`db083b72f408`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727) |
 | Windows PC Locker | 27.7% (247/891) | 12.1% (26/214) | — | 2026-12-09 | [`6dd56aa43deb`](https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786) |
-| Vacancy Parser Pro | 53.6% (1758/3281) | — | — | 2026-12-09 | [`dbaf56400e1c`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48269195766) |
+| Vacancy Parser Pro | 53.6% (1758/3281) | 44.9% (590/1314) | — | 2026-12-09 | [`9a7835e48092`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462) |
 
 ### Последние наблюдения покрытия
 
@@ -160,11 +160,11 @@
 | --- | --- | ---: | ---: | --- |
 | 2026-12-09 | ZeTer Photo Editor | 76.3% (26987/35362) | 75.8% (10022/13213) | [`6cea3e0cc349`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285) |
 | 2026-12-09 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-09 | Video Translator Pro | 65.5% (6323/9654) | — | [`2cdb82aebb83`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671) |
+| 2026-12-09 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-09 | ZeTer OS | 27.7% (12937/46727) | 61.3% (3464/5648) | [`0b82db55f4b4`](https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954) |
 | 2026-12-09 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-09 | VoiceFlow | 26.7% (1174/4390) | — | [`62ecfe016cd0`](https://github.com/zeter1/VoiceFlow/actions/runs/48269149806) |
-| 2026-12-09 | BSOD Investigator | 28.9% (811/2802) | — | [`87a9803c8d8c`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276) |
+| 2026-12-09 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-09 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-09 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-09 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
 | 2026-12-09 | Forest Hunter | 16.4% (569/3462) | 60.9% (207/340) | [`5a9762ef824e`](https://github.com/zeter1/ForestHunter/actions/runs/48270837546) |
@@ -172,7 +172,7 @@
 | 2026-12-09 | ZeTer Video Downloader | 62.5% (6475/10364) | 55.4% (1864/3364) | [`0b8051487df0`](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883) |
 | 2026-12-09 | ZeTer Media Converter | 17.4% (700/4014) | 2.0% (23/1170) | [`db083b72f408`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727) |
 | 2026-12-09 | Windows PC Locker | 27.7% (247/891) | 12.1% (26/214) | [`6dd56aa43deb`](https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786) |
-| 2026-12-09 | Vacancy Parser Pro | 53.6% (1758/3281) | — | [`dbaf56400e1c`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48269195766) |
+| 2026-12-09 | Vacancy Parser Pro | 53.6% (1758/3281) | 44.9% (590/1314) | [`9a7835e48092`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462) |
 
 ## Языки по объёму кода
 
@@ -192,7 +192,7 @@
 
 | Дата UTC | Проекты | Звёзды | Форки | Подписчики | Коммиты | Скачивания | Релизы | Просмотры 14д | Клоны 14д | PR объединены | Issues открыты | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-09 | 16 | 1 | 1 | 0 | 1834 | 59 | 10 | 394 | 2249 | 585 | 1 | 439 / 44 |
+| 2026-12-09 | 16 | 1 | 1 | 0 | 1842 | 59 | 10 | 394 | 2249 | 589 | 1 | 447 / 44 |
 
 ## Методика и ограничения
 

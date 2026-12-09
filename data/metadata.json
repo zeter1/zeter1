@@ -16,7 +16,7 @@
       }
     },
     "BSOD-Investigator": {
-      "sha": "87a9803c8d8c88337dd16d9ad281520bcd3ba515",
+      "sha": "23057d2c75a147b5d3fc80d22a1a4a1fbb263a18",
       "updated": "2026-12-09",
       "language": "Python",
       "stars": 0,
@@ -30,7 +30,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276"
+        "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539"
       }
     },
     "CYBER-RACE": {
@@ -62,7 +62,7 @@
       }
     },
     "Vacancy-Parser-Pro": {
-      "sha": "dbaf56400e1c9e88007ba661648084d2e115e0a1",
+      "sha": "9a7835e480925473522972df9ca257af3ae20024",
       "updated": "2026-12-09",
       "language": "Python",
       "stars": 0,
@@ -76,11 +76,11 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48269195766"
+        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462"
       }
     },
     "Video-Translator-Pro": {
-      "sha": "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
+      "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
       "updated": "2026-12-09",
       "language": "Python",
       "stars": 0,
@@ -94,11 +94,11 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671"
+        "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545"
       }
     },
     "VoiceFlow": {
-      "sha": "62ecfe016cd04e12dd7c7f142b0c5e0ff4ef0b25",
+      "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
       "updated": "2026-12-09",
       "language": "Python",
       "stars": 0,
@@ -112,7 +112,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48269149806"
+        "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220"
       }
     },
     "Windows-PC-Locker": {

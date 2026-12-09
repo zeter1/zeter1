@@ -21,16 +21,16 @@
   ],
   "followers": 0,
   "commits": {
-    "total": 1834,
+    "total": 1842,
     "periods": {
-      "7": 62,
-      "30": 209,
-      "90": 1747,
-      "365": 1834
+      "7": 70,
+      "30": 217,
+      "90": 1755,
+      "365": 1842
     },
     "daily": {
       "2026-09-25": 200,
-      "2026-12-09": 27,
+      "2026-12-09": 35,
       "2026-10-26": 12,
       "2026-11-16": 46,
       "2026-10-11": 213,
@@ -129,7 +129,7 @@
       },
       {
         "month": "2026-12",
-        "count": 75
+        "count": 83
       }
     ],
     "activeDays": 52,
@@ -446,7 +446,7 @@
       }
     },
     "BSOD-Investigator": {
-      "sha": "87a9803c8d8c88337dd16d9ad281520bcd3ba515",
+      "sha": "23057d2c75a147b5d3fc80d22a1a4a1fbb263a18",
       "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
@@ -461,20 +461,20 @@
         "assets": 2
       },
       "commits": {
-        "total": 31,
+        "total": 33,
         "periods": {
-          "7": 2,
-          "30": 3,
-          "90": 19,
-          "365": 31
+          "7": 4,
+          "30": 5,
+          "90": 21,
+          "365": 33
         },
         "daily": {
           "2026-09-24": 2,
           "2026-08-12": 11,
           "2026-09-16": 12,
           "2026-11-16": 1,
+          "2026-12-09": 4,
           "2026-10-11": 1,
-          "2026-12-09": 2,
           "2026-08-16": 1,
           "2026-09-13": 1
         },
@@ -525,7 +525,7 @@
           },
           {
             "month": "2026-12",
-            "count": 2
+            "count": 4
           }
         ],
         "activeDays": 8,
@@ -538,7 +538,7 @@
         "Batchfile": 7894
       },
       "pulls": {
-        "merged": 1,
+        "merged": 2,
         "open": 1,
         "closedUnmerged": 0
       },
@@ -547,7 +547,7 @@
         "closed": 0
       },
       "ci": {
-        "success": 5,
+        "success": 7,
         "failure": 0,
         "other": 0
       },
@@ -736,10 +736,14 @@
       "coverage": {
         "covered": 811,
         "total": 2802,
-        "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276",
-        "sha": "87a9803c8d8c88337dd16d9ad281520bcd3ba515",
+        "branches": {
+          "covered": 171,
+          "total": 848
+        },
+        "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539",
+        "sha": "23057d2c75a147b5d3fc80d22a1a4a1fbb263a18",
         "branch": "main",
-        "checkedAt": "2026-12-09T09:17:27Z",
+        "checkedAt": "2026-12-09T09:49:00Z",
         "artifact": "zeter-coverage"
       }
     },
@@ -1357,7 +1361,7 @@
       }
     },
     "Vacancy-Parser-Pro": {
-      "sha": "dbaf56400e1c9e88007ba661648084d2e115e0a1",
+      "sha": "9a7835e480925473522972df9ca257af3ae20024",
       "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
@@ -1372,12 +1376,12 @@
         "assets": 3
       },
       "commits": {
-        "total": 21,
+        "total": 23,
         "periods": {
-          "7": 2,
-          "30": 3,
-          "90": 16,
-          "365": 21
+          "7": 4,
+          "30": 5,
+          "90": 18,
+          "365": 23
         },
         "daily": {
           "2026-09-24": 1,
@@ -1386,7 +1390,7 @@
           "2026-08-12": 5,
           "2026-09-16": 10,
           "2026-10-11": 1,
-          "2026-12-09": 2
+          "2026-12-09": 4
         },
         "months": [
           {
@@ -1435,7 +1439,7 @@
           },
           {
             "month": "2026-12",
-            "count": 2
+            "count": 4
           }
         ],
         "activeDays": 7,
@@ -1449,7 +1453,7 @@
         "Batchfile": 1476
       },
       "pulls": {
-        "merged": 1,
+        "merged": 2,
         "open": 1,
         "closedUnmerged": 0
       },
@@ -1458,7 +1462,7 @@
         "closed": 0
       },
       "ci": {
-        "success": 3,
+        "success": 5,
         "failure": 0,
         "other": 0
       },
@@ -1647,15 +1651,19 @@
       "coverage": {
         "covered": 1758,
         "total": 3281,
-        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48269195766",
-        "sha": "dbaf56400e1c9e88007ba661648084d2e115e0a1",
+        "branches": {
+          "covered": 590,
+          "total": 1314
+        },
+        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462",
+        "sha": "9a7835e480925473522972df9ca257af3ae20024",
         "branch": "main",
-        "checkedAt": "2026-12-09T09:18:15Z",
+        "checkedAt": "2026-12-09T09:50:11Z",
         "artifact": "zeter-coverage"
       }
     },
     "Video-Translator-Pro": {
-      "sha": "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
+      "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
       "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
@@ -1670,17 +1678,17 @@
         "assets": 2
       },
       "commits": {
-        "total": 36,
+        "total": 38,
         "periods": {
-          "7": 2,
-          "30": 3,
-          "90": 25,
-          "365": 36
+          "7": 4,
+          "30": 5,
+          "90": 27,
+          "365": 38
         },
         "daily": {
           "2026-08-16": 11,
           "2026-09-16": 8,
-          "2026-12-09": 2,
+          "2026-12-09": 4,
           "2026-09-29": 4,
           "2026-10-11": 4,
           "2026-09-24": 2,
@@ -1736,7 +1744,7 @@
           },
           {
             "month": "2026-12",
-            "count": 2
+            "count": 4
           }
         ],
         "activeDays": 10,
@@ -1749,7 +1757,7 @@
         "Batchfile": 4389
       },
       "pulls": {
-        "merged": 1,
+        "merged": 2,
         "open": 0,
         "closedUnmerged": 0
       },
@@ -1758,7 +1766,7 @@
         "closed": 0
       },
       "ci": {
-        "success": 3,
+        "success": 5,
         "failure": 0,
         "other": 0
       },
@@ -1947,15 +1955,19 @@
       "coverage": {
         "covered": 6323,
         "total": 9654,
-        "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671",
-        "sha": "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
+        "branches": {
+          "covered": 1627,
+          "total": 2922
+        },
+        "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+        "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
         "branch": "main",
-        "checkedAt": "2026-12-09T09:25:55Z",
+        "checkedAt": "2026-12-09T09:54:55Z",
         "artifact": "zeter-coverage"
       }
     },
     "VoiceFlow": {
-      "sha": "62ecfe016cd04e12dd7c7f142b0c5e0ff4ef0b25",
+      "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
       "defaultBranch": "main",
       "primaryLanguage": "Python",
       "updated": "2026-12-09",
@@ -1970,19 +1982,19 @@
         "assets": 2
       },
       "commits": {
-        "total": 69,
+        "total": 71,
         "periods": {
-          "7": 2,
-          "30": 3,
-          "90": 44,
-          "365": 69
+          "7": 4,
+          "30": 5,
+          "90": 46,
+          "365": 71
         },
         "daily": {
           "2026-08-16": 25,
           "2026-09-25": 27,
           "2026-09-24": 4,
           "2026-09-16": 8,
-          "2026-12-09": 2,
+          "2026-12-09": 4,
           "2026-09-13": 1,
           "2026-11-16": 1,
           "2026-10-11": 1
@@ -2034,7 +2046,7 @@
           },
           {
             "month": "2026-12",
-            "count": 2
+            "count": 4
           }
         ],
         "activeDays": 8,
@@ -2046,7 +2058,7 @@
         "Python": 416830
       },
       "pulls": {
-        "merged": 1,
+        "merged": 2,
         "open": 1,
         "closedUnmerged": 0
       },
@@ -2055,7 +2067,7 @@
         "closed": 0
       },
       "ci": {
-        "success": 2,
+        "success": 4,
         "failure": 0,
         "other": 0
       },
@@ -2244,10 +2256,14 @@
       "coverage": {
         "covered": 1174,
         "total": 4390,
-        "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48269149806",
-        "sha": "62ecfe016cd04e12dd7c7f142b0c5e0ff4ef0b25",
+        "branches": {
+          "covered": 231,
+          "total": 1010
+        },
+        "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+        "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
         "branch": "main",
-        "checkedAt": "2026-12-09T09:17:33Z",
+        "checkedAt": "2026-12-09T09:49:27Z",
         "artifact": "zeter-coverage"
       }
     },
@@ -5052,14 +5068,14 @@
       "projects": 16,
       "stars": 1,
       "forks": 1,
-      "commits": 1834,
+      "commits": 1842,
       "downloads": 59,
       "releases": 10,
       "followers": 0,
       "views": 394,
       "clones": 2249,
       "pulls": {
-        "merged": 585,
+        "merged": 589,
         "open": 49,
         "closedUnmerged": 8
       },
@@ -5068,7 +5084,7 @@
         "closed": 3
       },
       "ci": {
-        "success": 439,
+        "success": 447,
         "failure": 44,
         "other": 71
       },
@@ -5076,37 +5092,53 @@
         "BSOD-Investigator": {
           "covered": 811,
           "total": 2802,
-          "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48269165276",
-          "sha": "87a9803c8d8c88337dd16d9ad281520bcd3ba515",
+          "branches": {
+            "covered": 171,
+            "total": 848
+          },
+          "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539",
+          "sha": "23057d2c75a147b5d3fc80d22a1a4a1fbb263a18",
           "branch": "main",
-          "checkedAt": "2026-12-09T09:17:27Z",
+          "checkedAt": "2026-12-09T09:49:00Z",
           "artifact": "zeter-coverage"
         },
         "Vacancy-Parser-Pro": {
           "covered": 1758,
           "total": 3281,
-          "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48269195766",
-          "sha": "dbaf56400e1c9e88007ba661648084d2e115e0a1",
+          "branches": {
+            "covered": 590,
+            "total": 1314
+          },
+          "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462",
+          "sha": "9a7835e480925473522972df9ca257af3ae20024",
           "branch": "main",
-          "checkedAt": "2026-12-09T09:18:15Z",
+          "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
         "Video-Translator-Pro": {
           "covered": 6323,
           "total": 9654,
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48270116671",
-          "sha": "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
+          "branches": {
+            "covered": 1627,
+            "total": 2922
+          },
+          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
-          "checkedAt": "2026-12-09T09:25:55Z",
+          "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
         "VoiceFlow": {
           "covered": 1174,
           "total": 4390,
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48269149806",
-          "sha": "62ecfe016cd04e12dd7c7f142b0c5e0ff4ef0b25",
+          "branches": {
+            "covered": 231,
+            "total": 1010
+          },
+          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
-          "checkedAt": "2026-12-09T09:17:33Z",
+          "checkedAt": "2026-12-09T09:49:27Z",
           "artifact": "zeter-coverage"
         },
         "Windows-PC-Locker": {
