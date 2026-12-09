@@ -11,29 +11,29 @@
 
 | Метрика | Значение |
 | --- | ---: |
-| Коммиты (всё время) | — |
-| Коммиты за 7 дней | — |
-| Коммиты за 30 дней | — |
-| Коммиты за 90 дней | — |
-| Коммиты за 365 дней | — |
-| Активные дни (365) | — |
-| Текущая серия (365) | — |
-| Длиннейшая серия (365) | — |
-| Скачивания файлов релизов | — |
-| Обычные релизы | — |
-| Предрелизы | — |
-| Открытые PR | — |
-| Объединённые PR | — |
-| Закрытые без merge PR | — |
-| Открытые Issues | — |
-| Закрытые Issues | — |
-| Успешные CI (30 дней) | — |
-| Ошибочные CI (30 дней) | — |
-| Прочие завершённые CI (30 дней) | — |
-| Доля успешных CI | — |
+| Коммиты (всё время) | 1809 |
+| Коммиты за 7 дней | 37 |
+| Коммиты за 30 дней | 184 |
+| Коммиты за 90 дней | 1722 |
+| Коммиты за 365 дней | 1809 |
+| Активные дни (365) | 52 |
+| Текущая серия (365) | 1 |
+| Длиннейшая серия (365) | 11 |
+| Скачивания файлов релизов | 59 |
+| Обычные релизы | 2 |
+| Предрелизы | 8 |
+| Открытые PR | 49 |
+| Объединённые PR | 569 |
+| Закрытые без merge PR | 8 |
+| Открытые Issues | 1 |
+| Закрытые Issues | 3 |
+| Успешные CI (30 дней) | 405 |
+| Ошибочные CI (30 дней) | 43 |
+| Прочие завершённые CI (30 дней) | 71 |
+| Доля успешных CI | 90.4% |
 | Просмотры (14 дней) | — |
 | Клонирования (14 дней) | — |
-| Подписчики | — |
+| Подписчики | 0 |
 | Звёзды | 1 |
 | Форки | 1 |
 
@@ -41,22 +41,22 @@
 
 | Проект | Коммиты всего / 30д | Релизы / предрелизы | Скачивания | PR merged / open | Issues open / closed | CI success / failure |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | — / — | — / — | — | — / — | — / — | — / — |
-| [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | — / — | — / — | — | — / — | — / — | — / — |
-| [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | — / — | — / — | — | — / — | — / — | — / — |
-| [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | — / — | — / — | — | — / — | — / — | — / — |
-| [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | — / — | — / — | — | — / — | — / — | — / — |
-| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | — / — | — / — | — | — / — | — / — | — / — |
-| [VoiceFlow](https://github.com/zeter1/VoiceFlow) | — / — | — / — | — | — / — | — / — | — / — |
-| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | — / — | — / — | — | — / — | — / — | — / — |
-| [BizPilot](https://github.com/zeter1/BizPilot) | — / — | — / — | — | — / — | — / — | — / — |
-| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | — / — | — / — | — | — / — | — / — | — / — |
-| [Forest Hunter](https://github.com/zeter1/ForestHunter) | — / — | — / — | — | — / — | — / — | — / — |
-| [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | — / — | — / — | — | — / — | — / — | — / — |
-| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | — / — | — / — | — | — / — | — / — | — / — |
-| [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | — / — | — / — | — | — / — | — / — | — / — |
-| [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | — / — | — / — | — | — / — | — / — | — / — |
-| [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | — / — | — / — | — | — / — | — / — | — / — |
+| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 974 / 109 | 0 / 0 | 0 | 433 / 9 | 0 / 2 | 286 / 10 |
+| [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 256 / 33 | 0 / 0 | 0 | 88 / 34 | 1 / 1 | 67 / 26 |
+| [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 51 / 9 | 1 / 0 | 13 | 4 / 1 | 0 / 0 | 12 / 2 |
+| [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 34 / 1 | 0 / 1 | 12 | 0 / 0 | 0 / 0 | 1 / 0 |
+| [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 53 / 2 | 0 / 1 | 6 | 0 / 0 | 0 / 0 | 2 / 0 |
+| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 12 / 4 | 0 / 0 | 0 | 0 / 0 | 0 / 0 | 2 / 1 |
+| [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 67 / 1 | 0 / 1 | 10 | 0 / 1 | 0 / 0 | 0 / 0 |
+| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 29 / 1 | 0 / 1 | 8 | 0 / 1 | 0 / 0 | 3 / 0 |
+| [BizPilot](https://github.com/zeter1/BizPilot) | 10 / 1 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 0 / 0 |
+| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 193 / 1 | 0 / 0 | 0 | 34 / 1 | 0 / 0 | 2 / 0 |
+| [Forest Hunter](https://github.com/zeter1/ForestHunter) | 25 / 16 | 0 / 0 | 0 | 7 / 0 | 0 / 0 | 15 / 0 |
+| [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | 23 / 1 | 0 / 1 | 4 | 1 / 0 | 0 / 0 | 10 / 1 |
+| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | 35 / 2 | 0 / 1 | 2 | 1 / 0 | 0 / 0 | 3 / 3 |
+| [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | 9 / 1 | 1 / 0 | 1 | 0 / 0 | 0 / 0 | 0 / 0 |
+| [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | 19 / 1 | 0 / 1 | 2 | 0 / 1 | 0 / 0 | 1 / 0 |
+| [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | 19 / 1 | 0 / 1 | 1 | 0 / 1 | 0 / 0 | 1 / 0 |
 
 ## Трафик и покрытие
 
@@ -83,12 +83,21 @@
 
 | Язык | Байты |
 | --- | ---: |
-| Нет полного среза | — |
+| JavaScript | 13638289 |
+| Python | 8657380 |
+| TypeScript | 1430799 |
+| CSS | 858499 |
+| Rust | 819811 |
+| HTML | 331519 |
+| PowerShell | 66509 |
+| Batchfile | 41721 |
+| Shell | 3292 |
 
 ## История наблюдений
 
 | Дата UTC | Звёзды | Форки | Коммиты | Скачивания | Релизы |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-09 | 1 | 1 | 1809 | 59 | 10 |
 
 ## Методика и ограничения
 
@@ -102,19 +111,51 @@
 
 ## Недоступные источники
 
-- ZeTer Photo Editor: initial collection pending
-- Zeter Video Editor: initial collection pending
-- ZeTer Screen Recorder: initial collection pending
-- Video Translator Pro: initial collection pending
-- ZeTer OS: initial collection pending
-- CYBER RACE: initial collection pending
-- VoiceFlow: initial collection pending
-- BSOD Investigator: initial collection pending
-- BizPilot: initial collection pending
-- ZAP ZONE: initial collection pending
-- Forest Hunter: initial collection pending
-- ZeTer Voice: initial collection pending
-- ZeTer Video Downloader: initial collection pending
-- ZeTer Media Converter: initial collection pending
-- Windows PC Locker: initial collection pending
-- Vacancy Parser Pro: initial collection pending
+- ZeTer Photo Editor: traffic views: HTTP 403
+- ZeTer Photo Editor: traffic clones: HTTP 403
+- ZeTer Photo Editor: coverage: no supported exact-head coverage artifact
+- Zeter Video Editor: traffic views: HTTP 403
+- Zeter Video Editor: traffic clones: HTTP 403
+- Zeter Video Editor: coverage: no supported exact-head coverage artifact
+- ZeTer Screen Recorder: traffic views: HTTP 403
+- ZeTer Screen Recorder: traffic clones: HTTP 403
+- ZeTer Screen Recorder: coverage: no supported exact-head coverage artifact
+- Video Translator Pro: traffic views: HTTP 403
+- Video Translator Pro: traffic clones: HTTP 403
+- Video Translator Pro: coverage: no supported exact-head coverage artifact
+- ZeTer OS: traffic views: HTTP 403
+- ZeTer OS: traffic clones: HTTP 403
+- ZeTer OS: coverage: no supported exact-head coverage artifact
+- CYBER RACE: traffic views: HTTP 403
+- CYBER RACE: traffic clones: HTTP 403
+- CYBER RACE: coverage: no supported exact-head coverage artifact
+- VoiceFlow: traffic views: HTTP 403
+- VoiceFlow: traffic clones: HTTP 403
+- VoiceFlow: coverage: no supported exact-head coverage artifact
+- BSOD Investigator: traffic views: HTTP 403
+- BSOD Investigator: traffic clones: HTTP 403
+- BSOD Investigator: coverage: no supported exact-head coverage artifact
+- BizPilot: traffic views: HTTP 403
+- BizPilot: traffic clones: HTTP 403
+- BizPilot: coverage: no supported exact-head coverage artifact
+- ZAP ZONE: traffic views: HTTP 403
+- ZAP ZONE: traffic clones: HTTP 403
+- ZAP ZONE: coverage: no supported exact-head coverage artifact
+- Forest Hunter: traffic views: HTTP 403
+- Forest Hunter: traffic clones: HTTP 403
+- Forest Hunter: coverage: no supported exact-head coverage artifact
+- ZeTer Voice: traffic views: HTTP 403
+- ZeTer Voice: traffic clones: HTTP 403
+- ZeTer Voice: coverage: no supported exact-head coverage artifact
+- ZeTer Video Downloader: traffic views: HTTP 403
+- ZeTer Video Downloader: traffic clones: HTTP 403
+- ZeTer Video Downloader: coverage: no supported exact-head coverage artifact
+- ZeTer Media Converter: traffic views: HTTP 403
+- ZeTer Media Converter: traffic clones: HTTP 403
+- ZeTer Media Converter: coverage: no supported exact-head coverage artifact
+- Windows PC Locker: traffic views: HTTP 403
+- Windows PC Locker: traffic clones: HTTP 403
+- Windows PC Locker: coverage: no supported exact-head coverage artifact
+- Vacancy Parser Pro: traffic views: HTTP 403
+- Vacancy Parser Pro: traffic clones: HTTP 403
+- Vacancy Parser Pro: coverage: no supported exact-head coverage artifact
