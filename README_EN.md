@@ -224,13 +224,35 @@ Browser-based team 3D FPS with AI bots.
 
 I use ChatGPT/Codex as development tools; I review diffs, automated tests and manual scenarios when Windows, a browser or hardware is required.
 
-## Public project statistics
+## ZeTer Engineering Dashboard
 
-![Project statistics from GitHub API](assets/stats-en.svg)
+Automatic GitHub API snapshot for the public catalog. Personal commits are linked to zeter1 on default branches, excluding the profile repository and duplicate SHAs. A dash means incomplete or unavailable data, not zero.
 
-The chart uses repository pushed_at dates, not personal commit counts. Languages are repository primary languages, not percentages of lines of code.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/overview-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/overview-en-light.svg">
+  <img src="assets/dashboard/overview-en-light.svg" alt="Overview" width="100%">
+</picture>
 
-[Public GitHub activity](https://github.com/zeter1?tab=overview)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/activity-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/activity-en-light.svg">
+  <img src="assets/dashboard/activity-en-light.svg" alt="Calendar and monthly activity" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/projects-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/projects-en-light.svg">
+  <img src="assets/dashboard/projects-en-light.svg" alt="Languages and all-project activity" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/growth-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/growth-en-light.svg">
+  <img src="assets/dashboard/growth-en-light.svg" alt="Growth and traffic" width="100%">
+</picture>
+
+[Full per-project metrics, sources and limitations](docs/DASHBOARD_EN.md) · [Public GitHub activity](https://github.com/zeter1?tab=overview)
 
 ## Documentation & contact
 

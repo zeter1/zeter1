@@ -224,13 +224,35 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 Использую ChatGPT/Codex как инструменты разработки; проверяю изменения по diff, тестами и ручными сценариями, когда нужны Windows, браузер или оборудование.
 
-## Статистика открытых проектов
+## ZeTer Engineering Dashboard
 
-![Статистика проектов из GitHub API](assets/stats-ru.svg)
+Автоматический срез GitHub API по публичному каталогу. Личные коммиты — связанные с аккаунтом zeter1 в основных ветках, без профильного репозитория и повторяющихся SHA. Прочерк означает отсутствие полных данных, а не ноль.
 
-График показывает последнее обновление репозиториев по pushed_at, а не количество личных коммитов. Языки — основной язык репозитория, не процент строк кода.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/overview-ru-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/overview-ru-light.svg">
+  <img src="assets/dashboard/overview-ru-light.svg" alt="Общая статистика" width="100%">
+</picture>
 
-[Публичная активность GitHub](https://github.com/zeter1?tab=overview)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/activity-ru-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/activity-ru-light.svg">
+  <img src="assets/dashboard/activity-ru-light.svg" alt="Календарь и помесячная активность" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/projects-ru-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/projects-ru-light.svg">
+  <img src="assets/dashboard/projects-ru-light.svg" alt="Языки и активность всех проектов" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard/growth-ru-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard/growth-ru-light.svg">
+  <img src="assets/dashboard/growth-ru-light.svg" alt="История роста и трафик" width="100%">
+</picture>
+
+[Подробные показатели всех проектов, источники и ограничения](docs/DASHBOARD.md) · [Публичная активность GitHub](https://github.com/zeter1?tab=overview)
 
 ## Документация и контакты
 

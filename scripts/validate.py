@@ -14,7 +14,7 @@ for f in ['README.md', 'README_EN.md']:
     assert '<details>' not in text and '/releases/tag/' not in text, f
     lang = 'en' if f == 'README_EN.md' else 'ru'
     name, role = ('Dmitry Kolesnichenko', 'Web & Software Developer') if lang == 'en' else ('Дмитрий Колесниченко', 'Веб-разработчик и разработчик ПО')
-    assert text.count('<picture>') == 1 and f'assets/hero-{lang}-light.svg' in text, f
+    assert text.count('<picture>') == 5 and f'assets/hero-{lang}-light.svg' in text, f
     assert f'# {name}' not in text and f'**{role}**' not in text, f
     for theme in ['light', 'dark']:
         hero = ET.parse(root / f'assets/hero-{lang}-{theme}.svg').getroot()
@@ -24,6 +24,9 @@ for f in ['README.md', 'README_EN.md']:
     for contact in re.findall(r'\]\((https://[^)]+|mailto:[^)]+)\)', text.split('## ', 1)[0]):
         if contact.startswith('mailto:') or any(domain in contact for domain in ['dkoles.com/', 'linkedin.com/', 't.me/', 'facebook.com/', 'vk.ru/', 'instagram.com/', 'tenchat.ru/', 'x.com/', 'threads.com/', 'ok.ru/']):
             assert text.count(']('+contact+')') >= 2, (f, contact)
+    for panel in ['overview', 'activity', 'projects', 'growth']:
+        for theme in ['light', 'dark']:
+            assert f'assets/dashboard/{panel}-{lang}-{theme}.svg' in text, (f, panel, theme)
     assert '<table>' not in text and '<td' not in text, (f, 'single-column catalog')
     headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
     assert len(headings) == len(projects) and set(headings) == {p['repo'] for p in projects}, (f, 'complete project headings')

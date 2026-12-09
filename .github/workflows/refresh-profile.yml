@@ -12,16 +12,19 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: node --test scripts/dashboard.test.mjs
       - run: node scripts/refresh.mjs
         env:
           GH_TOKEN: ${{ github.token }}
+          DASHBOARD_READ_TOKEN: ${{ secrets.DASHBOARD_READ_TOKEN }}
       - run: node scripts/generate.mjs && node scripts/generate.mjs --check && python3 scripts/validate.py && git diff --check
       - run: |
-          git add data/metadata.json README.md README_EN.md docs/STATUS.md docs/STATUS_EN.md assets
+          git add data/metadata.json data/dashboard.json data/dashboard-commits.json data/dashboard-traffic.json README.md README_EN.md docs/STATUS.md docs/STATUS_EN.md docs/DASHBOARD.md docs/DASHBOARD_EN.md assets
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore(profile): refresh verified repository metadata'
+          git commit -m 'chore(profile): refresh engineering dashboard'
           git push origin HEAD:main

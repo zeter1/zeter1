@@ -27,3 +27,7 @@ No program is started when editing this repository. Browser application behavior
 `docs/EVIDENCE.md` and `docs/EVIDENCE_EN.md` preserve the pinned technical cases and historical CI slice; archived profiles are under `docs/archive/`. `docs/BRANDING.md` describes the shared README standard; `data/projects.json` can be consumed by dkoles.com independently, without implying a deployed site change.
 
 `docs/STATUS.md` and `docs/STATUS_EN.md` are generated dated release/CI snapshots. Main portfolio cards use permanent `/releases` and `/actions` links; all contact links are visible twice.
+
+## Engineering dashboard
+
+`data/dashboard.json` contains the dated snapshot and daily observed history. `data/dashboard-commits.json` caches only GitHub-linked author SHA/date pairs by repository HEAD; `data/dashboard-traffic.json` stores observed daily counts, not unique-user sums. `scripts/dashboard-render.mjs` generates theme-aware SVG panels and bilingual detail reports. Unknown or partial aggregates are never coerced to zero. See `docs/DASHBOARD_METHOD.md` for sources, permissions, cache boundaries and refresh verification.
