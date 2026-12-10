@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -48,8 +48,8 @@
       }
     },
     "ForestHunter": {
-      "sha": "5a9762ef824e271d76e6d40cb273e9c15faa09d7",
-      "updated": "2026-12-09",
+      "sha": "7a5cf9bfd3c23f2b1a9f2354efc458f38b83b3f4",
+      "updated": "2026-12-10",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -57,8 +57,8 @@
       "stable": null,
       "ci": {
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/48270837546"
+        "conclusion": "cancelled",
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/48623311659"
       }
     },
     "Vacancy-Parser-Pro": {
@@ -170,25 +170,25 @@
       }
     },
     "ZeTer-OS": {
-      "sha": "0b82db55f4b4c044c3f48f25f559708e402b5521",
-      "updated": "2026-12-09",
+      "sha": "8984a69dd3b3b2ec6fbee50e167b7b5045ba34b6",
+      "updated": "2026-12-10",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-716b63a5ad809bf1d6ed575decfc476eff60b49c-43907562979-1",
-        "url": "https://github.com/zeter1/ZeTer-OS/releases/tag/build-716b63a5ad809bf1d6ed575decfc476eff60b49c-43907562979-1",
+        "tag": "build-f59d531433db0bd4da81e94ac16febffced09416-48344376801-1",
+        "url": "https://github.com/zeter1/ZeTer-OS/releases/tag/build-f59d531433db0bd4da81e94ac16febffced09416-48344376801-1",
         "prerelease": true
       },
       "stable": null,
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954"
+        "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335"
       }
     },
     "ZeTer-Photo-Editor": {
-      "sha": "6cea3e0cc349391bbb06b7a6b3a804e3b3f5c81e",
+      "sha": "3f8f750f997834c5e2985758d23462d37dfbd6a0",
       "updated": "2026-12-09",
       "language": "JavaScript",
       "stars": 0,
@@ -198,7 +198,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285"
+        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050"
       }
     },
     "zeter-screen-recorder": {
