@@ -3,7 +3,7 @@
 
 # Project status
 
-Dated GitHub API snapshot: **2026-12-10**. The Releases page takes precedence over this snapshot. CI refers only to HEAD and one matching run; no run does not mean failure. Passing CI does not establish binary readiness or hardware behavior.
+Dated GitHub API snapshot: **2026-12-11**. The Releases page takes precedence over this snapshot. CI refers only to HEAD and one matching run; no run does not mean failure. Passing CI does not establish binary readiness or hardware behavior.
 
 | Project | Releases & downloads | Latest published release | CI / HEAD |
 | --- | --- | --- | --- |

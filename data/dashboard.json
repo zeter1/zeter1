@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "projectScope": [
     "BSOD-Investigator",
     "BizPilot",
@@ -24,8 +24,8 @@
     "total": 1856,
     "periods": {
       "7": 82,
-      "30": 231,
-      "90": 1769,
+      "30": 215,
+      "90": 1765,
       "365": 1856
     },
     "daily": {
@@ -133,7 +133,7 @@
       }
     ],
     "activeDays": 52,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "longestStreak": 11,
     "futureDated": 0
   },
@@ -219,7 +219,7 @@
           }
         ],
         "activeDays": 5,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -247,7 +247,7 @@
         "views": {
           "count": 2,
           "uniques": 1,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -304,6 +304,10 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 0,
+              "uniques": 0
             }
           },
           "windows": {
@@ -320,24 +324,24 @@
             "30": {
               "count": null,
               "observed": 2,
-              "days": 14
+              "days": 15
             },
             "90": {
               "count": null,
               "observed": 2,
-              "days": 14
+              "days": 15
             },
             "365": {
               "count": null,
               "observed": 2,
-              "days": 14
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 9,
-          "uniques": 6,
-          "asOf": "2026-12-10",
+          "count": 19,
+          "uniques": 10,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 1,
@@ -394,33 +398,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 11,
+              "uniques": 5
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 3,
+              "observed": 13,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 8,
+              "observed": 19,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 9,
-              "days": 14
+              "observed": 20,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 9,
-              "days": 14
+              "observed": 20,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 9,
-              "days": 14
+              "observed": 20,
+              "days": 15
             }
           }
         }
@@ -529,7 +537,7 @@
           }
         ],
         "activeDays": 8,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -553,9 +561,9 @@
       },
       "traffic": {
         "views": {
-          "count": 4,
-          "uniques": 3,
-          "asOf": "2026-12-10",
+          "count": 7,
+          "uniques": 6,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -612,12 +620,16 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 3,
+              "uniques": 3
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 1,
+              "observed": 3,
               "days": 6
             },
             "14": {
@@ -627,25 +639,25 @@
             },
             "30": {
               "count": null,
-              "observed": 4,
-              "days": 14
+              "observed": 7,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 4,
-              "days": 14
+              "observed": 7,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 4,
-              "days": 14
+              "observed": 7,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 17,
-          "uniques": 13,
-          "asOf": "2026-12-10",
+          "count": 37,
+          "uniques": 17,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 6,
@@ -702,33 +714,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 26,
+              "uniques": 9
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 3,
+              "observed": 29,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 11,
+              "observed": 36,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 17,
-              "days": 14
+              "observed": 43,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 17,
-              "days": 14
+              "observed": 43,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 17,
-              "days": 14
+              "observed": 43,
+              "days": 15
             }
           }
         }
@@ -828,7 +844,7 @@
           }
         ],
         "activeDays": 5,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -853,9 +869,9 @@
       },
       "traffic": {
         "views": {
-          "count": 1,
-          "uniques": 1,
-          "asOf": "2026-12-10",
+          "count": 2,
+          "uniques": 2,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -912,40 +928,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 1,
+              "uniques": 1
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 1,
+              "observed": 2,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 1,
+              "observed": 2,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 1,
-              "days": 14
+              "observed": 2,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 1,
-              "days": 14
+              "observed": 2,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 1,
-              "days": 14
+              "observed": 2,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 7,
-          "uniques": 5,
-          "asOf": "2026-12-10",
+          "count": 14,
+          "uniques": 9,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -1002,33 +1022,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 7,
+              "uniques": 4
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 2,
+              "observed": 8,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 7,
+              "observed": 14,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 7,
-              "days": 14
+              "observed": 14,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 7,
-              "days": 14
+              "observed": 14,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 7,
-              "days": 14
+              "observed": 14,
+              "days": 15
             }
           }
         }
@@ -1137,7 +1161,7 @@
           }
         ],
         "activeDays": 6,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -1163,9 +1187,9 @@
       },
       "traffic": {
         "views": {
-          "count": 103,
-          "uniques": 7,
-          "asOf": "2026-12-10",
+          "count": 111,
+          "uniques": 8,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -1222,40 +1246,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 8,
+              "uniques": 2
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 13,
+              "observed": 21,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 103,
+              "observed": 111,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 103,
-              "days": 14
+              "observed": 111,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 103,
-              "days": 14
+              "observed": 111,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 103,
-              "days": 14
+              "observed": 111,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 188,
-          "uniques": 81,
-          "asOf": "2026-12-10",
+          "count": 220,
+          "uniques": 93,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -1312,33 +1340,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 32,
+              "uniques": 14
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 116,
+              "observed": 103,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 188,
+              "observed": 220,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 188,
-              "days": 14
+              "observed": 220,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 188,
-              "days": 14
+              "observed": 220,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 188,
-              "days": 14
+              "observed": 220,
+              "days": 15
             }
           }
         }
@@ -1428,7 +1460,7 @@
           }
         ],
         "activeDays": 7,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -1453,9 +1485,9 @@
       },
       "traffic": {
         "views": {
-          "count": 0,
-          "uniques": 0,
-          "asOf": "2026-12-10",
+          "count": 3,
+          "uniques": 3,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -1512,40 +1544,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 3,
+              "uniques": 3
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 0,
+              "observed": 3,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 0,
+              "observed": 3,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 0,
-              "days": 14
+              "observed": 3,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 0,
-              "days": 14
+              "observed": 3,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 0,
-              "days": 14
+              "observed": 3,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 15,
-          "uniques": 11,
-          "asOf": "2026-12-10",
+          "count": 37,
+          "uniques": 21,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 4,
@@ -1602,33 +1638,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 26,
+              "uniques": 12
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 4,
+              "observed": 30,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 11,
+              "observed": 36,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 15,
-              "days": 14
+              "observed": 41,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 15,
-              "days": 14
+              "observed": 41,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 15,
-              "days": 14
+              "observed": 41,
+              "days": 15
             }
           }
         }
@@ -1667,7 +1707,7 @@
         "periods": {
           "7": 4,
           "30": 5,
-          "90": 27,
+          "90": 26,
           "365": 38
         },
         "daily": {
@@ -1733,7 +1773,7 @@
           }
         ],
         "activeDays": 10,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 2,
         "futureDated": 0
       },
@@ -1757,9 +1797,9 @@
       },
       "traffic": {
         "views": {
-          "count": 25,
+          "count": 24,
           "uniques": 10,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 2,
@@ -1816,40 +1856,44 @@
             "2026-12-08": {
               "count": 2,
               "uniques": 1
+            },
+            "2026-12-09": {
+              "count": 1,
+              "uniques": 1
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 12,
+              "observed": 13,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 23,
+              "observed": 24,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 25,
-              "days": 14
+              "observed": 26,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 25,
-              "days": 14
+              "observed": 26,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 25,
-              "days": 14
+              "observed": 26,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 11,
-          "uniques": 8,
-          "asOf": "2026-12-10",
+          "count": 34,
+          "uniques": 18,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 2,
@@ -1906,33 +1950,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 25,
+              "uniques": 12
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 6,
+              "observed": 31,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 9,
+              "observed": 34,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 11,
-              "days": 14
+              "observed": 36,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 11,
-              "days": 14
+              "observed": 36,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 11,
-              "days": 14
+              "observed": 36,
+              "days": 15
             }
           }
         }
@@ -2035,7 +2083,7 @@
           }
         ],
         "activeDays": 8,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 2,
         "futureDated": 0
       },
@@ -2058,9 +2106,9 @@
       },
       "traffic": {
         "views": {
-          "count": 3,
-          "uniques": 1,
-          "asOf": "2026-12-10",
+          "count": 4,
+          "uniques": 3,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 3,
@@ -2117,40 +2165,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 4,
+              "uniques": 3
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 0,
+              "observed": 4,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 0,
+              "observed": 4,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 3,
-              "days": 14
+              "observed": 7,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 3,
-              "days": 14
+              "observed": 7,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 3,
-              "days": 14
+              "observed": 7,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 15,
-          "uniques": 11,
-          "asOf": "2026-12-10",
+          "count": 35,
+          "uniques": 17,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 4,
@@ -2207,33 +2259,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 24,
+              "uniques": 9
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 4,
+              "observed": 28,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 11,
+              "observed": 34,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 15,
-              "days": 14
+              "observed": 39,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 15,
-              "days": 14
+              "observed": 39,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 15,
-              "days": 14
+              "observed": 39,
+              "days": 15
             }
           }
         }
@@ -2335,7 +2391,7 @@
           }
         ],
         "activeDays": 7,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -2360,9 +2416,9 @@
       },
       "traffic": {
         "views": {
-          "count": 11,
-          "uniques": 8,
-          "asOf": "2026-12-10",
+          "count": 12,
+          "uniques": 9,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -2419,40 +2475,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 1,
+              "uniques": 1
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 3,
+              "observed": 2,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 11,
+              "observed": 12,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 11,
-              "days": 14
+              "observed": 12,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 11,
-              "days": 14
+              "observed": 12,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 11,
-              "days": 14
+              "observed": 12,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 6,
-          "uniques": 4,
-          "asOf": "2026-12-10",
+          "count": 24,
+          "uniques": 14,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -2509,33 +2569,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 18,
+              "uniques": 10
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 3,
+              "observed": 21,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 6,
+              "observed": 24,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 6,
-              "days": 14
+              "observed": 24,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 6,
-              "days": 14
+              "observed": 24,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 6,
-              "days": 14
+              "observed": 24,
+              "days": 15
             }
           }
         }
@@ -2641,7 +2705,7 @@
           }
         ],
         "activeDays": 11,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 4,
         "futureDated": 0
       },
@@ -2667,9 +2731,9 @@
       },
       "traffic": {
         "views": {
-          "count": 8,
-          "uniques": 4,
-          "asOf": "2026-12-10",
+          "count": 11,
+          "uniques": 7,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -2726,40 +2790,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 3,
+              "uniques": 3
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 0,
+              "observed": 3,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 8,
+              "observed": 11,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 8,
-              "days": 14
+              "observed": 11,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 8,
-              "days": 14
+              "observed": 11,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 8,
-              "days": 14
+              "observed": 11,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 67,
-          "uniques": 24,
-          "asOf": "2026-12-10",
+          "count": 71,
+          "uniques": 25,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 2,
@@ -2816,33 +2884,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 6,
+              "uniques": 5
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 58,
+              "observed": 52,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 65,
+              "observed": 71,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 67,
-              "days": 14
+              "observed": 73,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 67,
-              "days": 14
+              "observed": 73,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 67,
-              "days": 14
+              "observed": 73,
+              "days": 15
             }
           }
         }
@@ -2946,7 +3018,7 @@
           }
         ],
         "activeDays": 3,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -2969,9 +3041,9 @@
       },
       "traffic": {
         "views": {
-          "count": 0,
-          "uniques": 0,
-          "asOf": "2026-12-10",
+          "count": 4,
+          "uniques": 2,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -3028,40 +3100,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 4,
+              "uniques": 2
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 0,
+              "observed": 4,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 0,
+              "observed": 4,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 0,
-              "days": 14
+              "observed": 4,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 0,
-              "days": 14
+              "observed": 4,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 0,
-              "days": 14
+              "observed": 4,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 8,
-          "uniques": 7,
-          "asOf": "2026-12-10",
+          "count": 17,
+          "uniques": 11,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 1,
@@ -3118,33 +3194,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 10,
+              "uniques": 5
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 5,
+              "observed": 14,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 7,
+              "observed": 17,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 8,
-              "days": 14
+              "observed": 18,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 8,
-              "days": 14
+              "observed": 18,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 8,
-              "days": 14
+              "observed": 18,
+              "days": 15
             }
           }
         }
@@ -3253,7 +3333,7 @@
           }
         ],
         "activeDays": 14,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 2,
         "futureDated": 0
       },
@@ -3281,9 +3361,9 @@
       },
       "traffic": {
         "views": {
-          "count": 9,
-          "uniques": 2,
-          "asOf": "2026-12-10",
+          "count": 31,
+          "uniques": 5,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -3340,40 +3420,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 22,
+              "uniques": 4
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 9,
+              "observed": 31,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 9,
+              "observed": 31,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 9,
-              "days": 14
+              "observed": 31,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 9,
-              "days": 14
+              "observed": 31,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 9,
-              "days": 14
+              "observed": 31,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 12,
-          "uniques": 9,
-          "asOf": "2026-12-10",
+          "count": 43,
+          "uniques": 22,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 2,
@@ -3430,33 +3514,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 33,
+              "uniques": 15
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 6,
+              "observed": 36,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 10,
+              "observed": 43,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 12,
-              "days": 14
+              "observed": 45,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 12,
-              "days": 14
+              "observed": 45,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 12,
-              "days": 14
+              "observed": 45,
+              "days": 15
             }
           }
         }
@@ -3494,7 +3582,7 @@
         "total": 989,
         "periods": {
           "7": 38,
-          "30": 124,
+          "30": 112,
           "90": 989,
           "365": 989
         },
@@ -3584,7 +3672,7 @@
           }
         ],
         "activeDays": 33,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 6,
         "futureDated": 0
       },
@@ -3606,15 +3694,15 @@
         "closed": 2
       },
       "ci": {
-        "success": 317,
-        "failure": 10,
-        "other": 47
+        "success": 302,
+        "failure": 9,
+        "other": 43
       },
       "traffic": {
         "views": {
-          "count": 59,
-          "uniques": 10,
-          "asOf": "2026-12-10",
+          "count": 77,
+          "uniques": 15,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -3671,40 +3759,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 18,
+              "uniques": 6
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 58,
+              "observed": 76,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 59,
+              "observed": 76,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 59,
-              "days": 14
+              "observed": 77,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 59,
-              "days": 14
+              "observed": 77,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 59,
-              "days": 14
+              "observed": 77,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 1394,
-          "uniques": 290,
-          "asOf": "2026-12-10",
+          "count": 1508,
+          "uniques": 222,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 265,
@@ -3761,33 +3853,37 @@
             "2026-12-08": {
               "count": 19,
               "uniques": 8
+            },
+            "2026-12-09": {
+              "count": 379,
+              "uniques": 38
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 1113,
+              "observed": 1489,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 1129,
+              "observed": 1508,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 1394,
-              "days": 14
+              "observed": 1773,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 1394,
-              "days": 14
+              "observed": 1773,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 1394,
-              "days": 14
+              "observed": 1773,
+              "days": 15
             }
           }
         }
@@ -3826,7 +3922,7 @@
         "periods": {
           "7": 7,
           "30": 10,
-          "90": 44,
+          "90": 41,
           "365": 52
         },
         "daily": {
@@ -3895,7 +3991,7 @@
           }
         ],
         "activeDays": 13,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 2,
         "futureDated": 0
       },
@@ -3920,9 +4016,9 @@
       },
       "traffic": {
         "views": {
-          "count": 139,
+          "count": 141,
           "uniques": 7,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 1,
@@ -3979,6 +4075,10 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 3,
+              "uniques": 3
             }
           },
           "windows": {
@@ -3989,30 +4089,30 @@
             },
             "14": {
               "count": null,
-              "observed": 138,
+              "observed": 140,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 139,
-              "days": 14
+              "observed": 142,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 139,
-              "days": 14
+              "observed": 142,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 139,
-              "days": 14
+              "observed": 142,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 151,
+          "count": 159,
           "uniques": 68,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 4,
@@ -4069,6 +4169,10 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 12,
+              "uniques": 4
             }
           },
           "windows": {
@@ -4079,23 +4183,23 @@
             },
             "14": {
               "count": null,
-              "observed": 147,
+              "observed": 158,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 151,
-              "days": 14
+              "observed": 163,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 151,
-              "days": 14
+              "observed": 163,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 151,
-              "days": 14
+              "observed": 163,
+              "days": 15
             }
           }
         }
@@ -4126,7 +4230,7 @@
         "count": 1,
         "stable": 0,
         "pre": 1,
-        "downloads": 2,
+        "downloads": 3,
         "assets": 2
       },
       "commits": {
@@ -4201,7 +4305,7 @@
           }
         ],
         "activeDays": 11,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 2,
         "futureDated": 0
       },
@@ -4227,7 +4331,7 @@
         "views": {
           "count": 19,
           "uniques": 3,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -4284,6 +4388,10 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 0,
+              "uniques": 0
             }
           },
           "windows": {
@@ -4300,24 +4408,24 @@
             "30": {
               "count": null,
               "observed": 19,
-              "days": 14
+              "days": 15
             },
             "90": {
               "count": null,
               "observed": 19,
-              "days": 14
+              "days": 15
             },
             "365": {
               "count": null,
               "observed": 19,
-              "days": 14
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 48,
-          "uniques": 29,
-          "asOf": "2026-12-10",
+          "count": 45,
+          "uniques": 25,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 16,
@@ -4374,33 +4482,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 13,
+              "uniques": 5
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 14,
+              "observed": 25,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 32,
+              "observed": 39,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 48,
-              "days": 14
+              "observed": 61,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 48,
-              "days": 14
+              "observed": 61,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 48,
-              "days": 14
+              "observed": 61,
+              "days": 15
             }
           }
         }
@@ -4438,7 +4550,7 @@
         "total": 257,
         "periods": {
           "7": 3,
-          "30": 34,
+          "30": 30,
           "90": 257,
           "365": 257
         },
@@ -4514,7 +4626,7 @@
           }
         ],
         "activeDays": 19,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 6,
         "futureDated": 0
       },
@@ -4536,15 +4648,15 @@
         "closed": 1
       },
       "ci": {
-        "success": 69,
+        "success": 62,
         "failure": 27,
-        "other": 20
+        "other": 19
       },
       "traffic": {
         "views": {
-          "count": 1,
-          "uniques": 1,
-          "asOf": "2026-12-10",
+          "count": 4,
+          "uniques": 3,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -4601,40 +4713,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 3,
+              "uniques": 2
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 1,
+              "observed": 4,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 1,
+              "observed": 4,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 1,
-              "days": 14
+              "observed": 4,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 1,
-              "days": 14
+              "observed": 4,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 1,
-              "days": 14
+              "observed": 4,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 274,
-          "uniques": 118,
-          "asOf": "2026-12-10",
+          "count": 226,
+          "uniques": 92,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 63,
@@ -4691,33 +4807,37 @@
             "2026-12-08": {
               "count": 7,
               "uniques": 5
+            },
+            "2026-12-09": {
+              "count": 15,
+              "uniques": 5
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 204,
+              "observed": 217,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 211,
+              "observed": 225,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 274,
-              "days": 14
+              "observed": 289,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 274,
-              "days": 14
+              "observed": 289,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 274,
-              "days": 14
+              "observed": 289,
+              "days": 15
             }
           }
         }
@@ -4827,7 +4947,7 @@
           }
         ],
         "activeDays": 9,
-        "currentStreak": 1,
+        "currentStreak": 0,
         "longestStreak": 1,
         "futureDated": 0
       },
@@ -4851,9 +4971,9 @@
       },
       "traffic": {
         "views": {
-          "count": 10,
-          "uniques": 4,
-          "asOf": "2026-12-10",
+          "count": 13,
+          "uniques": 7,
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 0,
@@ -4910,40 +5030,44 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 3,
+              "uniques": 3
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 0,
+              "observed": 3,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 10,
+              "observed": 13,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 10,
-              "days": 14
+              "observed": 13,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 10,
-              "days": 14
+              "observed": 13,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 10,
-              "days": 14
+              "observed": 13,
+              "days": 15
             }
           }
         },
         "clones": {
-          "count": 27,
+          "count": 32,
           "uniques": 21,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "daily": {
             "2026-11-25": {
               "count": 4,
@@ -5000,33 +5124,37 @@
             "2026-12-08": {
               "count": 0,
               "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 9,
+              "uniques": 4
             }
           },
           "windows": {
             "7": {
               "count": null,
-              "observed": 9,
+              "observed": 16,
               "days": 6
             },
             "14": {
               "count": null,
-              "observed": 23,
+              "observed": 31,
               "days": 13
             },
             "30": {
               "count": null,
-              "observed": 27,
-              "days": 14
+              "observed": 36,
+              "days": 15
             },
             "90": {
               "count": null,
-              "observed": 27,
-              "days": 14
+              "observed": 36,
+              "days": 15
             },
             "365": {
               "count": null,
-              "observed": 27,
-              "days": 14
+              "observed": 36,
+              "days": 15
             }
           }
         }
@@ -5595,6 +5723,271 @@
           "artifact": "zeter-coverage"
         }
       }
+    },
+    {
+      "date": "2026-12-11",
+      "scope": [
+        "BSOD-Investigator",
+        "BizPilot",
+        "CYBER-RACE",
+        "ForestHunter",
+        "Vacancy-Parser-Pro",
+        "Video-Translator-Pro",
+        "VoiceFlow",
+        "Windows-PC-Locker",
+        "ZAP-ZONE",
+        "ZeTer-Media-Converter",
+        "ZeTer-OS",
+        "ZeTer-Photo-Editor",
+        "ZeTer-Video-Downloader",
+        "ZeTer-Voice",
+        "zeter-screen-recorder",
+        "zeter-video-editor"
+      ],
+      "projects": 16,
+      "stars": 1,
+      "forks": 1,
+      "commits": 1856,
+      "downloads": 57,
+      "releases": 10,
+      "followers": 0,
+      "views": 465,
+      "clones": 2521,
+      "pulls": {
+        "merged": 597,
+        "open": 48,
+        "closedUnmerged": 8
+      },
+      "issues": {
+        "open": 1,
+        "closed": 3
+      },
+      "ci": {
+        "success": 460,
+        "failure": 46,
+        "other": 71
+      },
+      "coverage": {
+        "BizPilot": {
+          "covered": 184,
+          "total": 3189,
+          "branches": {
+            "covered": 52,
+            "total": 85
+          },
+          "tests": {
+            "total": 1,
+            "passed": 1,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/BizPilot/actions/runs/48271411928",
+          "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:30:45Z",
+          "artifact": "zeter-coverage"
+        },
+        "BSOD-Investigator": {
+          "covered": 811,
+          "total": 2802,
+          "branches": {
+            "covered": 171,
+            "total": 848
+          },
+          "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539",
+          "sha": "23057d2c75a147b5d3fc80d22a1a4a1fbb263a18",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:49:00Z",
+          "artifact": "zeter-coverage"
+        },
+        "CYBER-RACE": {
+          "covered": 3375,
+          "total": 7550,
+          "branches": {
+            "covered": 1797,
+            "total": 2065
+          },
+          "tests": {
+            "total": 28,
+            "passed": 28,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319",
+          "sha": "3f03acb1cbf31479ffe4d8ba52f5c169b835b1a2",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:38:49Z",
+          "artifact": "zeter-coverage"
+        },
+        "Vacancy-Parser-Pro": {
+          "covered": 1758,
+          "total": 3281,
+          "branches": {
+            "covered": 590,
+            "total": 1314
+          },
+          "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462",
+          "sha": "9a7835e480925473522972df9ca257af3ae20024",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:50:11Z",
+          "artifact": "zeter-coverage"
+        },
+        "Video-Translator-Pro": {
+          "covered": 6323,
+          "total": 9654,
+          "branches": {
+            "covered": 1627,
+            "total": 2922
+          },
+          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:54:55Z",
+          "artifact": "zeter-coverage"
+        },
+        "VoiceFlow": {
+          "covered": 1174,
+          "total": 4390,
+          "branches": {
+            "covered": 231,
+            "total": 1010
+          },
+          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:49:27Z",
+          "artifact": "zeter-coverage"
+        },
+        "Windows-PC-Locker": {
+          "covered": 247,
+          "total": 891,
+          "branches": {
+            "covered": 26,
+            "total": 214
+          },
+          "url": "https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786",
+          "sha": "6dd56aa43deb14b0ffa74431eec2df2c5aa382a6",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:17:58Z",
+          "artifact": "zeter-coverage"
+        },
+        "ZAP-ZONE": {
+          "covered": 1321,
+          "total": 13201,
+          "branches": {
+            "covered": 540,
+            "total": 732
+          },
+          "tests": {
+            "total": 333,
+            "passed": 333,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563",
+          "sha": "22e64fd707ae01ecce2072b4c3d6576a3d852fd8",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:27:26Z",
+          "artifact": "zeter-coverage"
+        },
+        "ZeTer-Media-Converter": {
+          "covered": 700,
+          "total": 4014,
+          "branches": {
+            "covered": 23,
+            "total": 1170
+          },
+          "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727",
+          "sha": "db083b72f408aa9f83b37b1dd1e4b7000e96a9bf",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:18:19Z",
+          "artifact": "zeter-coverage"
+        },
+        "ZeTer-OS": {
+          "covered": 15081,
+          "total": 49255,
+          "branches": {
+            "covered": 3605,
+            "total": 5956
+          },
+          "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335",
+          "sha": "8984a69dd3b3b2ec6fbee50e167b7b5045ba34b6",
+          "branch": "main",
+          "checkedAt": "2026-12-10T14:47:19Z",
+          "artifact": "zeter-coverage"
+        },
+        "ZeTer-Photo-Editor": {
+          "covered": 27132,
+          "total": 35507,
+          "branches": {
+            "covered": 10125,
+            "total": 13330
+          },
+          "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050",
+          "sha": "3f8f750f997834c5e2985758d23462d37dfbd6a0",
+          "branch": "main",
+          "checkedAt": "2026-12-09T16:13:30Z",
+          "artifact": "zeter-coverage"
+        },
+        "zeter-screen-recorder": {
+          "covered": 10164,
+          "total": 19326,
+          "branches": {
+            "covered": 2811,
+            "total": 5950
+          },
+          "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960",
+          "sha": "807c02dffcf4613f087ad59c294ddb8178dff8bc",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:29:47Z",
+          "artifact": "zeter-coverage"
+        },
+        "ZeTer-Video-Downloader": {
+          "covered": 6475,
+          "total": 10364,
+          "branches": {
+            "covered": 1864,
+            "total": 3364
+          },
+          "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883",
+          "sha": "0b8051487df078927ef5de6c24a340aebd4fc17b",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:18:14Z",
+          "artifact": "zeter-coverage"
+        },
+        "zeter-video-editor": {
+          "covered": 3360,
+          "total": 3956,
+          "branches": {
+            "covered": 3360,
+            "total": 4218
+          },
+          "tests": {
+            "total": 401,
+            "passed": 401,
+            "failed": 0,
+            "skipped": 0
+          },
+          "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391",
+          "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
+          "branch": "main",
+          "checkedAt": "2026-12-09T10:27:02Z",
+          "artifact": "zeter-coverage"
+        },
+        "ZeTer-Voice": {
+          "covered": 5924,
+          "total": 8911,
+          "branches": {
+            "covered": 1452,
+            "total": 2786
+          },
+          "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048",
+          "sha": "bfcba294f47419f1a7dfed19b3044c08129f11cf",
+          "branch": "main",
+          "checkedAt": "2026-12-09T09:24:06Z",
+          "artifact": "zeter-coverage"
+        }
+      }
     }
   ],
   "traffic": {
@@ -5641,33 +6034,36 @@
         },
         "2026-12-08": {
           "count": 2
+        },
+        "2026-12-09": {
+          "count": 77
         }
       },
       "windows": {
         "7": {
           "count": null,
-          "observed": 171,
+          "observed": 242,
           "days": 6
         },
         "14": {
           "count": null,
-          "observed": 388,
+          "observed": 460,
           "days": 13
         },
         "30": {
           "count": null,
-          "observed": 394,
-          "days": 14
+          "observed": 471,
+          "days": 15
         },
         "90": {
           "count": null,
-          "observed": 394,
-          "days": 14
+          "observed": 471,
+          "days": 15
         },
         "365": {
           "count": null,
-          "observed": 394,
-          "days": 14
+          "observed": 471,
+          "days": 15
         }
       }
     },
@@ -5714,33 +6110,36 @@
         },
         "2026-12-08": {
           "count": 26
+        },
+        "2026-12-09": {
+          "count": 646
         }
       },
       "windows": {
         "7": {
           "count": null,
-          "observed": 1676,
+          "observed": 2238,
           "days": 6
         },
         "14": {
           "count": null,
-          "observed": 1875,
+          "observed": 2509,
           "days": 13
         },
         "30": {
           "count": null,
-          "observed": 2249,
-          "days": 14
+          "observed": 2895,
+          "days": 15
         },
         "90": {
           "count": null,
-          "observed": 2249,
-          "days": 14
+          "observed": 2895,
+          "days": 15
         },
         "365": {
           "count": null,
-          "observed": 2249,
-          "days": 14
+          "observed": 2895,
+          "days": 15
         }
       }
     }
@@ -5749,9 +6148,9 @@
     "unavailable": [],
     "traffic": {
       "views": {
-        "count": 2,
-        "uniques": 2,
-        "asOf": "2026-12-10",
+        "count": 29,
+        "uniques": 6,
+        "asOf": "2026-12-11",
         "daily": {
           "2026-11-25": {
             "count": 0,
@@ -5808,40 +6207,44 @@
           "2026-12-08": {
             "count": 0,
             "uniques": 0
+          },
+          "2026-12-09": {
+            "count": 27,
+            "uniques": 5
           }
         },
         "windows": {
           "7": {
             "count": null,
-            "observed": 2,
+            "observed": 28,
             "days": 6
           },
           "14": {
             "count": null,
-            "observed": 2,
+            "observed": 29,
             "days": 13
           },
           "30": {
             "count": null,
-            "observed": 2,
-            "days": 14
+            "observed": 29,
+            "days": 15
           },
           "90": {
             "count": null,
-            "observed": 2,
-            "days": 14
+            "observed": 29,
+            "days": 15
           },
           "365": {
             "count": null,
-            "observed": 2,
-            "days": 14
+            "observed": 29,
+            "days": 15
           }
         }
       },
       "clones": {
-        "count": 34,
-        "uniques": 22,
-        "asOf": "2026-12-10",
+        "count": 119,
+        "uniques": 42,
+        "asOf": "2026-12-11",
         "daily": {
           "2026-11-25": {
             "count": 4,
@@ -5898,33 +6301,37 @@
           "2026-12-08": {
             "count": 0,
             "uniques": 0
+          },
+          "2026-12-09": {
+            "count": 89,
+            "uniques": 24
           }
         },
         "windows": {
           "7": {
             "count": null,
-            "observed": 21,
+            "observed": 108,
             "days": 6
           },
           "14": {
             "count": null,
-            "observed": 30,
+            "observed": 117,
             "days": 13
           },
           "30": {
             "count": null,
-            "observed": 34,
-            "days": 14
+            "observed": 123,
+            "days": 15
           },
           "90": {
             "count": null,
-            "observed": 34,
-            "days": 14
+            "observed": 123,
+            "days": 15
           },
           "365": {
             "count": null,
-            "observed": 34,
-            "days": 14
+            "observed": 123,
+            "days": 15
           }
         }
       }
