@@ -3,7 +3,7 @@
 
 # Состояние проектов
 
-Датированный срез GitHub API: **2026-12-12**. Страница Releases имеет приоритет над срезом. CI относится только к HEAD и одному найденному запуску; отсутствие запуска не означает ошибку. Успех CI не доказывает готовность EXE или работу оборудования.
+Датированный срез GitHub API: **2026-12-13**. Страница Releases имеет приоритет над срезом. CI относится только к HEAD и одному найденному запуску; отсутствие запуска не означает ошибку. Успех CI не доказывает готовность EXE или работу оборудования.
 
 | Проект | Релизы и загрузки | Последний опубликованный выпуск | CI / HEAD |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@
 | [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | [Releases](https://github.com/zeter1/ZAP-ZONE/releases) | Нет опубликованного выпуска в срезе | [success](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) · 22e64fd7 |
 | [Forest Hunter](https://github.com/zeter1/ForestHunter) | [Releases](https://github.com/zeter1/ForestHunter/releases) | Нет опубликованного выпуска в срезе | [cancelled](https://github.com/zeter1/ForestHunter/actions/runs/48623311659) · 7a5cf9bf |
 | [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | [Releases](https://github.com/zeter1/ZeTer-Voice/releases) | [build-cbe5869](https://github.com/zeter1/ZeTer-Voice/releases/tag/build-cbe5869) (предрелиз) | [success](https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048) · bfcba294 |
-| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | [Releases](https://github.com/zeter1/ZeTer-Video-Downloader/releases) | [build-e27ca02](https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-e27ca02) (предрелиз) | [success](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883) · 0b805148 |
+| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | [Releases](https://github.com/zeter1/ZeTer-Video-Downloader/releases) | [build-3571855](https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3571855) (предрелиз) | [success](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/49108134039) · 35718553 |
 | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [Releases](https://github.com/zeter1/ZeTer-Media-Converter/releases) | [v3.3.5](https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5) (релиз) | [success](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727) · db083b72 |
 | [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | [Releases](https://github.com/zeter1/Windows-PC-Locker/releases) | [build-5dc6558](https://github.com/zeter1/Windows-PC-Locker/releases/tag/build-5dc6558) (предрелиз) | [success](https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786) · 6dd56aa4 |
 | [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | [Releases](https://github.com/zeter1/Vacancy-Parser-Pro/releases) | [build-0560f78](https://github.com/zeter1/Vacancy-Parser-Pro/releases/tag/build-0560f78) (предрелиз) | [success](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462) · 9a7835e4 |

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -224,21 +224,21 @@
       }
     },
     "ZeTer-Video-Downloader": {
-      "sha": "0b8051487df078927ef5de6c24a340aebd4fc17b",
-      "updated": "2026-12-09",
+      "sha": "35718553602e1d2e198576b64906b2f525281125",
+      "updated": "2026-12-13",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-e27ca02",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-e27ca02",
+        "tag": "build-3571855",
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3571855",
         "prerelease": true
       },
       "stable": null,
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/48269274883"
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/49108134039"
       }
     },
     "zeter-video-editor": {
