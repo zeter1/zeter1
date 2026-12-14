@@ -3,7 +3,7 @@
 
 # Project status
 
-Dated GitHub API snapshot: **2026-12-13**. The Releases page takes precedence over this snapshot. CI refers only to HEAD and one matching run; no run does not mean failure. Passing CI does not establish binary readiness or hardware behavior.
+Dated GitHub API snapshot: **2026-12-14**. The Releases page takes precedence over this snapshot. CI refers only to HEAD and one matching run; no run does not mean failure. Passing CI does not establish binary readiness or hardware behavior.
 
 | Project | Releases & downloads | Latest published release | CI / HEAD |
 | --- | --- | --- | --- |
@@ -17,9 +17,9 @@ Dated GitHub API snapshot: **2026-12-13**. The Releases page takes precedence ov
 | [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | [Releases](https://github.com/zeter1/BSOD-Investigator/releases) | [build-14e9327](https://github.com/zeter1/BSOD-Investigator/releases/tag/build-14e9327) (pre-release) | [success](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) · 23057d2c |
 | [BizPilot](https://github.com/zeter1/BizPilot) | [Releases](https://github.com/zeter1/BizPilot/releases) | No published release in snapshot | [success](https://github.com/zeter1/BizPilot/actions/runs/48271411928) · 43c600d0 |
 | [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | [Releases](https://github.com/zeter1/ZAP-ZONE/releases) | No published release in snapshot | [success](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) · 22e64fd7 |
-| [Forest Hunter](https://github.com/zeter1/ForestHunter) | [Releases](https://github.com/zeter1/ForestHunter/releases) | No published release in snapshot | [cancelled](https://github.com/zeter1/ForestHunter/actions/runs/48623311659) · 7a5cf9bf |
+| [Forest Hunter](https://github.com/zeter1/ForestHunter) | [Releases](https://github.com/zeter1/ForestHunter/releases) | No published release in snapshot | [failure](https://github.com/zeter1/ForestHunter/actions/runs/49362875109) · 38b3d5d9 |
 | [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | [Releases](https://github.com/zeter1/ZeTer-Voice/releases) | [build-cbe5869](https://github.com/zeter1/ZeTer-Voice/releases/tag/build-cbe5869) (pre-release) | [success](https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048) · bfcba294 |
-| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | [Releases](https://github.com/zeter1/ZeTer-Video-Downloader/releases) | [build-3571855](https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3571855) (pre-release) | [success](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/49108134039) · 35718553 |
+| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | [Releases](https://github.com/zeter1/ZeTer-Video-Downloader/releases) | [build-b48199a](https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-b48199a) (pre-release) | [success](https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/49362332864) · b48199a9 |
 | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [Releases](https://github.com/zeter1/ZeTer-Media-Converter/releases) | [v3.3.5](https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5) (release) | [success](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727) · db083b72 |
 | [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | [Releases](https://github.com/zeter1/Windows-PC-Locker/releases) | [build-5dc6558](https://github.com/zeter1/Windows-PC-Locker/releases/tag/build-5dc6558) (pre-release) | [success](https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786) · 6dd56aa4 |
 | [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | [Releases](https://github.com/zeter1/Vacancy-Parser-Pro/releases) | [build-0560f78](https://github.com/zeter1/Vacancy-Parser-Pro/releases/tag/build-0560f78) (pre-release) | [success](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462) · 9a7835e4 |

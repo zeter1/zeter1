@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -48,8 +48,8 @@
       }
     },
     "ForestHunter": {
-      "sha": "7a5cf9bfd3c23f2b1a9f2354efc458f38b83b3f4",
-      "updated": "2026-12-10",
+      "sha": "38b3d5d902c4eb8f90a9836e928e288ef92a23b8",
+      "updated": "2026-12-14",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -57,8 +57,8 @@
       "stable": null,
       "ci": {
         "status": "completed",
-        "conclusion": "cancelled",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/48623311659"
+        "conclusion": "failure",
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/49362875109"
       }
     },
     "Vacancy-Parser-Pro": {
@@ -224,21 +224,21 @@
       }
     },
     "ZeTer-Video-Downloader": {
-      "sha": "35718553602e1d2e198576b64906b2f525281125",
-      "updated": "2026-12-13",
+      "sha": "b48199a913b0b8d522fc6f6feb415ccf6e8350eb",
+      "updated": "2026-12-14",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-3571855",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3571855",
+        "tag": "build-b48199a",
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-b48199a",
         "prerelease": true
       },
       "stable": null,
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/49108134039"
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/49362332864"
       }
     },
     "zeter-video-editor": {
