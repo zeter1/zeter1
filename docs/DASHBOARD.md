@@ -3,7 +3,7 @@
 
 # ZeTer Engineering Dashboard
 
-Дата среза: **2026-12-14** · Каталог: 16
+Дата среза: **2026-12-16** · Каталог: 16
 
 Прочерк — данные неполны или недоступны. Общая сумма публикуется только при полном охвате нужной метрики.
 
@@ -12,9 +12,9 @@
 | Метрика | Значение |
 | --- | ---: |
 | Коммиты (всё время) | 1856 |
-| Коммиты за 7 дней | 49 |
-| Коммиты за 30 дней | 215 |
-| Коммиты за 90 дней | 1755 |
+| Коммиты за 7 дней | 0 |
+| Коммиты за 30 дней | 156 |
+| Коммиты за 90 дней | 1679 |
 | Коммиты за 365 дней | 1856 |
 | Активные дни (365) | 52 |
 | Текущая серия (365) | 0 |
@@ -27,10 +27,10 @@
 | Закрытые без merge PR | 8 |
 | Открытые Issues | 1 |
 | Закрытые Issues | 3 |
-| Успешные CI (30 дней) | 462 |
-| Ошибочные CI (30 дней) | 49 |
-| Прочие завершённые CI (30 дней) | 71 |
-| Доля успешных CI | 90.4% |
+| Успешные CI (30 дней) | 398 |
+| Ошибочные CI (30 дней) | 39 |
+| Прочие завершённые CI (30 дней) | 45 |
+| Доля успешных CI | 91.1% |
 | Просмотры (14 дней) | 498 |
 | Клонирования (14 дней) | 3854 |
 | Подписчики | 0 |
@@ -41,22 +41,22 @@
 
 | Проект | Коммиты всего / 30д | Релизы / предрелизы | Скачивания | PR merged / open | Issues open / closed | CI success / failure |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 989 / 112 | 0 / 0 | 0 | 442 / 8 | 0 / 2 | 302 / 9 |
-| [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 30 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 62 / 27 |
-| [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 52 / 10 | 1 / 0 | 13 | 5 / 1 | 0 / 0 | 15 / 2 |
-| [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 38 / 5 | 0 / 1 | 14 | 2 / 0 | 0 / 0 | 5 / 0 |
-| [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 3 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 9 / 2 |
-| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 5 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 4 / 1 |
-| [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 71 / 5 | 0 / 1 | 11 | 2 / 1 | 0 / 0 | 4 / 0 |
-| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 33 / 5 | 0 / 1 | 8 | 2 / 1 | 0 / 0 | 7 / 0 |
-| [BizPilot](https://github.com/zeter1/BizPilot) | 12 / 3 | 0 / 0 | 0 | 2 / 0 | 0 / 0 | 3 / 0 |
-| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 194 / 2 | 0 / 0 | 0 | 35 / 1 | 0 / 0 | 4 / 0 |
-| [Forest Hunter](https://github.com/zeter1/ForestHunter) | 27 / 18 | 0 / 0 | 0 | 8 / 0 | 0 / 0 | 18 / 2 |
-| [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | 24 / 2 | 0 / 1 | 4 | 2 / 0 | 0 / 0 | 12 / 1 |
-| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | 37 / 4 | 0 / 2 | 4 | 2 / 0 | 0 / 0 | 7 / 5 |
-| [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | 11 / 3 | 1 / 0 | 1 | 1 / 0 | 0 / 0 | 2 / 0 |
-| [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | 21 / 3 | 0 / 1 | 2 | 1 / 1 | 0 / 0 | 3 / 0 |
-| [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | 23 / 5 | 0 / 1 | 1 | 2 / 1 | 0 / 0 | 5 / 0 |
+| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 989 / 80 | 0 / 0 | 0 | 442 / 8 | 0 / 2 | 260 / 8 |
+| [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 19 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 44 / 18 |
+| [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 52 / 9 | 1 / 0 | 13 | 5 / 1 | 0 / 0 | 14 / 2 |
+| [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 38 / 4 | 0 / 1 | 14 | 2 / 0 | 0 / 0 | 4 / 0 |
+| [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 2 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 8 / 2 |
+| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 2 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 4 / 1 |
+| [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 71 / 4 | 0 / 1 | 11 | 2 / 1 | 0 / 0 | 4 / 0 |
+| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 33 / 4 | 0 / 1 | 8 | 2 / 1 | 0 / 0 | 6 / 0 |
+| [BizPilot](https://github.com/zeter1/BizPilot) | 12 / 2 | 0 / 0 | 0 | 2 / 0 | 0 / 0 | 3 / 0 |
+| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 194 / 1 | 0 / 0 | 0 | 35 / 1 | 0 / 0 | 4 / 0 |
+| [Forest Hunter](https://github.com/zeter1/ForestHunter) | 27 / 17 | 0 / 0 | 0 | 8 / 0 | 0 / 0 | 18 / 2 |
+| [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | 24 / 1 | 0 / 1 | 4 | 2 / 0 | 0 / 0 | 12 / 1 |
+| [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | 37 / 3 | 0 / 2 | 4 | 2 / 0 | 0 / 0 | 7 / 5 |
+| [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | 11 / 2 | 1 / 0 | 1 | 1 / 0 | 0 / 0 | 2 / 0 |
+| [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | 21 / 2 | 0 / 1 | 2 | 1 / 1 | 0 / 0 | 3 / 0 |
+| [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | 23 / 4 | 0 / 1 | 1 | 2 / 1 | 0 / 0 | 5 / 0 |
 
 ## Трафик GitHub
 
@@ -89,47 +89,47 @@
 
 | Репозиторий | 7 | 14 | 30 | 90 | 365 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| ZeTer Photo Editor | 18 | 76 | 77 (19/30) | 77 (19/90) | 77 (19/365) |
-| Zeter Video Editor | 3 | 4 | 4 (19/30) | 4 (19/90) | 4 (19/365) |
-| ZeTer Screen Recorder | 3 | 139 | 142 (19/30) | 142 (19/90) | 142 (19/365) |
-| Video Translator Pro | 19 | 32 | 38 (19/30) | 38 (19/90) | 38 (19/365) |
-| ZeTer OS | 26 | 35 | 35 (19/30) | 35 (19/90) | 35 (19/365) |
-| CYBER RACE | 2 | 2 | 2 (19/30) | 2 (19/90) | 2 (19/365) |
-| VoiceFlow | 4 | 4 | 7 (19/30) | 7 (19/90) | 7 (19/365) |
-| BSOD Investigator | 3 | 4 | 7 (19/30) | 7 (19/90) | 7 (19/365) |
-| BizPilot | 0 | 0 | 2 (19/30) | 2 (19/90) | 2 (19/365) |
-| ZAP ZONE | 3 | 9 | 11 (19/30) | 11 (19/90) | 11 (19/365) |
-| Forest Hunter | 36 | 139 | 139 (19/30) | 139 (19/90) | 139 (19/365) |
-| ZeTer Voice | 4 | 9 | 14 (19/30) | 14 (19/90) | 14 (19/365) |
-| ZeTer Video Downloader | 14 | 30 | 33 (19/30) | 33 (19/90) | 33 (19/365) |
-| ZeTer Media Converter | 4 | 4 | 4 (19/30) | 4 (19/90) | 4 (19/365) |
-| Windows PC Locker | 3 | 7 | 14 (19/30) | 14 (19/90) | 14 (19/365) |
-| Vacancy Parser Pro | 4 | 4 | 4 (19/30) | 4 (19/90) | 4 (19/365) |
-| Профиль zeter1 | 27 | 29 | 29 (19/30) | 29 (19/90) | 29 (19/365) |
-| Все проекты | 146 | 498 | 533 (19/30) | 533 (19/90) | 533 (19/365) |
+| ZeTer Photo Editor | 18 (5/7) | 76 (12/14) | 77 (19/30) | 77 (19/90) | 77 (19/365) |
+| Zeter Video Editor | 3 (5/7) | 4 (12/14) | 4 (19/30) | 4 (19/90) | 4 (19/365) |
+| ZeTer Screen Recorder | 3 (5/7) | 131 (12/14) | 142 (19/30) | 142 (19/90) | 142 (19/365) |
+| Video Translator Pro | 13 (5/7) | 27 (12/14) | 38 (19/30) | 38 (19/90) | 38 (19/365) |
+| ZeTer OS | 26 (5/7) | 35 (12/14) | 35 (19/30) | 35 (19/90) | 35 (19/365) |
+| CYBER RACE | 1 (5/7) | 2 (12/14) | 2 (19/30) | 2 (19/90) | 2 (19/365) |
+| VoiceFlow | 4 (5/7) | 4 (12/14) | 7 (19/30) | 7 (19/90) | 7 (19/365) |
+| BSOD Investigator | 3 (5/7) | 4 (12/14) | 7 (19/30) | 7 (19/90) | 7 (19/365) |
+| BizPilot | 0 (5/7) | 0 (12/14) | 2 (19/30) | 2 (19/90) | 2 (19/365) |
+| ZAP ZONE | 3 (5/7) | 9 (12/14) | 11 (19/30) | 11 (19/90) | 11 (19/365) |
+| Forest Hunter | 36 (5/7) | 139 (12/14) | 139 (19/30) | 139 (19/90) | 139 (19/365) |
+| ZeTer Voice | 4 (5/7) | 5 (12/14) | 14 (19/30) | 14 (19/90) | 14 (19/365) |
+| ZeTer Video Downloader | 14 (5/7) | 30 (12/14) | 33 (19/30) | 33 (19/90) | 33 (19/365) |
+| ZeTer Media Converter | 4 (5/7) | 4 (12/14) | 4 (19/30) | 4 (19/90) | 4 (19/365) |
+| Windows PC Locker | 3 (5/7) | 7 (12/14) | 14 (19/30) | 14 (19/90) | 14 (19/365) |
+| Vacancy Parser Pro | 4 (5/7) | 4 (12/14) | 4 (19/30) | 4 (19/90) | 4 (19/365) |
+| Профиль zeter1 | 27 (5/7) | 29 (12/14) | 29 (19/30) | 29 (19/90) | 29 (19/365) |
+| Все проекты | 139 (5/7) | 481 (12/14) | 533 (19/30) | 533 (19/90) | 533 (19/365) |
 
 ### Клоны по периодам
 
 | Репозиторий | 7 | 14 | 30 | 90 | 365 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| ZeTer Photo Editor | 1281 | 2305 | 2577 (19/30) | 2577 (19/90) | 2577 (19/365) |
-| Zeter Video Editor | 126 | 291 | 359 (19/30) | 359 (19/90) | 359 (19/365) |
-| ZeTer Screen Recorder | 35 | 167 | 172 (19/30) | 172 (19/90) | 172 (19/365) |
-| Video Translator Pro | 41 | 50 | 52 (19/30) | 52 (19/90) | 52 (19/365) |
-| ZeTer OS | 74 | 84 | 86 (19/30) | 86 (19/90) | 86 (19/365) |
-| CYBER RACE | 13 | 20 | 20 (19/30) | 20 (19/90) | 20 (19/365) |
-| VoiceFlow | 41 | 50 | 56 (19/30) | 56 (19/90) | 56 (19/365) |
-| BSOD Investigator | 33 | 43 | 50 (19/30) | 50 (19/90) | 50 (19/365) |
-| BizPilot | 32 | 40 | 41 (19/30) | 41 (19/90) | 41 (19/365) |
-| ZAP ZONE | 18 | 81 | 84 (19/30) | 84 (19/90) | 84 (19/365) |
-| Forest Hunter | 83 | 271 | 271 (19/30) | 271 (19/90) | 271 (19/365) |
-| ZeTer Voice | 20 | 37 | 46 (19/30) | 46 (19/90) | 46 (19/365) |
-| ZeTer Video Downloader | 247 | 265 | 293 (19/30) | 293 (19/90) | 293 (19/365) |
-| ZeTer Media Converter | 29 | 36 | 37 (19/30) | 37 (19/90) | 37 (19/365) |
-| Windows PC Locker | 45 | 51 | 51 (19/30) | 51 (19/90) | 51 (19/365) |
-| Vacancy Parser Pro | 53 | 63 | 68 (19/30) | 68 (19/90) | 68 (19/365) |
-| Профиль zeter1 | 170 | 198 | 204 (19/30) | 204 (19/90) | 204 (19/365) |
-| Все проекты | 2171 | 3854 | 4263 (19/30) | 4263 (19/90) | 4263 (19/365) |
+| ZeTer Photo Editor | 1183 (5/7) | 2298 (12/14) | 2577 (19/30) | 2577 (19/90) | 2577 (19/365) |
+| Zeter Video Editor | 85 (5/7) | 290 (12/14) | 359 (19/30) | 359 (19/90) | 359 (19/365) |
+| ZeTer Screen Recorder | 21 (5/7) | 165 (12/14) | 172 (19/30) | 172 (19/90) | 172 (19/365) |
+| Video Translator Pro | 41 (5/7) | 50 (12/14) | 52 (19/30) | 52 (19/90) | 52 (19/365) |
+| ZeTer OS | 74 (5/7) | 81 (12/14) | 86 (19/30) | 86 (19/90) | 86 (19/365) |
+| CYBER RACE | 13 (5/7) | 17 (12/14) | 20 (19/30) | 20 (19/90) | 20 (19/365) |
+| VoiceFlow | 41 (5/7) | 48 (12/14) | 56 (19/30) | 56 (19/90) | 56 (19/365) |
+| BSOD Investigator | 33 (5/7) | 40 (12/14) | 50 (19/30) | 50 (19/90) | 50 (19/365) |
+| BizPilot | 32 (5/7) | 37 (12/14) | 41 (19/30) | 41 (19/90) | 41 (19/365) |
+| ZAP ZONE | 17 (5/7) | 79 (12/14) | 84 (19/30) | 84 (19/90) | 84 (19/365) |
+| Forest Hunter | 83 (5/7) | 270 (12/14) | 271 (19/30) | 271 (19/90) | 271 (19/365) |
+| ZeTer Voice | 19 (5/7) | 34 (12/14) | 46 (19/30) | 46 (19/90) | 46 (19/365) |
+| ZeTer Video Downloader | 245 (5/7) | 263 (12/14) | 293 (19/30) | 293 (19/90) | 293 (19/365) |
+| ZeTer Media Converter | 29 (5/7) | 35 (12/14) | 37 (19/30) | 37 (19/90) | 37 (19/365) |
+| Windows PC Locker | 45 (5/7) | 50 (12/14) | 51 (19/30) | 51 (19/90) | 51 (19/365) |
+| Vacancy Parser Pro | 53 (5/7) | 61 (12/14) | 68 (19/30) | 68 (19/90) | 68 (19/365) |
+| Профиль zeter1 | 170 (5/7) | 197 (12/14) | 204 (19/30) | 204 (19/90) | 204 (19/365) |
+| Все проекты | 2014 (5/7) | 3818 (12/14) | 4263 (19/30) | 4263 (19/90) | 4263 (19/365) |
 
 Дневные значения просмотров, клонов и их уникальных счётчиков доступны в [data/dashboard-traffic.json](../data/dashboard-traffic.json).
 
@@ -158,6 +158,20 @@
 
 | Дата UTC | Проект | Строки | Ветви | SHA / CI |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-16 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
+| 2026-12-16 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
+| 2026-12-16 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
+| 2026-12-16 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-16 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
+| 2026-12-16 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
+| 2026-12-16 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-16 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
+| 2026-12-16 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
+| 2026-12-16 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
+| 2026-12-16 | ZeTer Voice | 66.5% (5924/8911) | 52.1% (1452/2786) | [`bfcba294f474`](https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048) |
+| 2026-12-16 | ZeTer Media Converter | 17.4% (700/4014) | 2.0% (23/1170) | [`db083b72f408`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727) |
+| 2026-12-16 | Windows PC Locker | 27.7% (247/891) | 12.1% (26/214) | [`6dd56aa43deb`](https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786) |
+| 2026-12-16 | Vacancy Parser Pro | 53.6% (1758/3281) | 44.9% (590/1314) | [`9a7835e48092`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462) |
 | 2026-12-14 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-14 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-14 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
@@ -267,6 +281,7 @@
 
 | Дата UTC | Проекты | Звёзды | Форки | Подписчики | Коммиты | Скачивания | Релизы | Просмотры 14д | Клоны 14д | PR объединены | Issues открыты | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-16 | 16 | 1 | 1 | 0 | 1856 | 61 | 11 | 498 | 3854 | 597 | 1 | 398 / 39 |
 | 2026-12-14 | 16 | 1 | 1 | 0 | 1856 | 61 | 11 | 498 | 3854 | 597 | 1 | 462 / 49 |
 | 2026-12-13 | 16 | 1 | 1 | 0 | 1856 | 58 | 10 | 485 | 3011 | 597 | 1 | 461 / 48 |
 | 2026-12-12 | 16 | 1 | 1 | 0 | 1856 | 57 | 10 | 485 | 3011 | 597 | 1 | 460 / 46 |
