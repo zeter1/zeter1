@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -48,8 +48,8 @@
       }
     },
     "ForestHunter": {
-      "sha": "38b3d5d902c4eb8f90a9836e928e288ef92a23b8",
-      "updated": "2026-12-14",
+      "sha": "55ed82f963627a6af83a15e39a9f73574f5088af",
+      "updated": "2026-12-17",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -58,7 +58,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/49362875109"
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/50019721423"
       }
     },
     "Vacancy-Parser-Pro": {
@@ -148,25 +148,25 @@
       }
     },
     "ZeTer-Media-Converter": {
-      "sha": "db083b72f408aa9f83b37b1dd1e4b7000e96a9bf",
-      "updated": "2026-12-09",
+      "sha": "13bdd857257c3b711a4780aff7b849f6ba48e276",
+      "updated": "2026-12-17",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "v3.3.5",
-        "url": "https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5",
+        "tag": "v3.3.6",
+        "url": "https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.6",
         "prerelease": false
       },
       "stable": {
-        "tag": "v3.3.5",
-        "url": "https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5",
+        "tag": "v3.3.6",
+        "url": "https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.6",
         "prerelease": false
       },
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/48269255727"
+        "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/49991399884"
       }
     },
     "ZeTer-OS": {
