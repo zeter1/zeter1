@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -48,8 +48,8 @@
       }
     },
     "ForestHunter": {
-      "sha": "97c2dfe9b6e6a87b032f44f2fc0433299d161bd8",
-      "updated": "2026-12-17",
+      "sha": "468c02cd813299b55b3f7d90aea9e76bdbcf0f71",
+      "updated": "2026-12-18",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -58,7 +58,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/50152299326"
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/50339022773"
       }
     },
     "Vacancy-Parser-Pro": {
