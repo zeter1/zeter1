@@ -3,7 +3,7 @@
 
 # ZeTer Engineering Dashboard
 
-Snapshot date: **2026-12-19** · Catalog: 16
+Snapshot date: **2026-12-20** · Catalog: 16
 
 A dash means incomplete or unavailable data. Aggregates are published only when the metric covers the entire catalog.
 
@@ -13,13 +13,13 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | --- | ---: |
 | Commits (all time) | 1859 |
 | Commits over 7 days | 3 |
-| Commits over 30 days | 156 |
-| Commits over 90 days | 1682 |
+| Commits over 30 days | 150 |
+| Commits over 90 days | 1669 |
 | Commits over 365 days | 1859 |
 | Active days (365) | 53 |
 | Current streak (365) | 0 |
 | Longest streak (365) | 11 |
-| Release asset downloads | 70 |
+| Release asset downloads | 71 |
 | Non-prerelease releases | 3 |
 | Pre-releases | 9 |
 | Open PRs | 48 |
@@ -27,12 +27,12 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | Closed unmerged PRs | 8 |
 | Open issues | 1 |
 | Closed issues | 3 |
-| Successful CI (30 days) | 392 |
-| Failed CI (30 days) | 41 |
+| Successful CI (30 days) | 377 |
+| Failed CI (30 days) | 38 |
 | Other completed CI (30 days) | 52 |
-| CI success rate | 90.5% |
-| Views (14 days) | 403 |
-| Clones (14 days) | 3823 |
+| CI success rate | 90.8% |
+| Views (14 days) | 320 |
+| Clones (14 days) | 3030 |
 | Followers | 0 |
 | Stars | 1 |
 | Forks | 1 |
@@ -42,17 +42,17 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | Project | Commits total / 30d | Releases / pre | Downloads | PR merged / open | Issues open / closed | CI success / failure |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 989 / 80 | 0 / 0 | 0 | 442 / 8 | 0 / 2 | 260 / 8 |
-| [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 17 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 39 / 18 |
+| [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 11 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 30 / 16 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 52 / 9 | 1 / 0 | 13 | 5 / 1 | 0 / 0 | 14 / 2 |
 | [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 38 / 4 | 0 / 1 | 15 | 2 / 0 | 0 / 0 | 4 / 0 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 2 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 8 / 2 |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 1 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 2 / 0 |
 | [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 71 / 4 | 0 / 1 | 11 | 2 / 1 | 0 / 0 | 4 / 0 |
-| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 33 / 4 | 0 / 1 | 8 | 2 / 1 | 0 / 0 | 6 / 0 |
+| [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 33 / 4 | 0 / 1 | 9 | 2 / 1 | 0 / 0 | 6 / 0 |
 | [BizPilot](https://github.com/zeter1/BizPilot) | 12 / 2 | 0 / 0 | 0 | 2 / 0 | 0 / 0 | 3 / 0 |
-| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 194 / 1 | 0 / 0 | 0 | 35 / 1 | 0 / 0 | 4 / 0 |
+| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 194 / 1 | 0 / 0 | 0 | 35 / 1 | 0 / 0 | 3 / 0 |
 | [Forest Hunter](https://github.com/zeter1/ForestHunter) | 30 / 20 | 0 / 0 | 0 | 9 / 0 | 0 / 0 | 18 / 5 |
-| [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | 24 / 1 | 0 / 1 | 4 | 2 / 0 | 0 / 0 | 10 / 1 |
+| [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | 24 / 1 | 0 / 1 | 4 | 2 / 0 | 0 / 0 | 5 / 0 |
 | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | 37 / 3 | 0 / 2 | 4 | 2 / 0 | 0 / 0 | 7 / 5 |
 | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | 11 / 2 | 2 / 0 | 9 | 1 / 0 | 0 / 0 | 5 / 0 |
 | [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | 21 / 2 | 0 / 1 | 2 | 1 / 1 | 0 / 0 | 3 / 0 |
@@ -64,24 +64,24 @@ Live 14-day API window per repository. Unique counts describe one repository in 
 
 | Repository | Views / unique | Clones / unique |
 | --- | ---: | ---: |
-| ZeTer Photo Editor | 78 / 15 | 2301 / 400 |
-| Zeter Video Editor | 5 / 4 | 299 / 146 |
-| ZeTer Screen Recorder | 61 / 4 | 105 / 46 |
-| Video Translator Pro | 42 / 14 | 52 / 31 |
-| ZeTer OS | 33 / 4 | 82 / 42 |
+| ZeTer Photo Editor | 67 / 7 | 1690 / 308 |
+| Zeter Video Editor | 4 / 3 | 204 / 113 |
+| ZeTer Screen Recorder | 6 / 4 | 55 / 32 |
+| Video Translator Pro | 40 / 13 | 46 / 28 |
+| ZeTer OS | 33 / 4 | 80 / 41 |
 | CYBER RACE | 2 / 2 | 20 / 15 |
-| VoiceFlow | 10 / 5 | 48 / 27 |
-| BSOD Investigator | 5 / 5 | 39 / 20 |
+| VoiceFlow | 10 / 5 | 45 / 26 |
+| BSOD Investigator | 5 / 5 | 37 / 20 |
 | BizPilot | 0 / 0 | 39 / 26 |
-| ZAP ZONE | 4 / 4 | 24 / 22 |
-| Forest Hunter | 100 / 5 | 305 / 104 |
-| ZeTer Voice | 5 / 5 | 37 / 22 |
-| ZeTer Video Downloader | 35 / 4 | 280 / 35 |
-| ZeTer Media Converter | 11 / 2 | 81 / 46 |
-| Windows PC Locker | 8 / 5 | 51 / 30 |
-| Vacancy Parser Pro | 4 / 4 | 60 / 35 |
-| zeter1 profile | 28 / 5 | 208 / 82 |
-| All projects | 403 / — | 3823 / — |
+| ZAP ZONE | 4 / 4 | 23 / 21 |
+| Forest Hunter | 87 / 3 | 288 / 103 |
+| ZeTer Voice | 5 / 5 | 36 / 21 |
+| ZeTer Video Downloader | 34 / 3 | 278 / 35 |
+| ZeTer Media Converter | 11 / 2 | 83 / 47 |
+| Windows PC Locker | 8 / 5 | 49 / 30 |
+| Vacancy Parser Pro | 4 / 4 | 57 / 33 |
+| zeter1 profile | 28 / 5 | 220 / 87 |
+| All projects | 320 / — | 3030 / — |
 
 Totals cover completed UTC days. A partial period shows the subtotal and its number of observed days.
 
@@ -89,47 +89,47 @@ Totals cover completed UTC days. A partial period shows the subtotal and its num
 
 | Repository | 7 | 14 | 30 | 90 | 365 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| ZeTer Photo Editor | 2 | 78 | 79 (24/30) | 79 (24/90) | 79 (24/365) |
-| Zeter Video Editor | 1 | 5 | 5 (24/30) | 5 (24/90) | 5 (24/365) |
-| ZeTer Screen Recorder | 3 | 61 | 145 (24/30) | 145 (24/90) | 145 (24/365) |
-| Video Translator Pro | 29 | 42 | 55 (24/30) | 55 (24/90) | 55 (24/365) |
-| ZeTer OS | 0 | 33 | 35 (24/30) | 35 (24/90) | 35 (24/365) |
-| CYBER RACE | 0 | 2 | 2 (24/30) | 2 (24/90) | 2 (24/365) |
-| VoiceFlow | 6 | 10 | 13 (24/30) | 13 (24/90) | 13 (24/365) |
-| BSOD Investigator | 2 | 5 | 9 (24/30) | 9 (24/90) | 9 (24/365) |
-| BizPilot | 0 | 0 | 2 (24/30) | 2 (24/90) | 2 (24/365) |
-| ZAP ZONE | 1 | 4 | 12 (24/30) | 12 (24/90) | 12 (24/365) |
-| Forest Hunter | 51 | 100 | 190 (24/30) | 190 (24/90) | 190 (24/365) |
-| ZeTer Voice | 2 | 5 | 15 (24/30) | 15 (24/90) | 15 (24/365) |
-| ZeTer Video Downloader | 18 | 35 | 39 (24/30) | 39 (24/90) | 39 (24/365) |
-| ZeTer Media Converter | 7 | 11 | 11 (24/30) | 11 (24/90) | 11 (24/365) |
-| Windows PC Locker | 7 | 8 | 19 (24/30) | 19 (24/90) | 19 (24/365) |
-| Vacancy Parser Pro | 1 | 4 | 4 (24/30) | 4 (24/90) | 4 (24/365) |
-| zeter1 profile | 0 | 28 | 29 (24/30) | 29 (24/90) | 29 (24/365) |
-| All projects | 130 | 403 | 635 (24/30) | 635 (24/90) | 635 (24/365) |
+| ZeTer Photo Editor | 2 | 67 | 79 (25/30) | 79 (25/90) | 79 (25/365) |
+| Zeter Video Editor | 1 | 4 | 5 (25/30) | 5 (25/90) | 5 (25/365) |
+| ZeTer Screen Recorder | 3 | 6 | 145 (25/30) | 145 (25/90) | 145 (25/365) |
+| Video Translator Pro | 31 | 40 | 57 (25/30) | 57 (25/90) | 57 (25/365) |
+| ZeTer OS | 0 | 33 | 35 (25/30) | 35 (25/90) | 35 (25/365) |
+| CYBER RACE | 0 | 2 | 2 (25/30) | 2 (25/90) | 2 (25/365) |
+| VoiceFlow | 6 | 10 | 13 (25/30) | 13 (25/90) | 13 (25/365) |
+| BSOD Investigator | 2 | 5 | 9 (25/30) | 9 (25/90) | 9 (25/365) |
+| BizPilot | 0 | 0 | 2 (25/30) | 2 (25/90) | 2 (25/365) |
+| ZAP ZONE | 1 | 4 | 12 (25/30) | 12 (25/90) | 12 (25/365) |
+| Forest Hunter | 51 | 87 | 190 (25/30) | 190 (25/90) | 190 (25/365) |
+| ZeTer Voice | 1 | 5 | 15 (25/30) | 15 (25/90) | 15 (25/365) |
+| ZeTer Video Downloader | 18 | 34 | 39 (25/30) | 39 (25/90) | 39 (25/365) |
+| ZeTer Media Converter | 7 | 11 | 11 (25/30) | 11 (25/90) | 11 (25/365) |
+| Windows PC Locker | 7 | 8 | 19 (25/30) | 19 (25/90) | 19 (25/365) |
+| Vacancy Parser Pro | 1 | 4 | 4 (25/30) | 4 (25/90) | 4 (25/365) |
+| zeter1 profile | 0 | 28 | 29 (25/30) | 29 (25/90) | 29 (25/365) |
+| All projects | 131 | 320 | 637 (25/30) | 637 (25/90) | 637 (25/365) |
 
 ### Clones by period
 
 | Repository | 7 | 14 | 30 | 90 | 365 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| ZeTer Photo Editor | 734 | 2301 | 2587 (24/30) | 2587 (24/90) | 2587 (24/365) |
-| Zeter Video Editor | 73 | 299 | 371 (24/30) | 371 (24/90) | 371 (24/365) |
-| ZeTer Screen Recorder | 10 | 105 | 176 (24/30) | 176 (24/90) | 176 (24/365) |
-| Video Translator Pro | 8 | 52 | 57 (24/30) | 57 (24/90) | 57 (24/365) |
-| ZeTer OS | 13 | 82 | 92 (24/30) | 92 (24/90) | 92 (24/365) |
-| CYBER RACE | 10 | 20 | 26 (24/30) | 26 (24/90) | 26 (24/365) |
-| VoiceFlow | 9 | 48 | 60 (24/30) | 60 (24/90) | 60 (24/365) |
-| BSOD Investigator | 5 | 39 | 53 (24/30) | 53 (24/90) | 53 (24/365) |
-| BizPilot | 14 | 39 | 48 (24/30) | 48 (24/90) | 48 (24/365) |
-| ZAP ZONE | 14 | 24 | 89 (24/30) | 89 (24/90) | 89 (24/365) |
-| Forest Hunter | 199 | 305 | 466 (24/30) | 466 (24/90) | 466 (24/365) |
-| ZeTer Voice | 23 | 37 | 60 (24/30) | 60 (24/90) | 60 (24/365) |
-| ZeTer Video Downloader | 38 | 280 | 318 (24/30) | 318 (24/90) | 318 (24/365) |
-| ZeTer Media Converter | 52 | 81 | 85 (24/30) | 85 (24/90) | 85 (24/365) |
-| Windows PC Locker | 5 | 51 | 54 (24/30) | 54 (24/90) | 54 (24/365) |
-| Vacancy Parser Pro | 6 | 60 | 72 (24/30) | 72 (24/90) | 72 (24/365) |
-| zeter1 profile | 64 | 208 | 237 (24/30) | 237 (24/90) | 237 (24/365) |
-| All projects | 1213 | 3823 | 4614 (24/30) | 4614 (24/90) | 4614 (24/365) |
+| ZeTer Photo Editor | 18 | 1690 | 2588 (25/30) | 2588 (25/90) | 2588 (25/365) |
+| Zeter Video Editor | 18 | 204 | 372 (25/30) | 372 (25/90) | 372 (25/365) |
+| ZeTer Screen Recorder | 8 | 55 | 176 (25/30) | 176 (25/90) | 176 (25/365) |
+| Video Translator Pro | 6 | 46 | 57 (25/30) | 57 (25/90) | 57 (25/365) |
+| ZeTer OS | 12 | 80 | 92 (25/30) | 92 (25/90) | 92 (25/365) |
+| CYBER RACE | 9 | 20 | 26 (25/30) | 26 (25/90) | 26 (25/365) |
+| VoiceFlow | 7 | 45 | 60 (25/30) | 60 (25/90) | 60 (25/365) |
+| BSOD Investigator | 5 | 37 | 54 (25/30) | 54 (25/90) | 54 (25/365) |
+| BizPilot | 13 | 39 | 48 (25/30) | 48 (25/90) | 48 (25/365) |
+| ZAP ZONE | 8 | 23 | 89 (25/30) | 89 (25/90) | 89 (25/365) |
+| Forest Hunter | 207 | 288 | 475 (25/30) | 475 (25/90) | 475 (25/365) |
+| ZeTer Voice | 23 | 36 | 62 (25/30) | 62 (25/90) | 62 (25/365) |
+| ZeTer Video Downloader | 37 | 278 | 319 (25/30) | 319 (25/90) | 319 (25/365) |
+| ZeTer Media Converter | 56 | 83 | 90 (25/30) | 90 (25/90) | 90 (25/365) |
+| Windows PC Locker | 5 | 49 | 55 (25/30) | 55 (25/90) | 55 (25/365) |
+| Vacancy Parser Pro | 5 | 57 | 72 (25/30) | 72 (25/90) | 72 (25/365) |
+| zeter1 profile | 54 | 220 | 254 (25/30) | 254 (25/90) | 254 (25/365) |
+| All projects | 437 | 3030 | 4635 (25/30) | 4635 (25/90) | 4635 (25/365) |
 
 Daily views, clones and their unique counters are available in [data/dashboard-traffic.json](../data/dashboard-traffic.json).
 
@@ -158,6 +158,20 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | UTC date | Project | Lines | Branches | SHA / CI |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-20 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
+| 2026-12-20 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
+| 2026-12-20 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
+| 2026-12-20 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-20 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
+| 2026-12-20 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
+| 2026-12-20 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-20 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
+| 2026-12-20 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
+| 2026-12-20 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
+| 2026-12-20 | ZeTer Voice | 66.5% (5924/8911) | 52.1% (1452/2786) | [`bfcba294f474`](https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048) |
+| 2026-12-20 | ZeTer Media Converter | 17.1% (708/4145) | 1.9% (23/1226) | [`13bdd857257c`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/49991399884) |
+| 2026-12-20 | Windows PC Locker | 27.7% (247/891) | 12.1% (26/214) | [`6dd56aa43deb`](https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786) |
+| 2026-12-20 | Vacancy Parser Pro | 53.6% (1758/3281) | 44.9% (590/1314) | [`9a7835e48092`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462) |
 | 2026-12-19 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-19 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-19 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
@@ -323,6 +337,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | UTC date | Projects | Stars | Forks | Followers | Commits | Downloads | Releases | Views 14d | Clones 14d | Merged PRs | Open issues | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-20 | 16 | 1 | 1 | 0 | 1859 | 71 | 12 | 320 | 3030 | 598 | 1 | 377 / 38 |
 | 2026-12-19 | 16 | 1 | 1 | 0 | 1859 | 70 | 12 | 403 | 3823 | 598 | 1 | 392 / 41 |
 | 2026-12-18 | 16 | 1 | 1 | 0 | 1859 | 70 | 12 | 390 | 3807 | 598 | 1 | 401 / 41 |
 | 2026-12-17 | 16 | 1 | 1 | 0 | 1856 | 70 | 12 | 441 | 3845 | 598 | 1 | 401 / 40 |
