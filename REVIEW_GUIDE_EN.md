@@ -50,7 +50,7 @@ This route identifies a topic for discussion. It does not replace a detailed rev
 
 - `Screen-Recorder-Pro/screen_recorder/` — modular Windows multimedia application;
 - `ZeTer-Video-Downloader/src/` — downloader with separate tests/scripts/docs;
-- `Video-Translator-Pro/videotranslator/` — package structure for a long-running pipeline;
+- `ZeTer-Video-Translator/videotranslator/` — package structure for a long-running pipeline;
 - `ZeTer-OS/app/` — hybrid Python + JavaScript boundary;
 - `Vacancy-Parser-Pro` — scraper / GUI / logging responsibilities.
 

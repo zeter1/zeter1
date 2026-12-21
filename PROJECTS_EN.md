@@ -78,7 +78,7 @@ This page maps the projects and engineering decisions available for code review.
 
 ---
 
-### [ZeTer Video Translator](https://github.com/zeter1/Video-Translator-Pro)
+### [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator)
 
 **What it is:** a Whisper → translation → TTS → FFmpeg pipeline for translating and re-voicing video.
 

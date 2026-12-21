@@ -1,5 +1,10 @@
 ## 2026-12-09T12:17:57+03:00 — Трафик и покрытие ZeTer / ZeTer traffic and coverage
 
+## 2026-12-21 — ZeTer Video Translator
+
+- Updated the canonical repository URL across the bilingual portfolio, catalog, dashboard history and generation inputs; preserved historical metric values and pinned commit references.
+
+
 - Добавлены дневные данные GitHub Traffic, периодические итоги и уникальные счётчики по репозиториям, а также графики популярности, доступности источников и покрытия. / Added daily GitHub Traffic, period totals and repository-scoped unique counts, with popularity, source availability and coverage charts.
 - Сборщик находит публичные репозитории и читает покрытие строк, ветвей и результаты тестов из артефактов нужного SHA. История хранит состав каталога и ссылки на запуски. / The collector discovers public repositories and reads line coverage, branch coverage and test results from exact-SHA artifacts. History records repository scope and source runs.
 - Обновление после изменений сборщика проходит через штатный Actions workflow с проверкой данных перед публикацией. / Collector changes trigger the existing Actions refresh with validation before publication.

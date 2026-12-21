@@ -79,7 +79,7 @@
         "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462"
       }
     },
-    "Video-Translator-Pro": {
+    "ZeTer-Video-Translator": {
       "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
       "updated": "2026-12-09",
       "language": "Python",
@@ -87,14 +87,14 @@
       "forks": 0,
       "latest": {
         "tag": "build-8685f7a",
-        "url": "https://github.com/zeter1/Video-Translator-Pro/releases/tag/build-8685f7a",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-8685f7a",
         "prerelease": true
       },
       "stable": null,
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545"
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545"
       }
     },
     "VoiceFlow": {

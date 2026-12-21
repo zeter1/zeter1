@@ -82,7 +82,7 @@
 
 ---
 
-### [ZeTer Video Translator](https://github.com/zeter1/Video-Translator-Pro)
+### [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator)
 
 **Что это:** Whisper → translation → TTS → FFmpeg pipeline для перевода и переозвучивания видео.
 

@@ -50,7 +50,7 @@
 
 - `Screen-Recorder-Pro/screen_recorder/` — модульное Windows multimedia-приложение;
 - `ZeTer-Video-Downloader/src/` — downloader с отдельными tests/scripts/docs;
-- `Video-Translator-Pro/videotranslator/` — package structure длительного pipeline;
+- `ZeTer-Video-Translator/videotranslator/` — package structure длительного pipeline;
 - `ZeTer-OS/app/` — hybrid Python + JavaScript boundary;
 - `Vacancy-Parser-Pro` — scraper / GUI / logging responsibilities.
 

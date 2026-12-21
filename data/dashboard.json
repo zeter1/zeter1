@@ -7,7 +7,6 @@
     "CYBER-RACE",
     "ForestHunter",
     "Vacancy-Parser-Pro",
-    "Video-Translator-Pro",
     "VoiceFlow",
     "Windows-PC-Locker",
     "ZAP-ZONE",
@@ -15,6 +14,7 @@
     "ZeTer-OS",
     "ZeTer-Photo-Editor",
     "ZeTer-Video-Downloader",
+    "ZeTer-Video-Translator",
     "ZeTer-Voice",
     "zeter-screen-recorder",
     "zeter-video-editor"
@@ -2131,7 +2131,7 @@
         "artifact": "zeter-coverage"
       }
     },
-    "Video-Translator-Pro": {
+    "ZeTer-Video-Translator": {
       "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
       "defaultBranch": "main",
       "primaryLanguage": "Python",
@@ -2524,7 +2524,7 @@
           "covered": 1627,
           "total": 2922
         },
-        "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
         "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
         "branch": "main",
         "checkedAt": "2026-12-09T09:54:55Z",
@@ -6585,7 +6585,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -6647,14 +6647,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -6869,7 +6869,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -6969,14 +6969,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -7134,7 +7134,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -7234,14 +7234,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -7399,7 +7399,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -7499,14 +7499,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -7664,7 +7664,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -7764,14 +7764,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -7929,7 +7929,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -8029,14 +8029,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -8181,7 +8181,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -8281,14 +8281,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -8433,7 +8433,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -8533,14 +8533,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -8685,7 +8685,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -8785,14 +8785,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -8937,7 +8937,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -9037,14 +9037,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -9189,7 +9189,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -9289,14 +9289,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",
@@ -9441,7 +9441,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "Video-Translator-Pro",
+        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -9541,14 +9541,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "Video-Translator-Pro": {
+        "ZeTer-Video-Translator": {
           "covered": 6323,
           "total": 9654,
           "branches": {
             "covered": 1627,
             "total": 2922
           },
-          "url": "https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545",
+          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
           "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
           "branch": "main",
           "checkedAt": "2026-12-09T09:54:55Z",

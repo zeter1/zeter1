@@ -61,7 +61,7 @@
       "evidence": "https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json"
     },
     {
-      "repo": "Video-Translator-Pro",
+      "repo": "ZeTer-Video-Translator",
       "name": "ZeTer Video Translator",
       "category": "speech",
       "stack": "Python · Whisper · TTS · FFmpeg",
@@ -69,7 +69,7 @@
       "en": "Video translation and dubbing; Pause Sync, queue and checkpoints.",
       "demo": "",
       "screenshot": null,
-      "evidence": "https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md"
+      "evidence": "https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md"
     },
     {
       "repo": "ZeTer-OS",
