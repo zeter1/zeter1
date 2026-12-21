@@ -247,7 +247,7 @@
     ]
   },
   "ForestHunter": {
-    "sha": "468c02cd813299b55b3f7d90aea9e76bdbcf0f71",
+    "sha": "d4af1f87b92df06e20fbf3790e9e53c84bc7c6a5",
     "rows": [
       [
         "0a75a5f7fba9cb059ab34ca1484f08e580ae3c6c",
@@ -348,6 +348,10 @@
       [
         "d2688ce5c0b24b1889a53b0dd022773289af2423",
         "2026-09-25"
+      ],
+      [
+        "d4af1f87b92df06e20fbf3790e9e53c84bc7c6a5",
+        "2026-12-21"
       ],
       [
         "d5ac7091f31ccd61fff77176ee6e43ee65c3ac8a",

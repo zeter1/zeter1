@@ -48,8 +48,8 @@
       }
     },
     "ForestHunter": {
-      "sha": "468c02cd813299b55b3f7d90aea9e76bdbcf0f71",
-      "updated": "2026-12-18",
+      "sha": "d4af1f87b92df06e20fbf3790e9e53c84bc7c6a5",
+      "updated": "2026-12-21",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -58,7 +58,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/50339022773"
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/50859035399"
       }
     },
     "Vacancy-Parser-Pro": {
