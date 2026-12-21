@@ -129,7 +129,7 @@ A safe diagnostic summary, CDB/WinDbg version, and symbol-related messages are u
 
 Include the Whisper model, CPU/CUDA mode, compute type, microphone, and the subsystem where the problem occurs: hotkey, capture, inference, or text insertion.
 
-### Video Translator Pro
+### ZeTer Video Translator
 
 Identify the pipeline stage: Whisper, translation, Edge TTS/gTTS, Pause Sync, FFmpeg, final validation, or recovery.
 

@@ -44,7 +44,7 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 989 / 80 | 0 / 0 | 0 | 442 / 8 | 0 / 2 | 260 / 8 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 11 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 30 / 16 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 52 / 9 | 1 / 0 | 13 | 5 / 1 | 0 / 0 | 14 / 2 |
-| [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) | 38 / 4 | 0 / 1 | 15 | 2 / 0 | 0 / 0 | 4 / 0 |
+| [ZeTer Video Translator](https://github.com/zeter1/Video-Translator-Pro) | 38 / 4 | 0 / 1 | 15 | 2 / 0 | 0 / 0 | 4 / 0 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 2 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 8 / 2 |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 1 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 2 / 0 |
 | [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 71 / 4 | 0 / 1 | 11 | 2 / 1 | 0 / 0 | 4 / 0 |
@@ -67,7 +67,7 @@ Live 14-day API window per repository. Unique counts describe one repository in 
 | ZeTer Photo Editor | 20 / 7 | 1294 / 272 |
 | Zeter Video Editor | 4 / 3 | 140 / 92 |
 | ZeTer Screen Recorder | 10 / 7 | 40 / 25 |
-| Video Translator Pro | 39 / 12 | 47 / 29 |
+| ZeTer Video Translator | 39 / 12 | 47 / 29 |
 | ZeTer OS | 26 / 4 | 81 / 42 |
 | CYBER RACE | 2 / 2 | 19 / 14 |
 | VoiceFlow | 10 / 5 | 45 / 26 |
@@ -92,7 +92,7 @@ Totals cover completed UTC days. A partial period shows the subtotal and its num
 | ZeTer Photo Editor | 2 | 20 | 79 (26/30) | 79 (26/90) | 79 (26/365) |
 | Zeter Video Editor | 1 | 4 | 5 (26/30) | 5 (26/90) | 5 (26/365) |
 | ZeTer Screen Recorder | 7 | 10 | 149 (26/30) | 149 (26/90) | 149 (26/365) |
-| Video Translator Pro | 20 | 39 | 58 (26/30) | 58 (26/90) | 58 (26/365) |
+| ZeTer Video Translator | 20 | 39 | 58 (26/30) | 58 (26/90) | 58 (26/365) |
 | ZeTer OS | 0 | 26 | 35 (26/30) | 35 (26/90) | 35 (26/365) |
 | CYBER RACE | 0 | 2 | 2 (26/30) | 2 (26/90) | 2 (26/365) |
 | VoiceFlow | 6 | 10 | 13 (26/30) | 13 (26/90) | 13 (26/365) |
@@ -115,7 +115,7 @@ Totals cover completed UTC days. A partial period shows the subtotal and its num
 | ZeTer Photo Editor | 13 | 1294 | 2590 (26/30) | 2590 (26/90) | 2590 (26/365) |
 | Zeter Video Editor | 14 | 140 | 373 (26/30) | 373 (26/90) | 373 (26/365) |
 | ZeTer Screen Recorder | 5 | 40 | 177 (26/30) | 177 (26/90) | 177 (26/365) |
-| Video Translator Pro | 6 | 47 | 58 (26/30) | 58 (26/90) | 58 (26/365) |
+| ZeTer Video Translator | 6 | 47 | 58 (26/30) | 58 (26/90) | 58 (26/365) |
 | ZeTer OS | 7 | 81 | 93 (26/30) | 93 (26/90) | 93 (26/365) |
 | CYBER RACE | 6 | 19 | 26 (26/30) | 26 (26/90) | 26 (26/365) |
 | VoiceFlow | 4 | 45 | 60 (26/30) | 60 (26/90) | 60 (26/365) |
@@ -140,7 +140,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | — | 2026-12-09 | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | 401 / 401 / 0 / 0 | 2026-12-09 | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | — | 2026-12-09 | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | — | 2026-12-09 | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | — | 2026-12-09 | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | — | 2026-12-10 | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | 28 / 28 / 0 / 0 | 2026-12-09 | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | — | 2026-12-09 | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -161,7 +161,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-21 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-21 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-21 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-21 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-21 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-21 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-21 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-21 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -175,7 +175,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-20 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-20 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-20 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-20 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-20 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-20 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-20 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-20 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -189,7 +189,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-19 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-19 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-19 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-19 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-19 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-19 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-19 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-19 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -203,7 +203,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-18 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-18 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-18 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-18 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-18 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-18 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-18 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-18 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -217,7 +217,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-17 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-17 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-17 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-17 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-17 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-17 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-17 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-17 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -231,7 +231,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-16 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-16 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-16 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-16 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-16 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-16 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-16 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-16 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -245,7 +245,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-14 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-14 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-14 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-14 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-14 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-14 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-14 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-14 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -259,7 +259,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-13 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-13 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-13 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-13 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-13 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-13 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-13 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-13 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -274,7 +274,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-12 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-12 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-12 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-12 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-12 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-12 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-12 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-12 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -289,7 +289,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-11 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-11 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-11 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-11 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-11 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-11 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-11 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-11 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -304,7 +304,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-10 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-10 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-10 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-10 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-10 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-10 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-10 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-10 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -319,7 +319,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-09 | ZeTer Photo Editor | 76.3% (26987/35362) | 75.8% (10022/13213) | [`6cea3e0cc349`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48272231285) |
 | 2026-12-09 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-09 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-09 | Video Translator Pro | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
+| 2026-12-09 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/Video-Translator-Pro/actions/runs/48275122545) |
 | 2026-12-09 | ZeTer OS | 27.7% (12937/46727) | 61.3% (3464/5648) | [`0b82db55f4b4`](https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954) |
 | 2026-12-09 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-09 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |

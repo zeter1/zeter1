@@ -6,9 +6,9 @@
 
 ### Safe video publication
 
-Partial copies, disk exhaustion and filename collisions must not corrupt user output. Video Translator Pro separates publication from candidate preparation and validation; tests simulate copy failures and destination collisions. Screen Recorder verifies preservation of original segments using SHA-256.
+Partial copies, disk exhaustion and filename collisions must not corrupt user output. ZeTer Video Translator separates publication from candidate preparation and validation; tests simulate copy failures and destination collisions. Screen Recorder verifies preservation of original segments using SHA-256.
 
-**Code and evidence:** [Video Translator Pro — atomic publication](https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder — save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
+**Code and evidence:** [ZeTer Video Translator — atomic publication](https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder — save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
 
 ### System boundaries and side effects
 
@@ -43,7 +43,7 @@ The following is a GitHub Actions snapshot as of **9 December 2026**. For each o
 | ZeTer Photo Editor | [70c7a1f0](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48249765946) | Chromium `file://`, PSD16/PSB32, Undo/Redo, isolation and cancellation |
 | Zeter Video Editor | [9d171a06](https://github.com/zeter1/zeter-video-editor/actions/runs/47623334632) | Rust and frontend tests, WebView2 E2E, A/V sync, debug bundle smoke |
 | ZeTer Screen Recorder | [7371ca3f](https://github.com/zeter1/zeter-screen-recorder/actions/runs/47542304287) | Python 3.12/3.13, architecture contracts, isolated verification |
-| Video Translator Pro | [fdcc0461](https://github.com/zeter1/Video-Translator-Pro/actions/runs/43923984586) | Compilation and offline regression tests; packaging skipped in this run |
+| ZeTer Video Translator | [fdcc0461](https://github.com/zeter1/Video-Translator-Pro/actions/runs/43923984586) | Compilation and offline regression tests; packaging skipped in this run |
 | ZeTer OS | [761e3d29](https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499) | Privacy regressions and project verification; EXE build skipped |
 | CYBER RACE | [3cd24e2e](https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028) | Gameplay contracts, seeded replay, adaptive-quality logic checks |
 

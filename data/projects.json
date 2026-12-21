@@ -62,7 +62,7 @@
     },
     {
       "repo": "Video-Translator-Pro",
-      "name": "Video Translator Pro",
+      "name": "ZeTer Video Translator",
       "category": "speech",
       "stack": "Python · Whisper · TTS · FFmpeg",
       "ru": "Перевод и озвучивание видео; Pause Sync, очередь и checkpoints.",

@@ -28,7 +28,7 @@
 - повторное использование промежуточных артефактов;
 - безопасная очистка временных данных.
 
-**Video Translator Pro** показывает этот подход на длинном Whisper → translation → TTS → FFmpeg pipeline.
+**ZeTer Video Translator** показывает этот подход на длинном Whisper → translation → TTS → FFmpeg pipeline.
 
 ## 3. Успешная команда ещё не означает успешный результат
 
@@ -133,6 +133,6 @@ ChatGPT и Codex используются для analysis, refactoring, debuggin
 
 **Web:** [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) · [BizPilot](https://github.com/zeter1/BizPilot) · [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) · [CYBER RACE](https://github.com/zeter1/CYBER-RACE) · [Forest Hunter](https://github.com/zeter1/ForestHunter)
 
-**Python / Windows:** [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) · [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) · [VoiceFlow](https://github.com/zeter1/VoiceFlow) · [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) · [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) · [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) · [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) · [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
+**Python / Windows:** [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) · [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) · [VoiceFlow](https://github.com/zeter1/VoiceFlow) · [ZeTer Video Translator](https://github.com/zeter1/Video-Translator-Pro) · [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) · [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) · [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) · [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
 
 **Hybrid:** [ZeTer OS](https://github.com/zeter1/ZeTer-OS)

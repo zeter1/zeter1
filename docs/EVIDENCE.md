@@ -6,9 +6,9 @@
 
 ### Безопасное сохранение видео
 
-Неполное копирование, нехватка места или конфликт имени не должны повреждать результат пользователя. В Video Translator Pro публикация отделена от подготовки и валидации кандидата; тесты моделируют ошибки копирования и коллизии на диске. В Screen Recorder проверяется сохранность исходных сегментов по SHA-256.
+Неполное копирование, нехватка места или конфликт имени не должны повреждать результат пользователя. В ZeTer Video Translator публикация отделена от подготовки и валидации кандидата; тесты моделируют ошибки копирования и коллизии на диске. В Screen Recorder проверяется сохранность исходных сегментов по SHA-256.
 
-**Код и доказательства:** [Video Translator Pro — atomic publication](https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder — save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
+**Код и доказательства:** [ZeTer Video Translator — atomic publication](https://github.com/zeter1/Video-Translator-Pro/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder — save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
 
 ### Границы системы и побочные эффекты
 
@@ -43,7 +43,7 @@
 | ZeTer Photo Editor | [70c7a1f0](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48249765946) | Chromium `file://`, PSD16/PSB32, Undo/Redo, изоляция и отмена операций |
 | Zeter Video Editor | [9d171a06](https://github.com/zeter1/zeter-video-editor/actions/runs/47623334632) | Rust и frontend tests, WebView2 E2E, A/V sync, debug bundle smoke |
 | ZeTer Screen Recorder | [7371ca3f](https://github.com/zeter1/zeter-screen-recorder/actions/runs/47542304287) | Python 3.12/3.13, архитектурные контракты, изолированные проверки |
-| Video Translator Pro | [fdcc0461](https://github.com/zeter1/Video-Translator-Pro/actions/runs/43923984586) | Компиляция и offline regression tests; упаковка в этом запуске пропущена |
+| ZeTer Video Translator | [fdcc0461](https://github.com/zeter1/Video-Translator-Pro/actions/runs/43923984586) | Компиляция и offline regression tests; упаковка в этом запуске пропущена |
 | ZeTer OS | [761e3d29](https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499) | Регрессии конфиденциальности и верификация проекта; сборка EXE пропущена |
 | CYBER RACE | [3cd24e2e](https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028) | Игровые контракты, seeded replay, проверка логики адаптивного качества |
 

@@ -20,7 +20,7 @@ Examples:
 
 Approaches include checkpoints, recovery, heartbeats, bounded retries, timeouts, return-code validation, reuse of intermediate artifacts, and safe cleanup.
 
-**Video Translator Pro** demonstrates this in a long Whisper → translation → TTS → FFmpeg pipeline.
+**ZeTer Video Translator** demonstrates this in a long Whisper → translation → TTS → FFmpeg pipeline.
 
 ## 3. A successful command does not necessarily mean a successful result
 
@@ -125,6 +125,6 @@ Large projects use architecture docs, code maps, `AGENTS.md`, tests, CI, and dia
 
 **Web:** [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) · [BizPilot](https://github.com/zeter1/BizPilot) · [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) · [CYBER RACE](https://github.com/zeter1/CYBER-RACE) · [Forest Hunter](https://github.com/zeter1/ForestHunter)
 
-**Python / Windows:** [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) · [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) · [VoiceFlow](https://github.com/zeter1/VoiceFlow) · [Video Translator Pro](https://github.com/zeter1/Video-Translator-Pro) · [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) · [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) · [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) · [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
+**Python / Windows:** [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) · [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) · [VoiceFlow](https://github.com/zeter1/VoiceFlow) · [ZeTer Video Translator](https://github.com/zeter1/Video-Translator-Pro) · [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) · [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) · [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) · [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
 
 **Hybrid:** [ZeTer OS](https://github.com/zeter1/ZeTer-OS)

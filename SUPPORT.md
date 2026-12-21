@@ -129,7 +129,7 @@ Windows или браузер и его версия:
 
 Укажите модель Whisper, CPU/CUDA режим, compute type, микрофон и подсистему, где возникла проблема: hotkey, capture, inference или text insertion.
 
-### Video Translator Pro
+### ZeTer Video Translator
 
 Укажите этап pipeline: Whisper, перевод, Edge TTS/gTTS, Pause Sync, FFmpeg, финальная проверка или recovery.
 
