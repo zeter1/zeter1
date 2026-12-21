@@ -11,11 +11,11 @@
 
 | Метрика | Значение |
 | --- | ---: |
-| Коммиты (всё время) | 1860 |
-| Коммиты за 7 дней | 4 |
-| Коммиты за 30 дней | 151 |
-| Коммиты за 90 дней | 1670 |
-| Коммиты за 365 дней | 1860 |
+| Коммиты (всё время) | 1862 |
+| Коммиты за 7 дней | 6 |
+| Коммиты за 30 дней | 153 |
+| Коммиты за 90 дней | 1672 |
+| Коммиты за 365 дней | 1862 |
 | Активные дни (365) | 54 |
 | Текущая серия (365) | 1 |
 | Длиннейшая серия (365) | 11 |
@@ -27,7 +27,7 @@
 | Закрытые без merge PR | 8 |
 | Открытые Issues | 1 |
 | Закрытые Issues | 3 |
-| Успешные CI (30 дней) | 377 |
+| Успешные CI (30 дней) | 378 |
 | Ошибочные CI (30 дней) | 39 |
 | Прочие завершённые CI (30 дней) | 53 |
 | Доля успешных CI | 90.6% |
@@ -44,7 +44,7 @@
 | [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 989 / 80 | 0 / 0 | 0 | 442 / 8 | 0 / 2 | 260 / 8 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 11 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 30 / 16 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 52 / 9 | 1 / 0 | 13 | 5 / 1 | 0 / 0 | 14 / 2 |
-| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 38 / 4 | 0 / 1 | 15 | 2 / 0 | 0 / 0 | 4 / 0 |
+| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 40 / 6 | 0 / 1 | 15 | 2 / 0 | 0 / 0 | 5 / 0 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 2 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 8 / 2 |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 1 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 2 / 0 |
 | [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 71 / 4 | 0 / 1 | 11 | 2 / 1 | 0 / 0 | 4 / 0 |
@@ -140,7 +140,7 @@
 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | — | 2026-12-09 | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | 401 / 401 / 0 / 0 | 2026-12-09 | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | — | 2026-12-09 | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | — | 2026-12-09 | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
+| ZeTer Video Translator | — | — | — | — | — |
 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | — | 2026-12-10 | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | 28 / 28 / 0 / 0 | 2026-12-09 | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | — | 2026-12-09 | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -161,7 +161,6 @@
 | 2026-12-21 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-21 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | 2026-12-21 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
-| 2026-12-21 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-21 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-21 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-21 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
@@ -351,7 +350,7 @@
 
 | Дата UTC | Проекты | Звёзды | Форки | Подписчики | Коммиты | Скачивания | Релизы | Просмотры 14д | Клоны 14д | PR объединены | Issues открыты | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-21 | 16 | 1 | 1 | 0 | 1860 | 71 | 12 | 258 | 2551 | 598 | 1 | 377 / 39 |
+| 2026-12-21 | 16 | 1 | 1 | 0 | 1862 | 71 | 12 | 258 | 2551 | 598 | 1 | 378 / 39 |
 | 2026-12-20 | 16 | 1 | 1 | 0 | 1859 | 71 | 12 | 320 | 3030 | 598 | 1 | 377 / 38 |
 | 2026-12-19 | 16 | 1 | 1 | 0 | 1859 | 70 | 12 | 403 | 3823 | 598 | 1 | 392 / 41 |
 | 2026-12-18 | 16 | 1 | 1 | 0 | 1859 | 70 | 12 | 390 | 3807 | 598 | 1 | 401 / 41 |
@@ -376,5 +375,6 @@
 
 ## Недоступные источники
 
+- ZeTer Video Translator: coverage: no supported exact-head coverage artifact
 - Forest Hunter: coverage: no supported exact-head coverage artifact
 - ZeTer Video Downloader: coverage: no supported exact-head coverage artifact

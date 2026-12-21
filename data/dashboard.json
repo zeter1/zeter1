@@ -21,12 +21,12 @@
   ],
   "followers": 0,
   "commits": {
-    "total": 1860,
+    "total": 1862,
     "periods": {
-      "7": 4,
-      "30": 151,
-      "90": 1670,
-      "365": 1860
+      "7": 6,
+      "30": 153,
+      "90": 1672,
+      "365": 1862
     },
     "daily": {
       "2026-09-25": 200,
@@ -43,16 +43,15 @@
       "2026-12-02": 13,
       "2026-12-05": 24,
       "2026-12-17": 3,
-      "2026-12-21": 1,
-      "2026-09-29": 68,
-      "2026-10-14": 82,
-      "2026-09-12": 4,
+      "2026-12-21": 3,
       "2026-09-30": 44,
       "2026-10-03": 12,
       "2026-09-28": 42,
       "2026-10-01": 30,
+      "2026-09-29": 68,
       "2026-10-09": 2,
       "2026-11-07": 19,
+      "2026-10-14": 82,
       "2026-10-15": 76,
       "2026-10-10": 100,
       "2026-10-19": 40,
@@ -77,6 +76,7 @@
       "2026-09-23": 6,
       "2026-08-15": 1,
       "2026-09-21": 13,
+      "2026-09-12": 4,
       "2026-12-03": 2,
       "2026-08-23": 1,
       "2026-10-06": 38,
@@ -131,7 +131,7 @@
       },
       {
         "month": "2026-12",
-        "count": 101
+        "count": 103
       }
     ],
     "activeDays": 54,
@@ -2128,406 +2128,6 @@
         "sha": "9a7835e480925473522972df9ca257af3ae20024",
         "branch": "main",
         "checkedAt": "2026-12-09T09:50:11Z",
-        "artifact": "zeter-coverage"
-      }
-    },
-    "ZeTer-Video-Translator": {
-      "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
-      "defaultBranch": "main",
-      "primaryLanguage": "Python",
-      "updated": "2026-12-09",
-      "stars": 0,
-      "forks": 0,
-      "unavailable": [],
-      "releases": {
-        "count": 1,
-        "stable": 0,
-        "pre": 1,
-        "downloads": 15,
-        "assets": 2
-      },
-      "commits": {
-        "total": 38,
-        "periods": {
-          "7": 0,
-          "30": 4,
-          "90": 17,
-          "365": 38
-        },
-        "daily": {
-          "2026-08-16": 11,
-          "2026-09-16": 8,
-          "2026-12-09": 4,
-          "2026-09-29": 4,
-          "2026-10-11": 4,
-          "2026-09-24": 2,
-          "2026-10-14": 2,
-          "2026-09-13": 1,
-          "2026-09-12": 1,
-          "2026-11-16": 1
-        },
-        "months": [
-          {
-            "month": "2026-01",
-            "count": 0
-          },
-          {
-            "month": "2026-02",
-            "count": 0
-          },
-          {
-            "month": "2026-03",
-            "count": 0
-          },
-          {
-            "month": "2026-04",
-            "count": 0
-          },
-          {
-            "month": "2026-05",
-            "count": 0
-          },
-          {
-            "month": "2026-06",
-            "count": 0
-          },
-          {
-            "month": "2026-07",
-            "count": 0
-          },
-          {
-            "month": "2026-08",
-            "count": 11
-          },
-          {
-            "month": "2026-09",
-            "count": 16
-          },
-          {
-            "month": "2026-10",
-            "count": 6
-          },
-          {
-            "month": "2026-11",
-            "count": 1
-          },
-          {
-            "month": "2026-12",
-            "count": 4
-          }
-        ],
-        "activeDays": 10,
-        "currentStreak": 0,
-        "longestStreak": 2,
-        "futureDated": 0
-      },
-      "languages": {
-        "Python": 1278696,
-        "Batchfile": 4389
-      },
-      "pulls": {
-        "merged": 2,
-        "open": 0,
-        "closedUnmerged": 0
-      },
-      "issues": {
-        "open": 0,
-        "closed": 0
-      },
-      "ci": {
-        "success": 4,
-        "failure": 0,
-        "other": 0
-      },
-      "traffic": {
-        "views": {
-          "count": 39,
-          "uniques": 12,
-          "asOf": "2026-12-21",
-          "daily": {
-            "2026-11-25": {
-              "count": 2,
-              "uniques": 1
-            },
-            "2026-11-26": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-11-27": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-11-28": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-11-29": {
-              "count": 4,
-              "uniques": 3
-            },
-            "2026-11-30": {
-              "count": 1,
-              "uniques": 1
-            },
-            "2026-12-01": {
-              "count": 4,
-              "uniques": 1
-            },
-            "2026-12-02": {
-              "count": 2,
-              "uniques": 1
-            },
-            "2026-12-03": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-04": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-05": {
-              "count": 4,
-              "uniques": 2
-            },
-            "2026-12-06": {
-              "count": 2,
-              "uniques": 1
-            },
-            "2026-12-07": {
-              "count": 4,
-              "uniques": 1
-            },
-            "2026-12-08": {
-              "count": 2,
-              "uniques": 1
-            },
-            "2026-12-09": {
-              "count": 1,
-              "uniques": 1
-            },
-            "2026-12-10": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-11": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-12": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-13": {
-              "count": 12,
-              "uniques": 3
-            },
-            "2026-12-14": {
-              "count": 2,
-              "uniques": 2
-            },
-            "2026-12-15": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-16": {
-              "count": 4,
-              "uniques": 3
-            },
-            "2026-12-17": {
-              "count": 8,
-              "uniques": 2
-            },
-            "2026-12-18": {
-              "count": 3,
-              "uniques": 2
-            },
-            "2026-12-19": {
-              "count": 2,
-              "uniques": 2
-            },
-            "2026-12-20": {
-              "count": 1,
-              "uniques": 1
-            }
-          },
-          "windows": {
-            "7": {
-              "count": 20,
-              "observed": 20,
-              "days": 7
-            },
-            "14": {
-              "count": 39,
-              "observed": 39,
-              "days": 14
-            },
-            "30": {
-              "count": null,
-              "observed": 58,
-              "days": 26
-            },
-            "90": {
-              "count": null,
-              "observed": 58,
-              "days": 26
-            },
-            "365": {
-              "count": null,
-              "observed": 58,
-              "days": 26
-            }
-          }
-        },
-        "clones": {
-          "count": 47,
-          "uniques": 29,
-          "asOf": "2026-12-21",
-          "daily": {
-            "2026-11-25": {
-              "count": 2,
-              "uniques": 2
-            },
-            "2026-11-26": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-11-27": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-11-28": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-11-29": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-11-30": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-01": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-02": {
-              "count": 3,
-              "uniques": 3
-            },
-            "2026-12-03": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-04": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-05": {
-              "count": 6,
-              "uniques": 3
-            },
-            "2026-12-06": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-07": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-08": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-09": {
-              "count": 25,
-              "uniques": 12
-            },
-            "2026-12-10": {
-              "count": 12,
-              "uniques": 8
-            },
-            "2026-12-11": {
-              "count": 1,
-              "uniques": 1
-            },
-            "2026-12-12": {
-              "count": 2,
-              "uniques": 2
-            },
-            "2026-12-13": {
-              "count": 1,
-              "uniques": 1
-            },
-            "2026-12-14": {
-              "count": 1,
-              "uniques": 1
-            },
-            "2026-12-15": {
-              "count": 1,
-              "uniques": 1
-            },
-            "2026-12-16": {
-              "count": 1,
-              "uniques": 1
-            },
-            "2026-12-17": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-18": {
-              "count": 2,
-              "uniques": 2
-            },
-            "2026-12-19": {
-              "count": 0,
-              "uniques": 0
-            },
-            "2026-12-20": {
-              "count": 1,
-              "uniques": 1
-            }
-          },
-          "windows": {
-            "7": {
-              "count": 6,
-              "observed": 6,
-              "days": 7
-            },
-            "14": {
-              "count": 47,
-              "observed": 47,
-              "days": 14
-            },
-            "30": {
-              "count": null,
-              "observed": 58,
-              "days": 26
-            },
-            "90": {
-              "count": null,
-              "observed": 58,
-              "days": 26
-            },
-            "365": {
-              "count": null,
-              "observed": 58,
-              "days": 26
-            }
-          }
-        }
-      },
-      "coverage": {
-        "covered": 6323,
-        "total": 9654,
-        "branches": {
-          "covered": 1627,
-          "total": 2922
-        },
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
-        "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
-        "branch": "main",
-        "checkedAt": "2026-12-09T09:54:55Z",
         "artifact": "zeter-coverage"
       }
     },
@@ -6176,6 +5776,397 @@
         "artifact": "zeter-coverage"
       }
     },
+    "ZeTer-Video-Translator": {
+      "sha": "fefd8ad5b047c629f923d273a45b2423d51b826b",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "updated": "2026-12-21",
+      "stars": 0,
+      "forks": 0,
+      "unavailable": [
+        "coverage: no supported exact-head coverage artifact"
+      ],
+      "releases": {
+        "count": 1,
+        "stable": 0,
+        "pre": 1,
+        "downloads": 15,
+        "assets": 2
+      },
+      "commits": {
+        "total": 40,
+        "periods": {
+          "7": 2,
+          "30": 6,
+          "90": 19,
+          "365": 40
+        },
+        "daily": {
+          "2026-08-16": 11,
+          "2026-09-16": 8,
+          "2026-12-09": 4,
+          "2026-09-29": 4,
+          "2026-10-11": 4,
+          "2026-09-24": 2,
+          "2026-10-14": 2,
+          "2026-09-13": 1,
+          "2026-12-21": 2,
+          "2026-09-12": 1,
+          "2026-11-16": 1
+        },
+        "months": [
+          {
+            "month": "2026-01",
+            "count": 0
+          },
+          {
+            "month": "2026-02",
+            "count": 0
+          },
+          {
+            "month": "2026-03",
+            "count": 0
+          },
+          {
+            "month": "2026-04",
+            "count": 0
+          },
+          {
+            "month": "2026-05",
+            "count": 0
+          },
+          {
+            "month": "2026-06",
+            "count": 0
+          },
+          {
+            "month": "2026-07",
+            "count": 0
+          },
+          {
+            "month": "2026-08",
+            "count": 11
+          },
+          {
+            "month": "2026-09",
+            "count": 16
+          },
+          {
+            "month": "2026-10",
+            "count": 6
+          },
+          {
+            "month": "2026-11",
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "count": 6
+          }
+        ],
+        "activeDays": 11,
+        "currentStreak": 1,
+        "longestStreak": 2,
+        "futureDated": 0
+      },
+      "languages": {
+        "Python": 1278696,
+        "Batchfile": 4389
+      },
+      "pulls": {
+        "merged": 2,
+        "open": 0,
+        "closedUnmerged": 0
+      },
+      "issues": {
+        "open": 0,
+        "closed": 0
+      },
+      "ci": {
+        "success": 5,
+        "failure": 0,
+        "other": 0
+      },
+      "traffic": {
+        "views": {
+          "count": 39,
+          "uniques": 12,
+          "asOf": "2026-12-21",
+          "daily": {
+            "2026-11-25": {
+              "count": 2,
+              "uniques": 1
+            },
+            "2026-11-26": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-11-27": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-11-28": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-11-29": {
+              "count": 4,
+              "uniques": 3
+            },
+            "2026-11-30": {
+              "count": 1,
+              "uniques": 1
+            },
+            "2026-12-01": {
+              "count": 4,
+              "uniques": 1
+            },
+            "2026-12-02": {
+              "count": 2,
+              "uniques": 1
+            },
+            "2026-12-03": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-04": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-05": {
+              "count": 4,
+              "uniques": 2
+            },
+            "2026-12-06": {
+              "count": 2,
+              "uniques": 1
+            },
+            "2026-12-07": {
+              "count": 4,
+              "uniques": 1
+            },
+            "2026-12-08": {
+              "count": 2,
+              "uniques": 1
+            },
+            "2026-12-09": {
+              "count": 1,
+              "uniques": 1
+            },
+            "2026-12-10": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-11": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-12": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-13": {
+              "count": 12,
+              "uniques": 3
+            },
+            "2026-12-14": {
+              "count": 2,
+              "uniques": 2
+            },
+            "2026-12-15": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-16": {
+              "count": 4,
+              "uniques": 3
+            },
+            "2026-12-17": {
+              "count": 8,
+              "uniques": 2
+            },
+            "2026-12-18": {
+              "count": 3,
+              "uniques": 2
+            },
+            "2026-12-19": {
+              "count": 2,
+              "uniques": 2
+            },
+            "2026-12-20": {
+              "count": 1,
+              "uniques": 1
+            }
+          },
+          "windows": {
+            "7": {
+              "count": 20,
+              "observed": 20,
+              "days": 7
+            },
+            "14": {
+              "count": 39,
+              "observed": 39,
+              "days": 14
+            },
+            "30": {
+              "count": null,
+              "observed": 58,
+              "days": 26
+            },
+            "90": {
+              "count": null,
+              "observed": 58,
+              "days": 26
+            },
+            "365": {
+              "count": null,
+              "observed": 58,
+              "days": 26
+            }
+          }
+        },
+        "clones": {
+          "count": 47,
+          "uniques": 29,
+          "asOf": "2026-12-21",
+          "daily": {
+            "2026-11-25": {
+              "count": 2,
+              "uniques": 2
+            },
+            "2026-11-26": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-11-27": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-11-28": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-11-29": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-11-30": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-01": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-02": {
+              "count": 3,
+              "uniques": 3
+            },
+            "2026-12-03": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-04": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-05": {
+              "count": 6,
+              "uniques": 3
+            },
+            "2026-12-06": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-07": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-08": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-09": {
+              "count": 25,
+              "uniques": 12
+            },
+            "2026-12-10": {
+              "count": 12,
+              "uniques": 8
+            },
+            "2026-12-11": {
+              "count": 1,
+              "uniques": 1
+            },
+            "2026-12-12": {
+              "count": 2,
+              "uniques": 2
+            },
+            "2026-12-13": {
+              "count": 1,
+              "uniques": 1
+            },
+            "2026-12-14": {
+              "count": 1,
+              "uniques": 1
+            },
+            "2026-12-15": {
+              "count": 1,
+              "uniques": 1
+            },
+            "2026-12-16": {
+              "count": 1,
+              "uniques": 1
+            },
+            "2026-12-17": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-18": {
+              "count": 2,
+              "uniques": 2
+            },
+            "2026-12-19": {
+              "count": 0,
+              "uniques": 0
+            },
+            "2026-12-20": {
+              "count": 1,
+              "uniques": 1
+            }
+          },
+          "windows": {
+            "7": {
+              "count": 6,
+              "observed": 6,
+              "days": 7
+            },
+            "14": {
+              "count": 47,
+              "observed": 47,
+              "days": 14
+            },
+            "30": {
+              "count": null,
+              "observed": 58,
+              "days": 26
+            },
+            "90": {
+              "count": null,
+              "observed": 58,
+              "days": 26
+            },
+            "365": {
+              "count": null,
+              "observed": 58,
+              "days": 26
+            }
+          }
+        }
+      },
+      "coverage": null
+    },
     "ZeTer-Voice": {
       "sha": "bfcba294f47419f1a7dfed19b3044c08129f11cf",
       "defaultBranch": "main",
@@ -9441,7 +9432,6 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "ZeTer-Video-Translator",
         "VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
@@ -9449,6 +9439,7 @@
         "ZeTer-OS",
         "ZeTer-Photo-Editor",
         "ZeTer-Video-Downloader",
+        "ZeTer-Video-Translator",
         "ZeTer-Voice",
         "zeter-screen-recorder",
         "zeter-video-editor"
@@ -9456,7 +9447,7 @@
       "projects": 16,
       "stars": 1,
       "forks": 1,
-      "commits": 1860,
+      "commits": 1862,
       "downloads": 71,
       "releases": 12,
       "followers": 0,
@@ -9472,7 +9463,7 @@
         "closed": 3
       },
       "ci": {
-        "success": 377,
+        "success": 378,
         "failure": 39,
         "other": 53
       },
@@ -9539,19 +9530,6 @@
           "sha": "9a7835e480925473522972df9ca257af3ae20024",
           "branch": "main",
           "checkedAt": "2026-12-09T09:50:11Z",
-          "artifact": "zeter-coverage"
-        },
-        "ZeTer-Video-Translator": {
-          "covered": 6323,
-          "total": 9654,
-          "branches": {
-            "covered": 1627,
-            "total": 2922
-          },
-          "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545",
-          "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
-          "branch": "main",
-          "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
         "VoiceFlow": {

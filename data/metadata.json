@@ -79,24 +79,6 @@
         "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462"
       }
     },
-    "ZeTer-Video-Translator": {
-      "sha": "8b8a39b082b7e8cd064795bfcdd049f7fdbabcde",
-      "updated": "2026-12-09",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "latest": {
-        "tag": "build-8685f7a",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-8685f7a",
-        "prerelease": true
-      },
-      "stable": null,
-      "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545"
-      }
-    },
     "VoiceFlow": {
       "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
       "updated": "2026-12-09",
@@ -253,6 +235,24 @@
         "status": "completed",
         "conclusion": "success",
         "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391"
+      }
+    },
+    "ZeTer-Video-Translator": {
+      "sha": "fefd8ad5b047c629f923d273a45b2423d51b826b",
+      "updated": "2026-12-21",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-8685f7a",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-8685f7a",
+        "prerelease": true
+      },
+      "stable": null,
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50874560855"
       }
     },
     "ZeTer-Voice": {
