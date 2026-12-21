@@ -7262,11 +7262,15 @@
     ]
   },
   "ZeTer-Video-Translator": {
-    "sha": "fefd8ad5b047c629f923d273a45b2423d51b826b",
+    "sha": "02f235c8f637e2fbfd3fc96c2f3c87c582992908",
     "rows": [
       [
         "00f64858ed5b5754b2fd9c6f135b0b67b0b665a9",
         "2026-08-16"
+      ],
+      [
+        "08613799e70038b62afbfc2715ef0689440ccd48",
+        "2026-12-21"
       ],
       [
         "09035f87f65e93751eb9c376df2e05fc317df34a",

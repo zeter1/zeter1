@@ -238,7 +238,7 @@
       }
     },
     "ZeTer-Video-Translator": {
-      "sha": "fefd8ad5b047c629f923d273a45b2423d51b826b",
+      "sha": "02f235c8f637e2fbfd3fc96c2f3c87c582992908",
       "updated": "2026-12-21",
       "language": "Python",
       "stars": 0,
@@ -252,7 +252,7 @@
       "ci": {
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50874560855"
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50876510244"
       }
     },
     "ZeTer-Voice": {
