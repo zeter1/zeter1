@@ -1,3 +1,8 @@
+## 2026-12-21T22:06:04+03:00 — ZeTer Video Translator
+
+- В обе языковые версии карточки добавлен снимок окна перевода.
+- Both profile languages now show the video translation window.
+
 ## 2026-12-09T12:17:57+03:00 — Трафик и покрытие ZeTer / ZeTer traffic and coverage
 
 ## 2026-12-21 — ZeTer Video Translator

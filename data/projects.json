@@ -68,7 +68,7 @@
       "ru": "Перевод и озвучивание видео; Pause Sync, очередь и checkpoints.",
       "en": "Video translation and dubbing; Pause Sync, queue and checkpoints.",
       "demo": "",
-      "screenshot": null,
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/02f235c8f637e2fbfd3fc96c2f3c87c582992908/docs/screenshots/home.png",
       "evidence": "https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md"
     },
     {

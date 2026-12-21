@@ -88,6 +88,8 @@
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator">Код</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">Релизы и загрузки</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Технический обзор</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions">CI</a>
 
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/02f235c8f637e2fbfd3fc96c2f3c87c582992908/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/02f235c8f637e2fbfd3fc96c2f3c87c582992908/docs/screenshots/home.png" alt="ZeTer Video Translator — скриншот" width="100%"></a>
+
 ---
 
 #### <a href="https://github.com/zeter1/VoiceFlow">VoiceFlow</a>
