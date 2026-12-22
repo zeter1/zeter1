@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -238,21 +238,21 @@
       }
     },
     "ZeTer-Video-Translator": {
-      "sha": "02f235c8f637e2fbfd3fc96c2f3c87c582992908",
+      "sha": "97357250f06980124874cec20cf31dd7726801ed",
       "updated": "2026-12-21",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-8685f7a",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-8685f7a",
+        "tag": "build-0fe90af",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-0fe90af",
         "prerelease": true
       },
       "stable": null,
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50876510244"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286"
       }
     },
     "ZeTer-Voice": {

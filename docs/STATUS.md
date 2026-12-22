@@ -3,14 +3,14 @@
 
 # Состояние проектов
 
-Датированный срез GitHub API: **2026-12-21**. Страница Releases имеет приоритет над срезом. CI относится только к HEAD и одному найденному запуску; отсутствие запуска не означает ошибку. Успех CI не доказывает готовность EXE или работу оборудования.
+Датированный срез GitHub API: **2026-12-22**. Страница Releases имеет приоритет над срезом. CI относится только к HEAD и одному найденному запуску; отсутствие запуска не означает ошибку. Успех CI не доказывает готовность EXE или работу оборудования.
 
 | Проект | Релизы и загрузки | Последний опубликованный выпуск | CI / HEAD |
 | --- | --- | --- | --- |
 | [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | [Releases](https://github.com/zeter1/ZeTer-Photo-Editor/releases) | Нет опубликованного выпуска в срезе | [success](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) · 3f8f750f |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | [Releases](https://github.com/zeter1/zeter-video-editor/releases) | Нет опубликованного выпуска в срезе | [success](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) · 93e374a0 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | [Releases](https://github.com/zeter1/zeter-screen-recorder/releases) | [build-ff9bcc8](https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-ff9bcc8) (релиз) | [success](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) · 807c02df |
-| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | [Releases](https://github.com/zeter1/ZeTer-Video-Translator/releases) | [build-8685f7a](https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-8685f7a) (предрелиз) | [in_progress](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50876510244) · 02f235c8 |
+| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | [Releases](https://github.com/zeter1/ZeTer-Video-Translator/releases) | [build-0fe90af](https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-0fe90af) (предрелиз) | [success](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286) · 97357250 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | [Releases](https://github.com/zeter1/ZeTer-OS/releases) | [build-f59d531433db0bd4da81e94ac16febffced09416-48344376801-1](https://github.com/zeter1/ZeTer-OS/releases/tag/build-f59d531433db0bd4da81e94ac16febffced09416-48344376801-1) (предрелиз) | [success](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) · 8984a69d |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | [Releases](https://github.com/zeter1/CYBER-RACE/releases) | Нет опубликованного выпуска в срезе | [success](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) · 3f03acb1 |
 | [VoiceFlow](https://github.com/zeter1/VoiceFlow) | [Releases](https://github.com/zeter1/VoiceFlow/releases) | [build-24e5f12](https://github.com/zeter1/VoiceFlow/releases/tag/build-24e5f12) (предрелиз) | [success](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) · c87ebfba |
