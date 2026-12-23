@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -48,8 +48,8 @@
       }
     },
     "ForestHunter": {
-      "sha": "d4af1f87b92df06e20fbf3790e9e53c84bc7c6a5",
-      "updated": "2026-12-21",
+      "sha": "bbb686386e460092cbd9b90523d714d7a31cb7c4",
+      "updated": "2026-12-22",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -58,7 +58,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/50859035399"
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/51118898856"
       }
     },
     "Vacancy-Parser-Pro": {
@@ -184,25 +184,25 @@
       }
     },
     "zeter-screen-recorder": {
-      "sha": "807c02dffcf4613f087ad59c294ddb8178dff8bc",
-      "updated": "2026-12-09",
+      "sha": "52745821c6c10ab63ddeb2cd302d935a611f5c3b",
+      "updated": "2026-12-22",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-ff9bcc8",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-ff9bcc8",
+        "tag": "build-be134c5",
+        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-be134c5",
         "prerelease": false
       },
       "stable": {
-        "tag": "build-ff9bcc8",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-ff9bcc8",
+        "tag": "build-be134c5",
+        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-be134c5",
         "prerelease": false
       },
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960"
+        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/51114565612"
       }
     },
     "ZeTer-Video-Downloader": {
