@@ -94,15 +94,15 @@
       "evidence": "https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md"
     },
     {
-      "repo": "VoiceFlow",
-      "name": "VoiceFlow",
+      "repo": "ZeTer-VoiceFlow",
+      "name": "ZeTer VoiceFlow",
       "category": "speech",
-      "stack": "Python · faster-whisper · Windows API",
+      "stack": "Python · Whisper · GigaAM · WebView2 · Windows API",
       "ru": "Локальная диктовка и вставка текста в активное окно Windows.",
       "en": "Local dictation and text insertion into the active Windows field.",
       "demo": "",
-      "screenshot": null,
-      "evidence": "https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md"
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/main/docs/Screenshots/01-dictation.png",
+      "evidence": "https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md"
     },
     {
       "repo": "BSOD-Investigator",

@@ -74,7 +74,7 @@
 
 ---
 
-### [VoiceFlow](https://github.com/zeter1/VoiceFlow)
+### [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow)
 
 **Что это:** локальный speech-to-text для ввода текста в активное поле Windows-приложения.
 
@@ -153,7 +153,7 @@
 2. **ZAP ZONE** — WebGL, modular JavaScript и AI.
 3. **ZeTer Screen Recorder** — Python/Windows/multimedia и recovery.
 4. **BSOD Investigator** — diagnostics и evidence handling.
-5. **VoiceFlow** — local AI.
+5. **ZeTer VoiceFlow** — local AI.
 6. **BizPilot** — local-first web architecture.
 7. **ZeTer OS** — hybrid Python + JavaScript.
 

@@ -7,7 +7,7 @@
     "CYBER-RACE",
     "ForestHunter",
     "Vacancy-Parser-Pro",
-    "VoiceFlow",
+    "ZeTer-VoiceFlow",
     "Windows-PC-Locker",
     "ZAP-ZONE",
     "ZeTer-Media-Converter",
@@ -2292,7 +2292,7 @@
         "artifact": "zeter-coverage"
       }
     },
-    "VoiceFlow": {
+    "ZeTer-VoiceFlow": {
       "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
       "defaultBranch": "main",
       "primaryLanguage": "Python",
@@ -2714,7 +2714,7 @@
           "covered": 231,
           "total": 1010
         },
-        "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
         "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
         "branch": "main",
         "checkedAt": "2026-12-09T09:49:27Z",
@@ -7093,7 +7093,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -7167,14 +7167,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -7377,7 +7377,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -7489,14 +7489,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -7642,7 +7642,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -7754,14 +7754,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -7907,7 +7907,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -8019,14 +8019,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -8172,7 +8172,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -8284,14 +8284,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -8437,7 +8437,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -8549,14 +8549,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -8689,7 +8689,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -8801,14 +8801,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -8941,7 +8941,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -9053,14 +9053,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -9193,7 +9193,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -9305,14 +9305,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -9445,7 +9445,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -9557,14 +9557,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -9697,7 +9697,7 @@
         "ForestHunter",
         "Vacancy-Parser-Pro",
         "ZeTer-Video-Translator",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -9809,14 +9809,14 @@
           "checkedAt": "2026-12-09T09:54:55Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -9948,7 +9948,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -10048,14 +10048,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -10187,7 +10187,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -10287,14 +10287,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -10439,7 +10439,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -10539,14 +10539,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -10678,7 +10678,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -10778,14 +10778,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",
@@ -10917,7 +10917,7 @@
         "CYBER-RACE",
         "ForestHunter",
         "Vacancy-Parser-Pro",
-        "VoiceFlow",
+        "ZeTer-VoiceFlow",
         "Windows-PC-Locker",
         "ZAP-ZONE",
         "ZeTer-Media-Converter",
@@ -11017,14 +11017,14 @@
           "checkedAt": "2026-12-09T09:50:11Z",
           "artifact": "zeter-coverage"
         },
-        "VoiceFlow": {
+        "ZeTer-VoiceFlow": {
           "covered": 1174,
           "total": 4390,
           "branches": {
             "covered": 231,
             "total": 1010
           },
-          "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220",
+          "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220",
           "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
           "branch": "main",
           "checkedAt": "2026-12-09T09:49:27Z",

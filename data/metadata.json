@@ -79,7 +79,7 @@
         "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462"
       }
     },
-    "VoiceFlow": {
+    "ZeTer-VoiceFlow": {
       "sha": "c87ebfba3f16cd193ebb535c7a14db72c931d765",
       "updated": "2026-12-09",
       "language": "Python",
@@ -87,14 +87,14 @@
       "forks": 0,
       "latest": {
         "tag": "build-24e5f12",
-        "url": "https://github.com/zeter1/VoiceFlow/releases/tag/build-24e5f12",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/releases/tag/build-24e5f12",
         "prerelease": true
       },
       "stable": null,
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/VoiceFlow/actions/runs/48274622220"
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220"
       }
     },
     "Windows-PC-Locker": {

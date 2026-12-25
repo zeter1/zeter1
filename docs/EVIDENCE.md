@@ -12,9 +12,9 @@
 
 ### Границы системы и побочные эффекты
 
-В VoiceFlow распознавание текста отделено от вставки в Windows через TextInsertionPort и VoiceActionPort. Текст фиксируется как доставленный только после успешного системного действия; основную логику можно проверять без микрофона и CUDA.
+В ZeTer VoiceFlow распознавание текста отделено от вставки в Windows через TextInsertionPort и VoiceActionPort. Текст фиксируется как доставленный только после успешного системного действия; основную логику можно проверять без микрофона и CUDA.
 
-**Код и доказательства:** [VoiceFlow — delivery ports](https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
+**Код и доказательства:** [ZeTer VoiceFlow — delivery ports](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
 
 ### Корректность графики и состояния
 
@@ -47,6 +47,6 @@
 | ZeTer OS | [761e3d29](https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499) | Регрессии конфиденциальности и верификация проекта; сборка EXE пропущена |
 | CYBER RACE | [3cd24e2e](https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028) | Игровые контракты, seeded replay, проверка логики адаптивного качества |
 
-Для VoiceFlow и BizPilot в просмотренной истории найдены успешные проверки более ранних ревизий:
-[VoiceFlow · 0f3a1847](https://github.com/zeter1/VoiceFlow/actions/runs/36166293436) · [BizPilot · 72e660e4](https://github.com/zeter1/BizPilot/actions/runs/41202316944).
+Для ZeTer VoiceFlow и BizPilot в просмотренной истории найдены успешные проверки более ранних ревизий:
+[ZeTer VoiceFlow · 0f3a1847](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/36166293436) · [BizPilot · 72e660e4](https://github.com/zeter1/BizPilot/actions/runs/41202316944).
 Они не подтверждают текущий на дату среза код. Успешный CI не доказывает корректность всех сценариев, работу конкретного оборудования или соответствие скачанного EXE исходникам. Для актуального состояния проверяйте Actions, ветку, commit и состав выполненных jobs.

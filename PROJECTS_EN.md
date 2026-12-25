@@ -70,7 +70,7 @@ This page maps the projects and engineering decisions available for code review.
 
 ---
 
-### [VoiceFlow](https://github.com/zeter1/VoiceFlow)
+### [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow)
 
 **What it is:** local speech-to-text for inserting text into the active field of a Windows application.
 
@@ -149,7 +149,7 @@ If time is limited:
 2. **ZAP ZONE** — WebGL, modular JavaScript, and AI.
 3. **ZeTer Screen Recorder** — Python/Windows/multimedia and recovery.
 4. **BSOD Investigator** — diagnostics and evidence handling.
-5. **VoiceFlow** — local AI.
+5. **ZeTer VoiceFlow** — local AI.
 6. **BizPilot** — local-first web architecture.
 7. **ZeTer OS** — hybrid Python + JavaScript.
 

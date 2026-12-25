@@ -29,7 +29,7 @@ Release status varies by project: builds may be regular releases or marked **Pre
 | Task | Application and instructions | Download |
 |---|---|---|
 | Record the screen and audio, take screenshots | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/zeter-screen-recorder/releases) |
-| Dictate text into Windows applications | [VoiceFlow](https://github.com/zeter1/VoiceFlow/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/VoiceFlow/releases) |
+| Dictate text into Windows applications | [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/ZeTer-VoiceFlow/releases) |
 | Translate and voice over videos | [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/ZeTer-Video-Translator/releases) |
 | Download videos or extract MP3 audio | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/README_EN.md#quick-start) | [Builds](https://github.com/zeter1/ZeTer-Video-Downloader/releases) |
 | Convert video lessons to MP3 and merge video courses | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [All builds](https://github.com/zeter1/ZeTer-Media-Converter/releases) |

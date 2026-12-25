@@ -29,7 +29,7 @@ BizPilot хранит рабочее состояние в браузере. С�
 | Задача | Программа и инструкция | Скачать |
 |---|---|---|
 | Записывать экран, звук и делать скриншоты | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder#readme) | [Сборки](https://github.com/zeter1/zeter-screen-recorder/releases) |
-| Надиктовывать текст в Windows-приложения | [VoiceFlow](https://github.com/zeter1/VoiceFlow#readme) | [Сборки](https://github.com/zeter1/VoiceFlow/releases) |
+| Надиктовывать текст в Windows-приложения | [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow#readme) | [Сборки](https://github.com/zeter1/ZeTer-VoiceFlow/releases) |
 | Переводить и озвучивать видео | [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator#readme) | [Сборки](https://github.com/zeter1/ZeTer-Video-Translator/releases) |
 | Скачивать видео и извлекать MP3 | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/README.md#быстрый-старт) | [Сборки](https://github.com/zeter1/ZeTer-Video-Downloader/releases) |
 | Преобразовывать видеокурсы в MP3 и объединять видео | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [Сборки](https://github.com/zeter1/ZeTer-Media-Converter/releases) |

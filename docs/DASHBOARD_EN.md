@@ -47,7 +47,7 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 44 / 10 | 0 / 1 | 4 | 2 / 0 | 0 / 0 | 10 / 1 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 2 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 8 / 2 |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 1 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 2 / 0 |
-| [VoiceFlow](https://github.com/zeter1/VoiceFlow) | 71 / 4 | 0 / 1 | 11 | 2 / 1 | 0 / 0 | 4 / 0 |
+| [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow) | 71 / 4 | 0 / 1 | 11 | 2 / 1 | 0 / 0 | 4 / 0 |
 | [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator) | 33 / 4 | 0 / 1 | 9 | 2 / 1 | 0 / 0 | 6 / 0 |
 | [BizPilot](https://github.com/zeter1/BizPilot) | 12 / 2 | 0 / 0 | 0 | 2 / 0 | 0 / 0 | 3 / 0 |
 | [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | 194 / 1 | 0 / 0 | 0 | 35 / 1 | 0 / 0 | 3 / 0 |
@@ -70,7 +70,7 @@ Live 14-day API window per repository. Unique counts describe one repository in 
 | ZeTer Video Translator | 126 / 11 | 95 / 55 |
 | ZeTer OS | 0 / 0 | 28 / 22 |
 | CYBER RACE | 4 / 3 | 16 / 14 |
-| VoiceFlow | 9 / 4 | 14 / 14 |
+| ZeTer VoiceFlow | 9 / 4 | 14 / 14 |
 | BSOD Investigator | 6 / 4 | 9 / 9 |
 | BizPilot | 1 / 1 | 21 / 19 |
 | ZAP ZONE | 1 / 1 | 20 / 19 |
@@ -95,7 +95,7 @@ Totals cover completed UTC days. A partial period shows the subtotal and its num
 | ZeTer Video Translator | 100 | 126 | 152 | 152 (30/90) | 152 (30/365) |
 | ZeTer OS | 0 | 0 | 35 | 35 (30/90) | 35 (30/365) |
 | CYBER RACE | 4 | 4 | 6 | 6 (30/90) | 6 (30/365) |
-| VoiceFlow | 3 | 9 | 16 | 16 (30/90) | 16 (30/365) |
+| ZeTer VoiceFlow | 3 | 9 | 16 | 16 (30/90) | 16 (30/365) |
 | BSOD Investigator | 4 | 6 | 13 | 13 (30/90) | 13 (30/365) |
 | BizPilot | 1 | 1 | 3 | 3 (30/90) | 3 (30/365) |
 | ZAP ZONE | 1 | 1 | 12 | 12 (30/90) | 12 (30/365) |
@@ -118,7 +118,7 @@ Totals cover completed UTC days. A partial period shows the subtotal and its num
 | ZeTer Video Translator | 88 | 95 | 143 | 143 (30/90) | 143 (30/365) |
 | ZeTer OS | 4 | 28 | 95 | 95 (30/90) | 95 (30/365) |
 | CYBER RACE | 7 | 16 | 31 | 31 (30/90) | 31 (30/365) |
-| VoiceFlow | 6 | 14 | 65 | 65 (30/90) | 65 (30/365) |
+| ZeTer VoiceFlow | 6 | 14 | 65 | 65 (30/90) | 65 (30/365) |
 | BSOD Investigator | 5 | 9 | 57 | 57 (30/90) | 57 (30/365) |
 | BizPilot | 8 | 21 | 54 | 54 (30/90) | 54 (30/365) |
 | ZAP ZONE | 7 | 20 | 94 | 94 (30/90) | 94 (30/365) |
@@ -143,7 +143,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | ZeTer Video Translator | 67.4% (8799/13053) | 54.4% (2341/4304) | — | 2026-12-21 | [`97357250f069`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286) |
 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | — | 2026-12-10 | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | 28 / 28 / 0 / 0 | 2026-12-09 | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | — | 2026-12-09 | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | — | 2026-12-09 | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | — | 2026-12-09 | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | 1 / 1 / 0 / 0 | 2026-12-09 | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | 333 / 333 / 0 / 0 | 2026-12-09 | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -163,7 +163,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-25 | ZeTer Video Translator | 67.4% (8799/13053) | 54.4% (2341/4304) | [`97357250f069`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286) |
 | 2026-12-25 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-25 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-25 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-25 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-25 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-25 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-25 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -176,7 +176,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-24 | ZeTer Video Translator | 67.4% (8799/13053) | 54.4% (2341/4304) | [`97357250f069`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286) |
 | 2026-12-24 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-24 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-24 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-24 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-24 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-24 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-24 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -189,7 +189,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-23 | ZeTer Video Translator | 67.4% (8799/13053) | 54.4% (2341/4304) | [`97357250f069`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286) |
 | 2026-12-23 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-23 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-23 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-23 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-23 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-23 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-23 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -203,7 +203,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-22 | ZeTer Video Translator | 67.4% (8799/13053) | 54.4% (2341/4304) | [`97357250f069`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286) |
 | 2026-12-22 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-22 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-22 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-22 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-22 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-22 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-22 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -216,7 +216,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-21 | ZeTer Screen Recorder | 52.6% (10164/19326) | 47.2% (2811/5950) | [`807c02dffcf4`](https://github.com/zeter1/zeter-screen-recorder/actions/runs/48270779960) |
 | 2026-12-21 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-21 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-21 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-21 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-21 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-21 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-21 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -230,7 +230,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-20 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-20 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-20 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-20 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-20 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-20 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-20 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-20 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -244,7 +244,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-19 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-19 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-19 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-19 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-19 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-19 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-19 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-19 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -258,7 +258,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-18 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-18 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-18 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-18 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-18 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-18 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-18 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-18 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -272,7 +272,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-17 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-17 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-17 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-17 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-17 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-17 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-17 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-17 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -286,7 +286,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-16 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-16 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-16 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-16 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-16 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-16 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-16 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-16 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -300,7 +300,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-14 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-14 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-14 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-14 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-14 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-14 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-14 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-14 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -314,7 +314,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-13 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-13 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-13 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-13 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-13 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-13 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-13 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-13 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -329,7 +329,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-12 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-12 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-12 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-12 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-12 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-12 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-12 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-12 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -344,7 +344,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-11 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-11 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-11 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-11 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-11 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-11 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-11 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-11 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -359,7 +359,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-10 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-10 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-10 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-10 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-10 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-10 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-10 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-10 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |
@@ -374,7 +374,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | 2026-12-09 | ZeTer Video Translator | 65.5% (6323/9654) | 55.7% (1627/2922) | [`8b8a39b082b7`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/48275122545) |
 | 2026-12-09 | ZeTer OS | 27.7% (12937/46727) | 61.3% (3464/5648) | [`0b82db55f4b4`](https://github.com/zeter1/ZeTer-OS/actions/runs/48270798954) |
 | 2026-12-09 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
-| 2026-12-09 | VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/VoiceFlow/actions/runs/48274622220) |
+| 2026-12-09 | ZeTer VoiceFlow | 26.7% (1174/4390) | 22.9% (231/1010) | [`c87ebfba3f16`](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/48274622220) |
 | 2026-12-09 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
 | 2026-12-09 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | [`43c600d092af`](https://github.com/zeter1/BizPilot/actions/runs/48271411928) |
 | 2026-12-09 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | [`22e64fd707ae`](https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563) |

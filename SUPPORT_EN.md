@@ -125,7 +125,7 @@ Useful details include capture/encoding settings, audio devices, FFmpeg context,
 
 A safe diagnostic summary, CDB/WinDbg version, and symbol-related messages are useful. A crash dump should not be uploaded automatically to a public issue.
 
-### VoiceFlow
+### ZeTer VoiceFlow
 
 Include the Whisper model, CPU/CUDA mode, compute type, microphone, and the subsystem where the problem occurs: hotkey, capture, inference, or text insertion.
 

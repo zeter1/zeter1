@@ -92,13 +92,15 @@ Video translation and dubbing; Pause Sync, queue and checkpoints.
 
 ---
 
-#### <a href="https://github.com/zeter1/VoiceFlow">VoiceFlow</a>
+#### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
 Local dictation and text insertion into the active Windows field.
 
-**Technologies:** Python · faster-whisper · Windows API
+**Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API
 
-<a href="https://github.com/zeter1/VoiceFlow">Source</a> · <a href="https://github.com/zeter1/VoiceFlow/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a> · <a href="https://github.com/zeter1/VoiceFlow/actions">CI</a>
+<a href="https://github.com/zeter1/ZeTer-VoiceFlow">Source</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/actions">CI</a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/main/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/main/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow — screenshot" width="100%"></a>
 
 ---
 
@@ -218,7 +220,7 @@ Browser-based team 3D FPS with AI bots.
 | Challenge | Evidence |
 | --- | --- |
 | Data integrity | [ZeTer Video Translator — atomic publication](https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Recorder — save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py) |
-| System boundaries | [VoiceFlow — delivery ports](https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md) |
+| System boundaries | [ZeTer VoiceFlow — delivery ports](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md) |
 | Graphics correctness | [Photo Editor — color tests](https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/tests/color-management.test.mjs) |
 | Reproducibility | [CYBER RACE — lap ghost regression](https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/tests/lap-ghost.mjs) |
 

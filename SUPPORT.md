@@ -125,7 +125,7 @@ Windows или браузер и его версия:
 
 Полезны безопасная диагностическая сводка, версия CDB/WinDbg и сообщения о символах. Crash dump не следует автоматически публиковать в issue.
 
-### VoiceFlow
+### ZeTer VoiceFlow
 
 Укажите модель Whisper, CPU/CUDA режим, compute type, микрофон и подсистему, где возникла проблема: hotkey, capture, inference или text insertion.
 

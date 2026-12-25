@@ -12,9 +12,9 @@ Partial copies, disk exhaustion and filename collisions must not corrupt user ou
 
 ### System boundaries and side effects
 
-VoiceFlow separates text recognition from Windows insertion through TextInsertionPort and VoiceActionPort. Text is committed as delivered only after a successful desktop action; core logic can be tested without a microphone or CUDA.
+ZeTer VoiceFlow separates text recognition from Windows insertion through TextInsertionPort and VoiceActionPort. Text is committed as delivered only after a successful desktop action; core logic can be tested without a microphone or CUDA.
 
-**Code and evidence:** [VoiceFlow — delivery ports](https://github.com/zeter1/VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
+**Code and evidence:** [ZeTer VoiceFlow — delivery ports](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
 
 ### Graphics and state correctness
 
@@ -47,6 +47,6 @@ The following is a GitHub Actions snapshot as of **9 December 2026**. For each o
 | ZeTer OS | [761e3d29](https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499) | Privacy regressions and project verification; EXE build skipped |
 | CYBER RACE | [3cd24e2e](https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028) | Gameplay contracts, seeded replay, adaptive-quality logic checks |
 
-For VoiceFlow and BizPilot, successful runs in the reviewed history refer to earlier revisions:
-[VoiceFlow · 0f3a1847](https://github.com/zeter1/VoiceFlow/actions/runs/36166293436) · [BizPilot · 72e660e4](https://github.com/zeter1/BizPilot/actions/runs/41202316944).
+For ZeTer VoiceFlow and BizPilot, successful runs in the reviewed history refer to earlier revisions:
+[ZeTer VoiceFlow · 0f3a1847](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/36166293436) · [BizPilot · 72e660e4](https://github.com/zeter1/BizPilot/actions/runs/41202316944).
 They do not validate the source current at the snapshot date. Successful CI does not establish correctness for every scenario, hardware configuration or the provenance of a downloaded EXE. For current status, inspect Actions, branch, commit and completed jobs.
