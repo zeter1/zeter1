@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -256,21 +256,25 @@
       }
     },
     "ZeTer-Voice": {
-      "sha": "bfcba294f47419f1a7dfed19b3044c08129f11cf",
-      "updated": "2026-12-09",
+      "sha": "fdb1f29683ed20e176f62f56edb7af0ff8309a7f",
+      "updated": "2026-12-25",
       "language": "Python",
       "stars": 1,
       "forks": 1,
       "latest": {
-        "tag": "build-cbe5869",
-        "url": "https://github.com/zeter1/ZeTer-Voice/releases/tag/build-cbe5869",
-        "prerelease": true
+        "tag": "build-6e1375b",
+        "url": "https://github.com/zeter1/ZeTer-Voice/releases/tag/build-6e1375b",
+        "prerelease": false
       },
-      "stable": null,
+      "stable": {
+        "tag": "build-6e1375b",
+        "url": "https://github.com/zeter1/ZeTer-Voice/releases/tag/build-6e1375b",
+        "prerelease": false
+      },
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/48270094048"
+        "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/51754076511"
       }
     }
   }
