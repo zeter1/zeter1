@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -48,8 +48,8 @@
       }
     },
     "ForestHunter": {
-      "sha": "bbb686386e460092cbd9b90523d714d7a31cb7c4",
-      "updated": "2026-12-22",
+      "sha": "2a091659e52b50e93882769bf2467a99c86ec9ef",
+      "updated": "2026-12-26",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -58,7 +58,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/51118898856"
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/51933953280"
       }
     },
     "Vacancy-Parser-Pro": {
@@ -166,25 +166,25 @@
       }
     },
     "zeter-screen-recorder": {
-      "sha": "52745821c6c10ab63ddeb2cd302d935a611f5c3b",
-      "updated": "2026-12-22",
+      "sha": "c369dd7473d7596e01fddfa09f4572c93795664e",
+      "updated": "2026-12-26",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-be134c5",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-be134c5",
+        "tag": "v109",
+        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/v109",
         "prerelease": false
       },
       "stable": {
-        "tag": "build-be134c5",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/build-be134c5",
+        "tag": "v109",
+        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/v109",
         "prerelease": false
       },
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/51114565612"
+        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/51930587767"
       }
     },
     "ZeTer-Video-Downloader": {
@@ -264,21 +264,25 @@
       }
     },
     "ZeTer-VoiceFlow": {
-      "sha": "ebd73fe62ab6fe591b4e975d3e01b33064649434",
-      "updated": "2026-12-25",
+      "sha": "36566433b0f62719bf7e1719064a1b7556deb4cf",
+      "updated": "2026-12-26",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-24e5f12",
-        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/releases/tag/build-24e5f12",
-        "prerelease": true
+        "tag": "build-3656643",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/releases/tag/build-3656643",
+        "prerelease": false
       },
-      "stable": null,
+      "stable": {
+        "tag": "build-3656643",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/releases/tag/build-3656643",
+        "prerelease": false
+      },
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/51831383023"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/51934026003"
       }
     }
   }
