@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "projects": {
     "BizPilot": {
       "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
@@ -48,7 +48,7 @@
       }
     },
     "ForestHunter": {
-      "sha": "2a091659e52b50e93882769bf2467a99c86ec9ef",
+      "sha": "72829e7423498d72adb04ae9ab33ede7f113c964",
       "updated": "2026-12-26",
       "language": "JavaScript",
       "stars": 0,
@@ -58,7 +58,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/51933953280"
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/51996305777"
       }
     },
     "Vacancy-Parser-Pro": {
@@ -188,25 +188,25 @@
       }
     },
     "ZeTer-Video-Downloader": {
-      "sha": "208897638518f70fc842472e6312b766a53666d6",
-      "updated": "2026-12-25",
+      "sha": "3efd49d4ebaa82be812bd652f2a8098a58f1e701",
+      "updated": "2026-12-26",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-2088976",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-2088976",
+        "tag": "build-3efd49d",
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3efd49d",
         "prerelease": false
       },
       "stable": {
-        "tag": "build-2088976",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-2088976",
+        "tag": "build-3efd49d",
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3efd49d",
         "prerelease": false
       },
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/51797099398"
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/51988144014"
       }
     },
     "zeter-video-editor": {
@@ -224,21 +224,25 @@
       }
     },
     "ZeTer-Video-Translator": {
-      "sha": "97357250f06980124874cec20cf31dd7726801ed",
-      "updated": "2026-12-21",
+      "sha": "f38dbf85996b75e13a244857d48716ebc40f9c45",
+      "updated": "2026-12-27",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-0fe90af",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-0fe90af",
-        "prerelease": true
+        "tag": "build-f38dbf8",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-f38dbf8",
+        "prerelease": false
       },
-      "stable": null,
+      "stable": {
+        "tag": "build-f38dbf8",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-f38dbf8",
+        "prerelease": false
+      },
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/50879364286"
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52098651603"
       }
     },
     "ZeTer-Voice": {
