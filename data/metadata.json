@@ -48,17 +48,17 @@
       }
     },
     "ForestHunter": {
-      "sha": "72829e7423498d72adb04ae9ab33ede7f113c964",
-      "updated": "2026-12-26",
+      "sha": "320df0c377c740c269fb99f97bad2202b7009ad9",
+      "updated": "2026-12-30",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
       "latest": null,
       "stable": null,
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/51996305777"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/52813491741"
       }
     },
     "Vacancy-Parser-Pro": {
@@ -224,25 +224,25 @@
       }
     },
     "ZeTer-Video-Translator": {
-      "sha": "e0b8f261decf5fb2b48f21db155cb83ff9195b25",
-      "updated": "2026-12-29",
+      "sha": "54a5afda59cb404baeabd5000a74e67bdf2d6f8d",
+      "updated": "2026-12-30",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "latest": {
-        "tag": "build-e0b8f26",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-e0b8f26",
+        "tag": "build-54a5afd",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-54a5afd",
         "prerelease": false
       },
       "stable": {
-        "tag": "build-e0b8f26",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-e0b8f26",
+        "tag": "build-54a5afd",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-54a5afd",
         "prerelease": false
       },
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52121612949"
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52805734783"
       }
     },
     "ZeTer-Voice": {

@@ -11,26 +11,26 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 
 | Metric | Value |
 | --- | ---: |
-| Commits (all time) | 1947 |
-| Commits over 7 days | 75 |
-| Commits over 30 days | 188 |
-| Commits over 90 days | 1221 |
-| Commits over 365 days | 1947 |
-| Active days (365) | 58 |
-| Current streak (365) | 0 |
+| Commits (all time) | 1948 |
+| Commits over 7 days | 76 |
+| Commits over 30 days | 189 |
+| Commits over 90 days | 1222 |
+| Commits over 365 days | 1948 |
+| Active days (365) | 59 |
+| Current streak (365) | 1 |
 | Longest streak (365) | 11 |
-| Release asset downloads | 61 |
-| Non-prerelease releases | 14 |
+| Release asset downloads | 45 |
+| Non-prerelease releases | 10 |
 | Pre-releases | 4 |
-| Open PRs | 50 |
+| Open PRs | 48 |
 | Merged PRs | 600 |
-| Closed unmerged PRs | 8 |
+| Closed unmerged PRs | 10 |
 | Open issues | 1 |
 | Closed issues | 3 |
-| Successful CI (30 days) | 403 |
+| Successful CI (30 days) | 407 |
 | Failed CI (30 days) | 65 |
 | Other completed CI (30 days) | 56 |
-| CI success rate | 86.1% |
+| CI success rate | 86.2% |
 | Views (14 days) | 496 |
 | Clones (14 days) | 1983 |
 | Followers | 0 |
@@ -44,7 +44,7 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 989 / 38 | 0 / 0 | 0 | 442 / 8 | 0 / 2 | 129 / 1 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 3 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 11 / 11 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 58 / 15 | 2 / 0 | 5 | 5 / 1 | 0 / 0 | 21 / 4 |
-| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 110 / 76 | 5 / 0 | 20 | 4 / 2 | 0 / 0 | 170 / 36 |
+| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 111 / 77 | 1 / 0 | 4 | 4 / 0 | 0 / 0 | 174 / 36 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 54 / 2 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 8 / 2 |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 13 / 1 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 2 / 0 |
 | [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow) | 76 / 9 | 1 / 0 | 3 | 2 / 1 | 0 / 0 | 7 / 0 |
@@ -140,7 +140,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | — | 2026-12-09 | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | 401 / 401 / 0 / 0 | 2026-12-09 | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
 | ZeTer Screen Recorder | — | — | — | — | — |
-| ZeTer Video Translator | 67.9% (10311/15185) | 55.6% (2824/5082) | — | 2026-12-27 | [`e0b8f261decf`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52121612949) |
+| ZeTer Video Translator | 68.4% (12253/17926) | 56.0% (3404/6084) | — | 2026-12-30 | [`54a5afda59cb`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52805734783) |
 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | — | 2026-12-10 | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | 28 / 28 / 0 / 0 | 2026-12-09 | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | ZeTer VoiceFlow | — | — | — | — | — |
@@ -160,7 +160,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 | --- | --- | ---: | ---: | --- |
 | 2026-12-30 | ZeTer Photo Editor | 76.4% (27132/35507) | 76.0% (10125/13330) | [`3f8f750f9978`](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050) |
 | 2026-12-30 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
-| 2026-12-30 | ZeTer Video Translator | 67.9% (10311/15185) | 55.6% (2824/5082) | [`e0b8f261decf`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52121612949) |
+| 2026-12-30 | ZeTer Video Translator | 68.4% (12253/17926) | 56.0% (3404/6084) | [`54a5afda59cb`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52805734783) |
 | 2026-12-30 | ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | [`8984a69dd3b3`](https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335) |
 | 2026-12-30 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | [`3f03acb1cbf3`](https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319) |
 | 2026-12-30 | BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | [`23057d2c75a1`](https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539) |
@@ -448,21 +448,21 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | Language | Bytes |
 | --- | ---: |
-| JavaScript | 15912196 |
-| Python | 10064871 |
+| JavaScript | 15927362 |
+| Python | 10656908 |
 | TypeScript | 1431039 |
-| CSS | 958826 |
+| CSS | 962592 |
 | Rust | 819811 |
 | HTML | 367600 |
 | PowerShell | 66509 |
-| Batchfile | 41716 |
+| Batchfile | 41739 |
 | Shell | 3292 |
 
 ## Observed history
 
 | UTC date | Projects | Stars | Forks | Followers | Commits | Downloads | Releases | Views 14d | Clones 14d | Merged PRs | Open issues | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-30 | 16 | 1 | 1 | 0 | 1947 | 61 | 18 | 496 | 1983 | 600 | 1 | 403 / 65 |
+| 2026-12-30 | 16 | 1 | 1 | 0 | 1948 | 45 | 14 | 496 | 1983 | 600 | 1 | 407 / 65 |
 | 2026-12-29 | 16 | 1 | 1 | 0 | 1947 | 60 | 18 | 494 | 1772 | 600 | 1 | 403 / 65 |
 | 2026-12-28 | 16 | 1 | 1 | 0 | 1947 | 60 | 18 | 523 | 1176 | 600 | 1 | 345 / 60 |
 | 2026-12-27 | 16 | 1 | 1 | 0 | 1885 | 55 | 17 | 532 | 970 | 599 | 1 | 269 / 40 |

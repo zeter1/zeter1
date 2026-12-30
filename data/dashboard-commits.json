@@ -247,7 +247,7 @@
     ]
   },
   "ForestHunter": {
-    "sha": "72829e7423498d72adb04ae9ab33ede7f113c964",
+    "sha": "320df0c377c740c269fb99f97bad2202b7009ad9",
     "rows": [
       [
         "0a75a5f7fba9cb059ab34ca1484f08e580ae3c6c",
@@ -7013,7 +7013,7 @@
     ]
   },
   "ZeTer-Video-Translator": {
-    "sha": "e0b8f261decf5fb2b48f21db155cb83ff9195b25",
+    "sha": "54a5afda59cb404baeabd5000a74e67bdf2d6f8d",
     "rows": [
       [
         "00a40079281deaeec384f40fd23931062635aeca",
@@ -7094,6 +7094,10 @@
       [
         "28a5f6ca2cffd7e2f2e2f11a352878cde6ec36b2",
         "2026-09-29"
+      ],
+      [
+        "2980969bbc86415b8540e75075a8260774b758e8",
+        "2026-12-30"
       ],
       [
         "2cdb82aebb83b9e2b0c1a8019d7324a4cf75ee4a",
