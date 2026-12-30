@@ -185,6 +185,8 @@ Windows session locking and sleep prevention during background work.
 
 <a href="https://github.com/zeter1/CYBER-RACE">Source</a> · <a href="https://dkoles.com/Games/cyber-race/index.html">Live demo</a> · <a href="https://github.com/zeter1/CYBER-RACE/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a> · <a href="https://github.com/zeter1/CYBER-RACE/actions">CI</a>
 
+<a href="https://dkoles.com/Games/cyber-race/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE"><img alt="Repository" src="https://img.shields.io/badge/Repository-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+
 <a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE — screenshot" width="100%"></a>
 
 ---
@@ -196,6 +198,8 @@ Browser-based team 3D FPS with AI bots.
 **Technologies:** JavaScript · Three.js · WebGL
 
 <a href="https://github.com/zeter1/ZAP-ZONE">Source</a> · <a href="https://dkoles.com/Games/ZAP_ZONE/index.html">Live demo</a> · <a href="https://github.com/zeter1/ZAP-ZONE/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ZAP-ZONE/actions">CI</a>
+
+<a href="https://dkoles.com/Games/ZAP_ZONE/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE"><img alt="Repository" src="https://img.shields.io/badge/Repository-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE — screenshot" width="100%"></a>
 
@@ -209,7 +213,21 @@ Browser-based team 3D FPS with AI bots.
 
 <a href="https://github.com/zeter1/ForestHunter">Source</a> · <a href="https://dkoles.com/Games/ForestHunter/index.html">Live demo</a> · <a href="https://github.com/zeter1/ForestHunter/releases">Releases &amp; downloads</a> · <a href="https://github.com/zeter1/ForestHunter/actions">CI</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter — screenshot" width="100%"></a>
+<a href="https://dkoles.com/Games/ForestHunter/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter"><img alt="Repository" src="https://img.shields.io/badge/Repository-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter — screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/coast-akm.jpg" alt="Forest Hunter — screenshot 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter — screenshot 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter — screenshot 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter — screenshot 5" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter — screenshot 6" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg" alt="Forest Hunter — screenshot 7" width="100%"></a>
 
 ---
 

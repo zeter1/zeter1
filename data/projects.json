@@ -145,8 +145,17 @@
       "ru": "3D-игра с контрактами, развитием персонажа и боссом.",
       "en": "3D game with contracts, progression and a boss.",
       "demo": "https://dkoles.com/Games/ForestHunter/index.html",
-      "screenshot": "https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg",
-      "evidence": null
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg",
+      "evidence": null,
+      "screenshots": [
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/coast-akm.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/lookout-crossbow.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/alpha-grom.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg"
+      ]
     },
     {
       "repo": "ZeTer-Voice",

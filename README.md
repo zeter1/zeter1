@@ -185,6 +185,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 <a href="https://github.com/zeter1/CYBER-RACE">Код</a> · <a href="https://dkoles.com/Games/cyber-race/index.html">Демо</a> · <a href="https://github.com/zeter1/CYBER-RACE/releases">Релизы и загрузки</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Технический обзор</a> · <a href="https://github.com/zeter1/CYBER-RACE/actions">CI</a>
 
+<a href="https://dkoles.com/Games/cyber-race/index.html"><img alt="Запустить игру в браузере" src="https://img.shields.io/badge/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C%20%D0%B8%D0%B3%D1%80%D1%83%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+
 <a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE — скриншот" width="100%"></a>
 
 ---
@@ -196,6 +198,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 **Технологии:** JavaScript · Three.js · WebGL
 
 <a href="https://github.com/zeter1/ZAP-ZONE">Код</a> · <a href="https://dkoles.com/Games/ZAP_ZONE/index.html">Демо</a> · <a href="https://github.com/zeter1/ZAP-ZONE/releases">Релизы и загрузки</a> · <a href="https://github.com/zeter1/ZAP-ZONE/actions">CI</a>
+
+<a href="https://dkoles.com/Games/ZAP_ZONE/index.html"><img alt="Запустить игру в браузере" src="https://img.shields.io/badge/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C%20%D0%B8%D0%B3%D1%80%D1%83%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE — скриншот" width="100%"></a>
 
@@ -209,7 +213,21 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 <a href="https://github.com/zeter1/ForestHunter">Код</a> · <a href="https://dkoles.com/Games/ForestHunter/index.html">Демо</a> · <a href="https://github.com/zeter1/ForestHunter/releases">Релизы и загрузки</a> · <a href="https://github.com/zeter1/ForestHunter/actions">CI</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/b45daaac046b8853a518df1b4cbad85ff484098a/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter — скриншот" width="100%"></a>
+<a href="https://dkoles.com/Games/ForestHunter/index.html"><img alt="Запустить игру в браузере" src="https://img.shields.io/badge/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C%20%D0%B8%D0%B3%D1%80%D1%83%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter — скриншот 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/coast-akm.jpg" alt="Forest Hunter — скриншот 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter — скриншот 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter — скриншот 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter — скриншот 5" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter — скриншот 6" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg" alt="Forest Hunter — скриншот 7" width="100%"></a>
 
 ---
 

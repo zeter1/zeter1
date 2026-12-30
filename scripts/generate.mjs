@@ -17,7 +17,8 @@ function projectCatalog(projects,categories,lang){
    for(const p of projects.filter(p=>p.category===cat)){
      const u="https://github.com/zeter1/"+p.repo;
      out+=`#### <a href="${u}">${esc(p.name)}</a>\n\n${esc(p[lang])}\n\n**${tr("Технологии","Technologies")}:** ${esc(p.stack)}\n\n<a href="${u}">${tr("Код","Source")}</a>${p.demo?` · <a href="${esc(p.demo)}">${tr("Демо","Live demo")}</a>`:""} · <a href="${u}/releases">${tr("Релизы и загрузки","Releases &amp; downloads")}</a>${p.evidence?` · <a href="${esc(p.evidence)}">${tr("Технический обзор","Technical review")}</a>`:""} · <a href="${u}/actions">CI</a>\n\n`;
-     if(p.screenshot)out+=`<a href="${esc(p.screenshot)}"><img src="${esc(p.screenshot)}" alt="${esc(p.name)} — ${tr("скриншот","screenshot")}" width="100%"></a>\n\n`;
+     if(cat==="games" && p.demo)out+=`<a href="${esc(p.demo)}"><img alt="${tr("Запустить игру в браузере","Play in browser")}" src="https://img.shields.io/badge/${encodeURIComponent(tr("Запустить игру в браузере","Play in browser"))}-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="${u}"><img alt="${tr("Репозиторий","Repository")}" src="https://img.shields.io/badge/${encodeURIComponent(tr("Репозиторий","Repository"))}-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>\n\n`;
+     for(const [i,image] of (p.screenshots??(p.screenshot?[p.screenshot]:[])).entries())out+=`<a href="${esc(image)}"><img src="${esc(image)}" alt="${esc(p.name)} — ${tr("скриншот","screenshot")}${p.screenshots?` ${i+1}`:""}" width="100%"></a>\n\n`;
      out+="---\n\n";
    }
  }
