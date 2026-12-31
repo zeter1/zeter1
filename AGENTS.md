@@ -13,3 +13,9 @@ This repository owns the GitHub profile and project navigation, not the applicat
 - Do not invent screenshots or report CI from a different SHA as current.
 
 - Do not infer metrics from missing or partial API data. Preserve SHA-deduplicated account commit scope, date windows, and actual observation history; see `docs/DASHBOARD_METHOD.md`.
+
+## Обязательный CHANGELOG
+
+- Единственный журнал профиля — `CHANGELOG.md`. Прочитайте [правила](docs/CHANGELOG_GUIDE.md) и [шаблон](docs/CHANGELOG_TEMPLATE.md). Профиль не имеет номера версии продукта.
+- Значимые изменения каталога, навигации, оформления, генерации или методики метрик фиксируйте на русском с причиной, пользой, подробностями и фактическими проверками; сохраните технические имена, прежние двуязычные сведения и ссылки на SHA. Плановый refresh без изменения методики не является новой записью.
+- Сверьте с diff и выполните `python tools/check_changelog_contract.py`. Не переписывайте генерируемые README ради оформления журнала.
