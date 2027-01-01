@@ -41,7 +41,7 @@ Layered image editor with masks and color management.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a>
 
@@ -59,7 +59,7 @@ Multitrack video editor for Windows; see the repository for development status a
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a>
 
@@ -91,7 +91,7 @@ Screen and audio recording, screenshots and capture recovery.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a>
 
@@ -111,7 +111,7 @@ Queued video and audio downloads and processing.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a>
 
@@ -129,7 +129,7 @@ Media conversion, merging and output verification.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### AI & speech
 
@@ -157,7 +157,7 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
@@ -189,7 +189,7 @@ Local dictation and text insertion into the active Windows field.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a>
 
@@ -219,7 +219,7 @@ Text-to-speech and MP3 export on Windows.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### Productivity
 
@@ -241,7 +241,7 @@ Local-first workspace with windows, tasks and files.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/BizPilot">BizPilot</a>
 
@@ -257,7 +257,7 @@ Local-first CRM, orders, invoices and cash-flow forecasting.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a>
 
@@ -275,7 +275,7 @@ Job aggregation, filtering, deduplication and export.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### System tools
 
@@ -295,7 +295,7 @@ Windows crash investigation with confidence-rated diagnostic hypotheses.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a>
 
@@ -313,7 +313,7 @@ Windows session locking and sleep prevention during background work.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### 3D & simulation
 
@@ -341,7 +341,7 @@ Windows session locking and sleep prevention during background work.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a>
 
@@ -367,7 +367,7 @@ Browser-based team 3D FPS with AI bots.
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a>
 

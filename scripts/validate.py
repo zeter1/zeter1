@@ -113,8 +113,8 @@ for f in ['README.md', 'README_EN.md']:
     headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
     assert len(headings) == len(projects) and set(headings) == set(projects), (f, 'complete project headings')
     catalog = text.split(catalog_heading, 1)[1].split('\n## ', 1)[0]
-    gap = '<br><br><br><br><br>'
-    assert catalog.count(gap) == max(0, len(headings) - 1), (f, 'five line breaks between project cards')
+    gap = '<br><br><br>'
+    assert catalog.count(gap) == max(0, len(headings) - 1), (f, 'three line breaks between project cards')
     assert len(re.findall(r'---\n\n' + re.escape(gap) + r'\n\n(?=### |#### <a href=)', catalog)) == max(0, len(headings) - 1), (f, 'card gap placement')
     assert not re.search(r"^\*\*(?:Что нового|What's new)", text, re.M), (f, 'changelog button only')
     assert not re.search(r"\*\*(?:Лицензия|License|Версия исходников|Source version|Обновлено|Updated|Состояние|Status):\*\*", text), (f, 'compact card fields')

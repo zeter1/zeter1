@@ -41,7 +41,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a>
 
@@ -59,7 +59,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a>
 
@@ -91,7 +91,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a>
 
@@ -111,7 +111,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a>
 
@@ -129,7 +129,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### AI и речь
 
@@ -157,7 +157,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
@@ -189,7 +189,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a>
 
@@ -219,7 +219,7 @@
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### Рабочие приложения
 
@@ -241,7 +241,7 @@ Local-first рабочее пространство с окнами, задач�
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/BizPilot">BizPilot</a>
 
@@ -257,7 +257,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a>
 
@@ -275,7 +275,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### Системные инструменты
 
@@ -295,7 +295,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a>
 
@@ -313,7 +313,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### 3D и симуляции
 
@@ -341,7 +341,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a>
 
@@ -367,7 +367,7 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ---
 
-<br><br><br><br><br>
+<br><br><br>
 
 #### <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a>
 

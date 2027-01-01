@@ -45,7 +45,7 @@ export function renderCatalog(projects,categories,lang,cards){
    const images=m.screenshots?.length?m.screenshots:p.screenshots??(p.screenshot?[p.screenshot]:[]);
    for(const [i,image] of images.entries())out+=`<a href="${esc(image)}"><img src="${esc(image)}" alt="${esc(p.name)} - ${tr("скриншот","screenshot")} ${i+1}" width="100%"></a>\n\n`;
    out+="---\n\n";
-   if(--remaining>0)out+="<br><br><br><br><br>\n\n";
+   if(--remaining>0)out+="<br><br><br>\n\n";
   }
  }return out.trimEnd()+"\n";
 }
