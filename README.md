@@ -23,9 +23,7 @@
 
 [Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram-группа](https://t.me/zeterchat)
 
-## Экосистема ZeTer
-
-Каталог публичных разработок ZeTer. Программы скачиваются через Releases (стабильные сборки - в Assets), веб-приложения и игры - ZIP ветки main. Версии исходников и стабильных релизов различаются. Карточки обновляются по данным GitHub; скриншоты взяты из репозиториев. Срез карточек: **2027-01-01**.
+## Мои разработки
 
 ### Графика и видео
 

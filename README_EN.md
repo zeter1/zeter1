@@ -23,9 +23,7 @@ My goal is to create functional, reliable, and user-friendly software that solve
 
 [Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram group](https://t.me/zeterchat)
 
-## ZeTer ecosystem
-
-Public ZeTer project catalog. Download desktop software via Releases (stable builds under Assets); web apps and games use main branch ZIP archives. Source and stable release versions are distinct. Cards use GitHub data and repository screenshots. Card snapshot: **2027-01-01**.
+## My projects
 
 ### Graphics & media
 

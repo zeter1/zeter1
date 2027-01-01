@@ -107,6 +107,8 @@ for f in ['README.md', 'README_EN.md']:
     for panel in ['overview', 'activity', 'projects', 'growth']:
         for theme in ['light', 'dark']:
             assert f'assets/dashboard/{panel}-{lang}-{theme}.svg' in text, (f, panel, theme)
+    catalog_heading = '## Мои разработки' if lang == 'ru' else '## My projects'
+    assert re.search(re.escape(catalog_heading) + r'\n\n### ', text), (f, 'catalog heading followed directly by first category')
     assert '<table>' not in text and '<td' not in text, (f, 'single-column catalog')
     headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
     assert len(headings) == len(projects) and set(headings) == set(projects), (f, 'complete project headings')
