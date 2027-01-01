@@ -45,7 +45,9 @@ Choose an action to jump to the project description below.
 
 **Compatibility:** Modern browser, Canvas; normal use does not require Python/Node.js.
 
-**Purpose:** Layered image editor with masks and color management.
+**Purpose:** A feature-rich browser-based image editor for photo editing, retouching, design and layered documents. It supports layers, masks, color correction, filters, effects, text and vector tools, PSD/PSB workflows and its own editable project format.
+
+AI-assisted background and object removal, undo/redo history and recovery of unsaved documents complement the editing tools. Images are processed in the browser without requiring uploads to an external server for normal editing.
 
 Edit images, text, layers and masks in the browser. Open index.html or start.bat locally; Python and Node.js are not needed for normal use. Save editable projects separately.
 
@@ -55,7 +57,9 @@ Edit images, text, layers and masks in the browser. Open index.html or start.bat
 
 **Compatibility:** Windows; WebView2 and development dependencies per project guide. Public stable build not confirmed.
 
-**Purpose:** Multitrack video editor for Windows; see the repository for development status and features.
+**Purpose:** A multitrack video editor for Windows designed for YouTube, TikTok, Shorts, Reels and other content platforms.
+
+The project combines conventional editing, audio tracks, transitions, text and color correction with local AI for automatic subtitles, silence removal and highlight detection. Hardware acceleration is part of the design. The project is undergoing post-MVP stabilization; a stable public release has not yet been confirmed.
 
 Multitrack Windows editing with Rust/Tauri/React/FFmpeg. In development: check build availability and PROJECT_STATUS; source code is not an installer.
 
@@ -69,7 +73,9 @@ Multitrack Windows editing with Rust/Tauri/React/FFmpeg. In development: check b
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** Screen and audio recording, screenshots and capture recovery.
+**Purpose:** A versatile screen recording and screenshot application for tutorials, learning materials and software demonstrations.
+
+Record selected regions or monitors, microphone and system audio, with NVIDIA hardware acceleration, hotkeys, cursor highlighting and on-screen annotations. Built-in tools let users trim recordings, create GIF animations and manage saved media without separate editing software.
 
 Screen/audio capture, screenshots and recording management. Windows x64; NVENC requires a compatible NVIDIA GPU and driver; use CPU otherwise. Test audio before recording.
 
@@ -83,7 +89,9 @@ Screen/audio capture, screenshots and recording management. Windows x64; NVENC r
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** Queued video and audio downloads and processing.
+**Purpose:** An application for downloading and automatically processing video from YouTube, Vimeo and Dailymotion. Queue multiple videos, save MP4 files at up to Full HD and automatically extract MP3 audio.
+
+Features include parallel downloads, video list import, available subtitles, audio merging, duplicate detection, retrying failed downloads and detailed diagnostics. Download availability depends on the source and network.
 
 Video/audio download queue, quality, subtitles when available and network strategies. Requires source access and permission to download.
 
@@ -93,7 +101,9 @@ Video/audio download queue, quality, subtitles when available and network strate
 
 **Compatibility:** Windows 10/11 x64; disk space for input/output and write access.
 
-**Purpose:** Media conversion, merging and output verification.
+**Purpose:** A batch media conversion and merging application. Convert videos to MP3, assemble long audio courses, and combine multiple videos into MP4 files with configurable video and audio quality.
+
+It supports automatic discovery of files in folders, processing queues, splitting long recordings into parts of up to ten hours, output verification and protection of previously saved results. Particularly useful for educational courses, lectures, webinars and large video collections.
 
 Windows 10/11 x64; video to MP3 and merge into MP4 using FFmpeg. Check free disk space and write permissions.
 
@@ -109,7 +119,9 @@ Windows 10/11 x64; video to MP3 and merge into MP4 using FFmpeg. Check free disk
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** Speech recognition, translation, video dubbing and subtitles with Pause Sync.
+**Purpose:** An AI-assisted application for translating foreign-language video, producing dubbed audio and creating subtitles.
+
+It performs local speech recognition with Whisper or TinyASR, prepares tasks for manual translation in ChatGPT, Codex or Qwen, and imports and validates the returned translations. It supports Russian dubbing, subtitles in a selected language, multiple-video processing and Pause Sync alignment with the video. Designed for courses, lectures, interviews and technical demonstrations.
 
 Local Whisper/TinyASR transcription → ZIP task export to external AI → import and review → dubbing and/or subtitles. Russian dubbing; other target languages for subtitles. TinyASR supports EN/RU/UK. External AI access is not included in the EXE.
 
@@ -123,7 +135,9 @@ Local Whisper/TinyASR transcription → ZIP task export to external AI → impor
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** Local dictation and text insertion into the active Windows field.
+**Purpose:** An intelligent voice input and text processing system for Windows that lets users replace typing with natural speech.
+
+It supports local Whisper and GigaAM speech recognition, multiple text styles, voice commands, custom dictionaries, templates and text insertion into the active application. A built-in editor and optional local AI help prepare documents, messages, articles, coding tasks and prompts for AI agents.
 
 Dictation, editing and insertion in Windows applications. Check microphone, models and target window; requirements depend on the model.
 
@@ -137,7 +151,9 @@ Dictation, editing and insertion in Windows applications. Check microphone, mode
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** Text-to-speech and MP3 export on Windows.
+**Purpose:** A text-to-speech application for listening to written material and creating MP3 audio files.
+
+It supports Windows system voices, local Silero neural voices and online Microsoft Edge TTS. Work with multiple texts in tabs, open text documents and capture selected text from other applications using hotkeys. Useful for listening to or narrating articles, books, notes, scripts and educational material.
 
 Speech synthesis and MP3 export on Windows 10/11 x64. SAPI uses system voices; Silero operates locally after model installation.
 
@@ -149,7 +165,9 @@ Speech synthesis and MP3 export on Windows 10/11 x64. SAPI uses system voices; S
 
 **Compatibility:** Modern browser or Windows x64 with WebView2 Runtime.
 
-**Purpose:** Local-first workspace with windows, tasks and files.
+**Purpose:** A digital workspace with an operating-system-style interface, bringing everyday productivity and information management tools together.
+
+It includes desktops, windows, an application menu, file management, notes, tasks, a calendar and backup tools. It supports local data storage and interface personalization. Available in the browser and as a Windows application, it is not a replacement for the operating system itself.
 
 Workspace shell with windows and local data, not a Windows replacement. Desktop requires WebView2 Runtime; browser and desktop storage differ. Use export and backups.
 
@@ -159,7 +177,9 @@ Workspace shell with windows and local data, not a Windows replacement. Desktop 
 
 **Compatibility:** Modern browser, JavaScript, localStorage, Blob.
 
-**Purpose:** Local-first CRM, orders, invoices and cash-flow forecasting.
+**Purpose:** A browser-based workspace for managing a small business, independent work and customer relationships.
+
+It combines CRM, orders, deals, sales, invoices, income and expenses, service catalogs and financial analytics. Cash-flow forecasting, a calendar, notes, reminders and backups are included. Data is stored locally in the browser without requiring a server. Designed for entrepreneurs, freelancers and independent professionals.
 
 Small-business CRM and finance; data stays in the current browser. No server synchronization; export a ZIP from Your Data before clearing browser storage.
 
@@ -169,7 +189,9 @@ Small-business CRM and finance; data stays in the current browser. No server syn
 
 **Compatibility:** Windows; network and source availability, Python for source use per guide.
 
-**Purpose:** Job aggregation, filtering, deduplication and export.
+**Purpose:** An application for automated job discovery, aggregation and analysis across multiple online sources.
+
+It provides filters for profession, location, salary, experience, work arrangement and publication date. It removes duplicates, displays source-level statistics, saves search profiles and exports results to Excel. It helps streamline job searches, organize employer listings and review the job market.
 
 Job search, filtering, deduplication, statistics and Excel export. Source availability depends on the network and sites.
 
@@ -181,7 +203,9 @@ Job search, filtering, deduplication, statistics and Excel export. Source availa
 
 **Compatibility:** Windows 10/11; CDB/WinDbg per guide; access to diagnostic data.
 
-**Purpose:** Windows crash investigation with confidence-rated diagnostic hypotheses.
+**Purpose:** An engineering tool for investigating Windows crashes and possible causes of blue screens of death (BSOD).
+
+It analyzes memory dumps via Microsoft CDB/WinDbg, system event logs, driver information and crash history. It combines diagnostic evidence, proposes possible causes and rates confidence in its hypotheses. Intended for system administrators, support specialists and users troubleshooting computers.
 
 Analyze Windows dumps, events and drivers with confidence estimates. Windows 10/11; follow debugging-tool instructions. A hypothesis is not a proven cause.
 
@@ -191,7 +215,9 @@ Analyze Windows dumps, events and drivers with confidence estimates. Windows 10/
 
 **Compatibility:** Windows; check builds and power settings. Source requires Python per README.
 
-**Purpose:** Windows session locking and sleep prevention during background work.
+**Purpose:** A Windows utility for locking the computer while long-running background processes continue.
+
+It can prevent automatic sleep during downloads, video processing, computations and other lengthy tasks. It includes a safety timer and power-management controls. It relies on standard Windows security mechanisms without replacing the system lock screen or storing user passwords.
 
 Lock Windows and prevent sleep. Check power settings and build status: a pre-release is not a stable release.
 
@@ -207,7 +233,9 @@ Lock Windows and prevent sleep. Check power settings and build status: a pre-rel
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** 3D racing, car combat, AI opponents and replay.
+**Purpose:** A fast-paced browser-based 3D game combining racing, vehicular combat and vehicle progression.
+
+Compete in races and championships against AI opponents using weapons, nitro boosts and pickups. Explore different tracks, a garage, multiple vehicle classes, engine, tire and armor upgrades, contracts and rewards. Keyboard, gamepad and touch controls are supported.
 
 3D racing and car combat; WebGL, JavaScript, keyboard, gamepad or touch controls. Reduce graphics quality if frame rate is low.
 
@@ -221,7 +249,9 @@ Screenshot is pinned to a source revision; the current release may look differen
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** Browser-based team 3D FPS with AI bots.
+**Purpose:** A tactical browser-based 3D first-person shooter featuring 5v5 team battles with adaptive AI allies and opponents.
+
+Gameplay combines zone capture, varied weapons, ballistics, teamwork and tactical decisions. AI characters use cover, suppression and flanking maneuvers and adapt to the player's actions. Single-player matches showcase complex game systems built with modern web technologies.
 
 5v5 browser shooter with bots. Desktop browser, keyboard, mouse, WebGL and internet for the CDN.
 
@@ -235,7 +265,9 @@ Screenshot is pinned to a source revision; the current release may look differen
 
 Screenshot is pinned to a source revision; the current release may look different.
 
-**Purpose:** 3D game with contracts, progression and a boss.
+**Purpose:** An atmospheric browser-based 3D first-person game blending hunting, survival, forest exploration, tactical combat and character progression.
+
+Explore the world, track enemies, complete contracts, collect trophies, trade with NPCs and acquire weapons and equipment. Features include an economy and reputation system, character upgrades, multiple AI enemy types, interactive buildings, traps and dynamic environmental effects. The ultimate goal is to defeat the Alpha Boar.
 
 Hunting, contracts, trade, progression and 3D exploration. Requires a compatible WebGL browser; controls in README.
 
