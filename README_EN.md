@@ -68,8 +68,6 @@ The project combines conventional editing, audio tracks, transitions, text and c
 
 **Platform:** Windows
 
-**Stable release:** -
-
 **Technologies:** Rust · Tauri · React · TypeScript · FFmpeg
 
 <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a>
@@ -89,8 +87,6 @@ Record selected regions or monitors, microphone and system audio, with NVIDIA ha
 <a href="https://github.com/zeter1/zeter-screen-recorder/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows
-
-**Stable release:** <a href="https://github.com/zeter1/zeter-screen-recorder/releases">v109</a>
 
 **Technologies:** Python · FFmpeg · WinAPI · NVENC
 
@@ -126,8 +122,6 @@ Features include parallel downloads, video list import, available subtitles, aud
 
 **Platform:** Windows
 
-**Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">build-3efd49d</a>
-
 **Technologies:** Python · yt-dlp · FFmpeg
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - screenshot 1" width="100%"></a>
@@ -147,8 +141,6 @@ It supports automatic discovery of files in folders, processing queues, splittin
 <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows
-
-**Stable release:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">v3.3.6</a>
 
 **Technologies:** Python · Tkinter · FFmpeg
 
@@ -171,8 +163,6 @@ It performs local speech recognition with Whisper or TinyASR, prepares tasks for
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows
-
-**Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">build-2c3c467</a>
 
 **Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg
 
@@ -201,8 +191,6 @@ It supports local Whisper and GigaAM speech recognition, multiple text styles, v
 <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows
-
-**Stable release:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">build-3656643</a>
 
 **Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API
 
@@ -238,8 +226,6 @@ It supports Windows system voices, local Silero neural voices and online Microso
 
 **Platform:** Windows
 
-**Stable release:** <a href="https://github.com/zeter1/ZeTer-Voice/releases">build-6e1375b</a>
-
 **Technologies:** Python · Windows SAPI · FFmpeg
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice - screenshot 1" width="100%"></a>
@@ -271,8 +257,6 @@ It includes desktops, windows, an application menu, file management, notes, task
 <a href="https://dkoles.com/zeteros/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows & browser
-
-**Stable release:** -
 
 **Technologies:** JavaScript · Python · pywebview
 
@@ -316,8 +300,6 @@ It provides filters for profession, location, salary, experience, work arrangeme
 
 **Platform:** Windows
 
-**Stable release:** -
-
 **Technologies:** Python · Tkinter · Excel
 
 ---
@@ -338,8 +320,6 @@ It analyzes memory dumps via Microsoft CDB/WinDbg, system event logs, driver inf
 
 **Platform:** Windows
 
-**Stable release:** -
-
 **Technologies:** Python · WinDbg/CDB · Event Log
 
 <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a>
@@ -359,8 +339,6 @@ It can prevent automatic sleep during downloads, video processing, computations 
 <a href="https://github.com/zeter1/Windows-PC-Locker/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows
-
-**Stable release:** -
 
 **Technologies:** Python · WinAPI · WTS
 

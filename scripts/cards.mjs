@@ -35,9 +35,7 @@ export function renderCatalog(projects,categories,lang,cards){
    actions.push(badge(u,tr("Репозиторий","Repository"),"59636e","github"),badge(u+"#readme",tr("Инструкция","Guide"),"59636e"));
    if(m.hasIssues!==false)actions.push(badge(u+"/issues",tr("Сообщить о проблеме","Report issue"),"59636e"));
    out+=actions.join(" ")+"\n\n";
-   const release=m.stable?.tag;
    out+=`**${tr("Платформа","Platform")}:** ${platform}\n\n`;
-   if(desktop)out+=`**${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"-"}\n\n`;
    out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}\n\n`;
    if(p.evidence)out+=link(p.evidence,tr("Технический обзор","Technical review"))+"\n\n";
    if(web&&!zip)out+=`${tr("ZIP ветки main пока не подтверждён.","The main branch ZIP is not verified yet.")}\n\n`;

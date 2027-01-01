@@ -68,8 +68,6 @@
 
 **Платформа:** Windows
 
-**Стабильный релиз:** -
-
 **Технологии:** Rust · Tauri · React · TypeScript · FFmpeg
 
 <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Технический обзор</a>
@@ -89,8 +87,6 @@
 <a href="https://github.com/zeter1/zeter-screen-recorder/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Платформа:** Windows
-
-**Стабильный релиз:** <a href="https://github.com/zeter1/zeter-screen-recorder/releases">v109</a>
 
 **Технологии:** Python · FFmpeg · WinAPI · NVENC
 
@@ -126,8 +122,6 @@
 
 **Платформа:** Windows
 
-**Стабильный релиз:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">build-3efd49d</a>
-
 **Технологии:** Python · yt-dlp · FFmpeg
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - скриншот 1" width="100%"></a>
@@ -147,8 +141,6 @@
 <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Платформа:** Windows
-
-**Стабильный релиз:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">v3.3.6</a>
 
 **Технологии:** Python · Tkinter · FFmpeg
 
@@ -171,8 +163,6 @@
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Платформа:** Windows
-
-**Стабильный релиз:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">build-2c3c467</a>
 
 **Технологии:** Python · Whisper · TinyASR · TTS · FFmpeg
 
@@ -201,8 +191,6 @@
 <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Платформа:** Windows
-
-**Стабильный релиз:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">build-3656643</a>
 
 **Технологии:** Python · Whisper · GigaAM · WebView2 · Windows API
 
@@ -238,8 +226,6 @@
 
 **Платформа:** Windows
 
-**Стабильный релиз:** <a href="https://github.com/zeter1/ZeTer-Voice/releases">build-6e1375b</a>
-
 **Технологии:** Python · Windows SAPI · FFmpeg
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice - скриншот 1" width="100%"></a>
@@ -271,8 +257,6 @@
 <a href="https://dkoles.com/zeteros/index.html"><img alt="Открыть в браузере" src="https://img.shields.io/badge/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip"><img alt="Скачать ZIP" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20ZIP-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Платформа:** Windows и браузер
-
-**Стабильный релиз:** -
 
 **Технологии:** JavaScript · Python · pywebview
 
@@ -316,8 +300,6 @@
 
 **Платформа:** Windows
 
-**Стабильный релиз:** -
-
 **Технологии:** Python · Tkinter · Excel
 
 ---
@@ -338,8 +320,6 @@
 
 **Платформа:** Windows
 
-**Стабильный релиз:** -
-
 **Технологии:** Python · WinDbg/CDB · Event Log
 
 <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Технический обзор</a>
@@ -359,8 +339,6 @@
 <a href="https://github.com/zeter1/Windows-PC-Locker/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Платформа:** Windows
-
-**Стабильный релиз:** -
 
 **Технологии:** Python · WinAPI · WTS
 

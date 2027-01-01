@@ -126,7 +126,7 @@ for f in ['README.md', 'README_EN.md']:
     assert len(re.findall(r'^---$', catalog, re.M)) == 2 * len(headings), (f, 'two horizontal rules per card')
     assert len(re.findall(r'^---\n\n#### <a href=', catalog, re.M)) == len(headings), (f, 'top card rule')
     assert not re.search(r"^\*\*(?:Что нового|What's new)", text, re.M), (f, 'changelog button only')
-    assert not re.search(r"\*\*(?:Лицензия|License|Версия исходников|Source version|Обновлено|Updated|Состояние|Status):\*\*", text), (f, 'compact card fields')
+    assert not re.search(r"\*\*(?:Лицензия|License|Версия исходников|Source version|Обновлено|Updated|Состояние|Status|Стабильный релиз|Stable release):\*\*", text), (f, 'compact card fields')
     assert not re.search(r'\*\*(?:Звёзды|Stars|Скачивания файлов релизов|Release asset downloads|Открытые Issues|Open issues|CI / HEAD):\*\*', catalog), (f, 'no repository metrics in project cards')
     technology_lines = re.findall(r'^\*\*(?:Технологии|Technologies):\*\* (.+)
         kind = card.get('kind', 'source')
