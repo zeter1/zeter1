@@ -137,7 +137,7 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 
 **Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg · Languages: Python, JavaScript, CSS, Batchfile
 
-**Stars:** 0 · **Release asset downloads:** 5 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099">success</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
+**Stars:** 0 · **Release asset downloads:** 7 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099">success</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png" alt="ZeTer Video Translator - screenshot 1" width="100%"></a>
 

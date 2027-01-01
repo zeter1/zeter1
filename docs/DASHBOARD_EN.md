@@ -19,7 +19,7 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | Active days (365) | 60 |
 | Current streak (365) | 2 |
 | Longest streak (365) | 11 |
-| Release asset downloads | 46 |
+| Release asset downloads | 48 |
 | Non-prerelease releases | 10 |
 | Pre-releases | 4 |
 | Open PRs | 48 |
@@ -44,7 +44,7 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 990 / 39 | 0 / 0 | 0 | 442 / 8 | 0 / 2 | 130 / 2 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 257 / 3 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 11 / 11 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 59 / 16 | 2 / 0 | 5 | 5 / 1 | 0 / 0 | 21 / 2 |
-| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 134 / 100 | 1 / 0 | 5 | 4 / 0 | 0 / 0 | 186 / 41 |
+| [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 134 / 100 | 1 / 0 | 7 | 4 / 0 | 0 / 0 | 186 / 41 |
 | [ZeTer OS](https://github.com/zeter1/ZeTer-OS) | 56 / 4 | 0 / 1 | 3 | 1 / 0 | 0 / 0 | 13 / 3 |
 | [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | 14 / 2 | 0 / 0 | 0 | 1 / 0 | 0 / 0 | 4 / 0 |
 | [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow) | 77 / 10 | 1 / 0 | 3 | 2 / 1 | 0 / 0 | 9 / 0 |
@@ -484,7 +484,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | UTC date | Projects | Stars | Forks | Followers | Commits | Downloads | Releases | Views 14d | Clones 14d | Merged PRs | Open issues | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2027-01-01 | 16 | 1 | 1 | 0 | 1988 | 46 | 14 | 621 | 2301 | 600 | 1 | 438 / 72 |
+| 2027-01-01 | 16 | 1 | 1 | 0 | 1988 | 48 | 14 | 621 | 2301 | 600 | 1 | 438 / 72 |
 | 2026-12-31 | 16 | 1 | 1 | 0 | 1966 | 52 | 15 | 603 | 2165 | 600 | 1 | 415 / 69 |
 | 2026-12-30 | 16 | 1 | 1 | 0 | 1948 | 45 | 14 | 496 | 1983 | 600 | 1 | 407 / 65 |
 | 2026-12-29 | 16 | 1 | 1 | 0 | 1947 | 60 | 18 | 494 | 1772 | 600 | 1 | 403 / 65 |
