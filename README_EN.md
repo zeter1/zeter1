@@ -19,9 +19,9 @@ I build websites and web applications, Windows desktop software, multimedia tool
 
 ## ZeTer ecosystem
 
-Public ZeTer project catalog. Download desktop software via Releases (stable builds under Assets); web apps and games use main branch ZIP archives. Source and stable release versions are distinct. Cards use GitHub data and repository screenshots. Card snapshot: **2026-12-31**.
+Public ZeTer project catalog. Download desktop software via Releases (stable builds under Assets); web apps and games use main branch ZIP archives. Source and stable release versions are distinct. Cards use GitHub data and repository screenshots. Card snapshot: **2027-01-01**.
 
-**Recently updated**: <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a> (2026-12-31) · <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a> (2026-12-30) · <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a> (2026-12-26) · <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a> (2026-12-26) · <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a> (2026-12-26)
+**Recently updated**: <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a> (2026-12-31) · <a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a> (2026-12-31)
 
 **Categories**: <a href="#graphics--media">Graphics &amp; media</a> · <a href="#ai--speech">AI &amp; speech</a> · <a href="#productivity">Productivity</a> · <a href="#system-tools">System tools</a> · <a href="#3d--simulation">3D &amp; simulation</a>
 
@@ -31,17 +31,20 @@ Public ZeTer project catalog. Download desktop software via Releases (stable bui
 
 Layered image editor with masks and color management.
 
-<a href="https://dkoles.com/servisi/PhotoEditor/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://dkoles.com/servisi/PhotoEditor/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Web application · **Status:** Source code
 
-**Source version:** 3f8f750f · **Updated:** 2026-12-09
+**Source version:** 1.60.0 · **Updated:** 2026-12-31
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
 
-**Technologies:** JavaScript · Canvas · ICC · PSD/PSB · Languages: JavaScript, CSS, Python, HTML, Shell, Batchfile · **License:** —
+- 1.60.0 — текущая версия: изолированная RGB16-группа как база обтравки (2026-12-09) — Единственный журнал проекта. Старые сведения описывают свою версию. Правила будущих записей · Первоначальный текст.
+- 1.59.0 — предыдущая версия: нативная обтравка растров RGB16 (2026-12-09) — Исправлено: обтравочные растровые слои в encoded-sRGB16 больше не увеличивают alpha базового слоя и не рисуют за его пределами. Общий typed композитор preview и PSD/PSB; contiguous raster stack одного родителя, 16 поддер…
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050">success</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Technical review</a>
+**Technologies:** JavaScript · Canvas · ICC · PSD/PSB · Languages: JavaScript, CSS, Python, HTML, Shell · **License:** —
+
+**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/52989061014">failure</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Technical review</a>
 
 ---
 
@@ -49,15 +52,18 @@ Layered image editor with masks and color management.
 
 Multitrack video editor for Windows; see the repository for development status and features.
 
-<a href="https://github.com/zeter1/zeter-video-editor/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/zeter-video-editor/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows · **Status:** No stable build found
 
-**Source version:** 93e374a0 · **Updated:** 2026-12-09 · **Stable release:** —
+**Source version:** 0.1.0-alpha.59 · **Updated:** 2026-12-09 · **Stable release:** —
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
 
-**Technologies:** Rust · Tauri · React · TypeScript · FFmpeg · Languages: TypeScript, Rust, CSS, JavaScript, PowerShell, HTML · **License:** —
+- 0.1.0-alpha.59 — 2026-12-06 — &gt; Предварительная версия разработки, пока не опубликована публично.
+- 0.1.0-alpha.58 — 2026-12-05 — &gt; PR #125 интегрирован в main; post-merge CI #47550059829 SUCCESS. Исторические отметки незавершённой приёмки ниже относятся к предыдущим этапам разработки.
+
+**Technologies:** Rust · Tauri · React · TypeScript · FFmpeg · Languages: TypeScript, Rust, CSS, JavaScript, PowerShell · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 1 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391">success</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a>
 
@@ -67,19 +73,33 @@ Multitrack video editor for Windows; see the repository for development status a
 
 Screen and audio recording, screenshots and capture recovery.
 
-<a href="https://github.com/zeter1/zeter-screen-recorder/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/zeter-screen-recorder/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable release; check build availability
+**Platform:** Windows · **Status:** Stable build published
 
-**Source version:** c369dd74 · **Updated:** 2026-12-26 · **Stable release:** <a href="https://github.com/zeter1/zeter-screen-recorder/releases">v109</a>
+**Source version:** v109 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/zeter-screen-recorder/releases">v109</a>
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
+
+- 🎥 v109 — Очистка истории и сохранение видео — 2026-12-26T12:36:28+03:00 · 2026-12-26-direct-save-v109
 
 **Technologies:** Python · FFmpeg · WinAPI · NVENC · Languages: Python, PowerShell, Batchfile · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 5 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-screen-recorder/actions/runs/51930587767">success</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Technical review</a>
+**Stars:** 0 · **Release asset downloads:** 5 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-screen-recorder/actions/runs/52989068195">success</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder — screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.webp" alt="ZeTer Screen Recorder — screenshot 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.png" alt="ZeTer Screen Recorder — screenshot 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.webp" alt="ZeTer Screen Recorder — screenshot 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/03-settings.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/03-settings.png" alt="ZeTer Screen Recorder — screenshot 5" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/04-about.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/04-about.png" alt="ZeTer Screen Recorder — screenshot 6" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/05-recording-overlay.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/05-recording-overlay.webp" alt="ZeTer Screen Recorder — screenshot 7" width="100%"></a>
 
 ---
 
@@ -87,19 +107,19 @@ Screen and audio recording, screenshots and capture recovery.
 
 Queued video and audio downloads and processing.
 
-<a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable release; check build availability
+**Platform:** Windows · **Status:** Stable build published
 
-**Source version:** 3efd49d4 · **Updated:** 2026-12-26 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">build-3efd49d</a>
+**Source version:** 08abe74c · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">build-3efd49d</a>
 
 **What's new:** See the project history using the button above.
 
 **Technologies:** Python · yt-dlp · FFmpeg · Languages: Python, Batchfile · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 6 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/51988144014">success</a>
+**Stars:** 0 · **Release asset downloads:** 6 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/52989494705">success</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader — screenshot 1" width="100%"></a>
 
 ---
 
@@ -107,17 +127,20 @@ Queued video and audio downloads and processing.
 
 Media conversion, merging and output verification.
 
-<a href="https://github.com/zeter1/ZeTer-Media-Converter/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/ZeTer-Media-Converter/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable release; check build availability
+**Platform:** Windows · **Status:** Stable build published
 
-**Source version:** 13bdd857 · **Updated:** 2026-12-17 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">v3.3.6</a>
+**Source version:** 3.3.6 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">v3.3.6</a>
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
+
+- 3.3.6 — Зачем это изменение и что оно даёт: Некорректный вывод FFprobe, расхождение длительности аудио и неполное завершение папок могли мешать обработке больших коллекций. Теперь проверки результата и управление ресурсами учиты…
+- 3.3.5 — Документация: контактный раздел внизу README оформлен единым списком из 12 адресов; добавлены недостающие ссылки, включая https://dkoles.com/, и уточнена подпись Telegram-группы.
 
 **Technologies:** Python · Tkinter · FFmpeg · Languages: Python · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/49991399884">success</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a>
+**Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488085">success</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a>
 
 ---
 
@@ -129,20 +152,26 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable release; check build availability
+**Platform:** Windows · **Status:** Stable build published
 
-**Source version:** 2026.12.31.44 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">build-d7d8086</a>
+**Source version:** 2027.01.01.47 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">build-2c3c467</a>
 
 **What's new** (original changelog):
 
-- 2026-12-31 — 2026.12.31.44 · Безопасное завершение Tcl/Tk — Наблюдатель диагностики больше не удерживает App/Tk через bound callback; получает только неизменяемый JSON-снимок очереди, подготовленный GUI с неблокирующей блокировкой. При недоступной очереди сохраняется последний сн…
-- 2026-12-31 — 2026.12.31.43 · Хранение журналов — Лимит структурированной диагностики увеличен с 80 до 300 уникальных сессий; срок хранения остаётся 120 дней. Части одной сессии за разные даты считаются вместе. Политика обычных текстовых журналов не изменена.
+- 2027-01-01T00:06:41+03:00 — 2027.01.01.47 · Диагностика по видео, история сбоев и проверка восстановления — При нескольких переводах за сеанс одинаковые сообщения могли объединиться в одну карточку с данными разных роликов. В отчёте оставались паузы предыдущего видео. Поток предупреждений мог вытеснить первую ошибку из списка …
+- 2026-12-31T23:28:52+03:00 — 2026.12.31.46 · Субтитры перевода и диагностика финальной сборки — Нужен способ посмотреть перевод на самом видео, в том числе с исходной речью и музыкой. В журнале ожидание ответа от нейросети могло выглядеть как неудачная обработка 0/1. Показатель скорости записи видео принимали за ус…
 
 **Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg · Languages: Python, JavaScript, CSS, Batchfile · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 11 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52972416131">in_progress</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
+**Stars:** 0 · **Release asset downloads:** 5 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099">success</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/02f235c8f637e2fbfd3fc96c2f3c87c582992908/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/02f235c8f637e2fbfd3fc96c2f3c87c582992908/docs/screenshots/home.png" alt="ZeTer Video Translator — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png" alt="ZeTer Video Translator — screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/editor.png" alt="ZeTer Video Translator — screenshot 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/light.png" alt="ZeTer Video Translator — screenshot 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/voices.png" alt="ZeTer Video Translator — screenshot 4" width="100%"></a>
 
 ---
 
@@ -150,19 +179,34 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 
 Local dictation and text insertion into the active Windows field.
 
-<a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable release; check build availability
+**Platform:** Windows · **Status:** Stable build published
 
-**Source version:** 36566433 · **Updated:** 2026-12-26 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">build-3656643</a>
+**Source version:** a5499365 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">build-3656643</a>
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
+
+- 2026-12-25 — ZeTer VoiceFlow · Единый бренд и публикация — Обновлены название, ссылки, галерея из семи скриншотов и стабильная Windows-сборка.
+- 2026-09-25 — модульная архитектура и AI-навигация — Монолитный voiceflow.py разделён на пакет voiceflow_app: runtime, services, ui и app boundaries.
 
 **Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API · Languages: Python, JavaScript, CSS, HTML · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/51934026003">success</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a>
+**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/52987870888">success</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/main/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/main/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow — screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/02-editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/02-editor.png" alt="ZeTer VoiceFlow — screenshot 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/03-models.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/03-models.png" alt="ZeTer VoiceFlow — screenshot 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/04-dictionary.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/04-dictionary.png" alt="ZeTer VoiceFlow — screenshot 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/05-commands.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/05-commands.png" alt="ZeTer VoiceFlow — screenshot 5" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/06-compact.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/06-compact.png" alt="ZeTer VoiceFlow — screenshot 6" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/07-settings.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/07-settings.png" alt="ZeTer VoiceFlow — screenshot 7" width="100%"></a>
 
 ---
 
@@ -170,19 +214,32 @@ Local dictation and text insertion into the active Windows field.
 
 Text-to-speech and MP3 export on Windows.
 
-<a href="https://github.com/zeter1/ZeTer-Voice/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/ZeTer-Voice/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable release; check build availability
+**Platform:** Windows · **Status:** Stable release without recognized Windows build
 
-**Source version:** fdb1f296 · **Updated:** 2026-12-25 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Voice/releases">build-6e1375b</a>
+**Source version:** 4.2.11 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Voice/releases">build-6e1375b</a>
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
+
+- 2026-12-25T11:07:17+03:00 - 4.2.11 - Ускорена перерисовка при изменении размера окна — Увеличены фоновые фрагменты вкладок, карточек, полей и кнопок. При растягивании окна Tk повторяет их реже. Скругления и цвета сохранены.
+- 2026-12-09T12:05:25+03:00 - 4.2.10 - Покрытие офлайн-регрессий — Workflow Python checks объединяет покрытие дочерних процессов общего прогона и публикует Cobertura XML в артефакте zeter-coverage.
 
 **Technologies:** Python · Windows SAPI · FFmpeg · Languages: Python, Batchfile · **License:** —
 
-**Stars:** 1 · **Release asset downloads:** 2 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/51754076511">success</a>
+**Stars:** 1 · **Release asset downloads:** 2 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591459">success</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice — screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg" alt="ZeTer Voice — screenshot 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261120.jpg" alt="ZeTer Voice — screenshot 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261123.jpg" alt="ZeTer Voice — screenshot 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261120.jpg" alt="ZeTer Voice — screenshot 5" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261123.jpg" alt="ZeTer Voice — screenshot 6" width="100%"></a>
 
 ---
 
@@ -192,17 +249,20 @@ Text-to-speech and MP3 export on Windows.
 
 Local-first workspace with windows, tasks and files.
 
-<a href="https://dkoles.com/zeteros/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://dkoles.com/zeteros/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows & browser · **Status:** Pre-release only in snapshot
 
-**Source version:** 8984a69d · **Updated:** 2026-12-10 · **Stable release:** —
+**Source version:** 4.0.162 · **Updated:** 2026-12-31 · **Stable release:** —
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
 
-**Technologies:** JavaScript · Python · pywebview · Languages: JavaScript, Python, CSS, HTML, Batchfile, PowerShell · **License:** —
+- 4.0.162 - 2026-12-10 — Актуализирован официальный веб-адрес ZeTer OS: https://dkoles.com/zeteros/index.html. Инструкции uCoz, ссылки приложения, сборщик и тестовые пути согласованы. Пользовательские данные не мигрируются автоматически.
+- 4.0.161 - 2026-12-09 — Устаревший Google Drive OAuth, сервер синхронизации, Native Bridge и неиспользуемые уведомления. Локальные ZIP и существующие вложения сохранены; данные пользователей не удаляются.
 
-**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335">success</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Technical review</a>
+**Technologies:** JavaScript · Python · pywebview · Languages: JavaScript, Python, CSS, HTML, Batchfile · **License:** —
+
+**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-OS/actions/runs/52989728079">success</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Technical review</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg" alt="ZeTer OS — screenshot 1" width="100%"></a>
 
@@ -212,17 +272,20 @@ Local-first workspace with windows, tasks and files.
 
 Local-first CRM, orders, invoices and cash-flow forecasting.
 
-<a href="https://dkoles.com/portfolio/bizpilot/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://dkoles.com/portfolio/bizpilot/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Web application · **Status:** Source code
 
-**Source version:** 43c600d0 · **Updated:** 2026-12-09
+**Source version:** 27e99213 · **Updated:** 2026-12-31
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
 
-**Technologies:** JavaScript · localStorage · Languages: JavaScript, HTML, CSS, Shell · **License:** —
+- 2026-09-25 — Восстановление расчёта денежных потоков — Найдена реальная startup-регрессия через новый headless browser smoke: dashboard падал на cashflowForecast is not defined.
+- 2026-09-25 — Проверка запуска в браузере — Startup BizPilot теперь выставляет data-bizpilot-boot=&quot;ready&quot; только после завершения синхронной инициализации приложения.
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BizPilot/actions/runs/48271411928">success</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a>
+**Technologies:** JavaScript · localStorage · Languages: JavaScript, HTML, CSS, Shell, Python · **License:** —
+
+**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BizPilot/actions/runs/52989279677">success</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a>
 
 ---
 
@@ -230,17 +293,20 @@ Local-first CRM, orders, invoices and cash-flow forecasting.
 
 Job aggregation, filtering, deduplication and export.
 
-<a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows · **Status:** Pre-release only in snapshot
 
-**Source version:** 9a7835e4 · **Updated:** 2026-12-09 · **Stable release:** —
+**Source version:** 4.9 · **Updated:** 2026-12-31 · **Stable release:** —
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
+
+- 4.9 — Пользовательский результат: переходы между страницами поиска Belmeta сохраняют профессию; улучшается получение работодателей и выбор местоположения, не добавляются посторонние вакансии.
+- 4.8 — Пользовательский результат: больше корректно найденных работодателей и страниц вакансий при изменении структуры сайтов.
 
 **Technologies:** Python · Tkinter · Excel · Languages: Python, PowerShell, Batchfile · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 1 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462">success</a>
+**Stars:** 0 · **Release asset downloads:** 1 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876848">success</a>
 
 ---
 
@@ -250,17 +316,20 @@ Job aggregation, filtering, deduplication and export.
 
 Windows crash investigation with confidence-rated diagnostic hypotheses.
 
-<a href="https://github.com/zeter1/BSOD-Investigator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/BSOD-Investigator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows · **Status:** Pre-release only in snapshot
 
-**Source version:** 23057d2c · **Updated:** 2026-12-09 · **Stable release:** —
+**Source version:** 1.6.0 · **Updated:** 2026-12-31 · **Stable release:** —
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
+
+- 1.6.0 — Пользовательский результат: старая история синих экранов восстанавливается без уничтожения предыдущих анализов; неоднозначные старые записи не должны искусственно повышать уверенность в виновнике.
+- 1.5.0 — Пользовательский результат: хронология перед сбоем и состояние дампа становятся понятнее; два файла одного сбоя не считаются двумя независимыми авариями.
 
 **Technologies:** Python · WinDbg/CDB · Event Log · Languages: Python, Batchfile · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539">success</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a>
+**Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493">success</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a>
 
 ---
 
@@ -268,17 +337,17 @@ Windows crash investigation with confidence-rated diagnostic hypotheses.
 
 Windows session locking and sleep prevention during background work.
 
-<a href="https://github.com/zeter1/Windows-PC-Locker/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://github.com/zeter1/Windows-PC-Locker/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Windows · **Status:** Pre-release only in snapshot
 
-**Source version:** 6dd56aa4 · **Updated:** 2026-12-09 · **Stable release:** —
+**Source version:** 7b816ea1 · **Updated:** 2026-12-31 · **Stable release:** —
 
 **What's new:** See the project history using the button above.
 
 **Technologies:** Python · WinAPI · WTS · Languages: Python, PowerShell, Batchfile · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786">success</a>
+**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118663">success</a>
 
 ---
 
@@ -288,19 +357,27 @@ Windows session locking and sleep prevention during background work.
 
 3D racing, car combat, AI opponents and replay.
 
-<a href="https://dkoles.com/Games/cyber-race/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://dkoles.com/Games/cyber-race/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Browser game · **Status:** Source code
 
-**Source version:** 3f03acb1 · **Updated:** 2026-12-09
+**Source version:** a0665b5e · **Updated:** 2026-12-31
 
 **What's new:** See the project history using the button above.
 
-**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, CSS, HTML · **License:** —
+**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, CSS, HTML, Python · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319">success</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a>
+**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/CYBER-RACE/actions/runs/52989285558">success</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE — screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/02-machine-gun-tracers.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/02-machine-gun-tracers.jpg" alt="CYBER RACE — screenshot 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/03-homing-rocket-in-flight.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/03-homing-rocket-in-flight.jpg" alt="CYBER RACE — screenshot 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/04-rocket-impact-explosion.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/04-rocket-impact-explosion.jpg" alt="CYBER RACE — screenshot 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/05-neon-drift-smoke.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/05-neon-drift-smoke.jpg" alt="CYBER RACE — screenshot 5" width="100%"></a>
 
 ---
 
@@ -308,19 +385,30 @@ Windows session locking and sleep prevention during background work.
 
 Browser-based team 3D FPS with AI bots.
 
-<a href="https://dkoles.com/Games/ZAP_ZONE/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/commits/main"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+<a href="https://dkoles.com/Games/ZAP_ZONE/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
 **Platform:** Browser game · **Status:** Source code
 
-**Source version:** 22e64fd7 · **Updated:** 2026-12-09
+**Source version:** v22.2 · **Updated:** 2026-12-31
 
-**What's new:** See the project history using the button above.
+**What's new** (original changelog):
+
+- Unreleased — 2026-10-01 — Исправлено: плоские cloud/near/far/wisp и inside-картинки заменены мировым3D-объёмом с постепенным ростом, движущейся плотностью, внутренними тенями и рассеиванием. Пол/крыша ограничивают нижнюю границу; глубина сцены от…
+- v22.2 — 2026-09-25 — добавлено реальное время вскидывания после смены оружия;
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563">success</a>
+**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/52988337343">success</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE — screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg" alt="ZAP ZONE — screenshot 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/03-rocket-launch.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/03-rocket-launch.jpg" alt="ZAP ZONE — screenshot 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/04-bomb-explosion.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/04-bomb-explosion.jpg" alt="ZAP ZONE — screenshot 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/05-smoke-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/05-smoke-firefight.jpg" alt="ZAP ZONE — screenshot 5" width="100%"></a>
 
 ---
 
@@ -332,7 +420,7 @@ Browser-based team 3D FPS with AI bots.
 
 **Platform:** Browser game · **Status:** Source code
 
-**Source version:** 2026.12.30-improved · **Updated:** 2026-12-30
+**Source version:** 2026.12.30-improved · **Updated:** 2026-12-31
 
 **What's new** (original changelog):
 
@@ -341,21 +429,23 @@ Browser-based team 3D FPS with AI bots.
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML · **License:** —
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ForestHunter/actions/runs/52813491741">failure</a>
+**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ForestHunter/actions/runs/52988331422">failure</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter — screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter — screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/coast-akm.jpg" alt="Forest Hunter — screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/coast-akm.jpg" alt="Forest Hunter — screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter — screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter — screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter — screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter — screenshot 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter — screenshot 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter — screenshot 5" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter — screenshot 6" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter — screenshot 6" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg" alt="Forest Hunter — screenshot 7" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/menu-forest.jpg" alt="Forest Hunter — screenshot 7" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter — screenshot 8" width="100%"></a>
 
 ---
 
