@@ -41,7 +41,14 @@ for f in ['README.md', 'README_EN.md']:
     headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
     assert len(headings) == len(projects) and set(headings) == set(projects), (f, 'complete project headings')
     for repo in projects:
-        assert f'href="https://github.com/zeter1/{repo}/releases"' in text, (f,repo)
+        card = next((p for p in data['projects'] if p['repo'] == repo), {})
+        kind = card.get('kind', 'source')
+        if kind in ('desktop', 'hybrid'):
+            assert f'href="https://github.com/zeter1/{repo}/releases"' in text, (f,repo)
+        card_meta = json.loads((root / 'data/cards.json').read_text(encoding='utf-8'))['projects'].get(repo, {})
+        if kind in ('web', 'game', 'hybrid') and card_meta.get('main') is True:
+            assert f'href="https://github.com/zeter1/{repo}/archive/refs/heads/main.zip"' in text, (f,repo)
+        assert ('Что нового' if lang == 'ru' else "What's new") in text, f
         assert f'href="https://github.com/zeter1/{repo}"' in text, (f,repo)
 print(f'Validated local links, SVG XML and {len(projects)} bilingual project sections')
 

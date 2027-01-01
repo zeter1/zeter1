@@ -36,7 +36,8 @@
       "en": "Layered image editor with masks and color management.",
       "demo": "https://dkoles.com/servisi/PhotoEditor/index.html",
       "screenshot": null,
-      "evidence": "https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md"
+      "evidence": "https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md",
+      "kind": "web"
     },
     {
       "repo": "zeter-video-editor",
@@ -47,7 +48,8 @@
       "en": "Multitrack video editor for Windows; see the repository for development status and features.",
       "demo": "",
       "screenshot": null,
-      "evidence": "https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md"
+      "evidence": "https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md",
+      "kind": "desktop"
     },
     {
       "repo": "zeter-screen-recorder",
@@ -58,18 +60,20 @@
       "en": "Screen and audio recording, screenshots and capture recovery.",
       "demo": "",
       "screenshot": "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/screenshots/01-screen-recording.png",
-      "evidence": "https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json"
+      "evidence": "https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json",
+      "kind": "desktop"
     },
     {
       "repo": "ZeTer-Video-Translator",
       "name": "ZeTer Video Translator",
       "category": "speech",
-      "stack": "Python · Whisper · TTS · FFmpeg",
-      "ru": "Перевод и озвучивание видео; Pause Sync, очередь и checkpoints.",
-      "en": "Video translation and dubbing; Pause Sync, queue and checkpoints.",
+      "stack": "Python · Whisper · TinyASR · TTS · FFmpeg",
+      "ru": "Распознавание речи, перевод, озвучивание видео и создание субтитров с синхронизацией Pause Sync.",
+      "en": "Speech recognition, translation, video dubbing and subtitles with Pause Sync.",
       "demo": "",
       "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/02f235c8f637e2fbfd3fc96c2f3c87c582992908/docs/screenshots/home.png",
-      "evidence": "https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md"
+      "evidence": "https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md",
+      "kind": "desktop"
     },
     {
       "repo": "ZeTer-OS",
@@ -80,7 +84,8 @@
       "en": "Local-first workspace with windows, tasks and files.",
       "demo": "https://dkoles.com/zeteros/index.html",
       "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg",
-      "evidence": "https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md"
+      "evidence": "https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md",
+      "kind": "hybrid"
     },
     {
       "repo": "CYBER-RACE",
@@ -91,7 +96,8 @@
       "en": "3D racing, car combat, AI opponents and replay.",
       "demo": "https://dkoles.com/Games/cyber-race/index.html",
       "screenshot": "https://raw.githubusercontent.com/zeter1/CYBER-RACE/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/screenshots/01-nitro-overtake.jpg",
-      "evidence": "https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md"
+      "evidence": "https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md",
+      "kind": "game"
     },
     {
       "repo": "ZeTer-VoiceFlow",
@@ -102,7 +108,8 @@
       "en": "Local dictation and text insertion into the active Windows field.",
       "demo": "",
       "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/main/docs/Screenshots/01-dictation.png",
-      "evidence": "https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md"
+      "evidence": "https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md",
+      "kind": "desktop"
     },
     {
       "repo": "BSOD-Investigator",
@@ -113,7 +120,8 @@
       "en": "Windows crash investigation with confidence-rated diagnostic hypotheses.",
       "demo": "",
       "screenshot": null,
-      "evidence": "https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md"
+      "evidence": "https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md",
+      "kind": "desktop"
     },
     {
       "repo": "BizPilot",
@@ -124,7 +132,8 @@
       "en": "Local-first CRM, orders, invoices and cash-flow forecasting.",
       "demo": "https://dkoles.com/portfolio/bizpilot/index.html",
       "screenshot": null,
-      "evidence": "https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js"
+      "evidence": "https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js",
+      "kind": "web"
     },
     {
       "repo": "ZAP-ZONE",
@@ -135,7 +144,8 @@
       "en": "Browser-based team 3D FPS with AI bots.",
       "demo": "https://dkoles.com/Games/ZAP_ZONE/index.html",
       "screenshot": "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/831357ce8fb257f737fb9ac1ae50a44cda29b19e/docs/screenshots/01-rifle-firefight.jpg",
-      "evidence": null
+      "evidence": null,
+      "kind": "game"
     },
     {
       "repo": "ForestHunter",
@@ -155,7 +165,8 @@
         "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/forest-arsenal.jpg",
         "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/taiga-shop.jpg",
         "https://raw.githubusercontent.com/zeter1/ForestHunter/72829e7423498d72adb04ae9ab33ede7f113c964/docs/screenshots/menu-forest.jpg"
-      ]
+      ],
+      "kind": "game"
     },
     {
       "repo": "ZeTer-Voice",
@@ -166,7 +177,8 @@
       "en": "Text-to-speech and MP3 export on Windows.",
       "demo": "",
       "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/cbe5869325763bd906370077ec50390542e27206/docs/screenshots/zeter-voice-editor-20261123.jpg",
-      "evidence": null
+      "evidence": null,
+      "kind": "desktop"
     },
     {
       "repo": "ZeTer-Video-Downloader",
@@ -177,7 +189,8 @@
       "en": "Queued video and audio downloads and processing.",
       "demo": "",
       "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/e27ca021ceb150c4165e1c7383eb4c0c2f7d7f03/docs/screenshots/download-queue.jpg",
-      "evidence": null
+      "evidence": null,
+      "kind": "desktop"
     },
     {
       "repo": "ZeTer-Media-Converter",
@@ -188,7 +201,8 @@
       "en": "Media conversion, merging and output verification.",
       "demo": "",
       "screenshot": null,
-      "evidence": "https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md"
+      "evidence": "https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md",
+      "kind": "desktop"
     },
     {
       "repo": "Windows-PC-Locker",
@@ -199,7 +213,8 @@
       "en": "Windows session locking and sleep prevention during background work.",
       "demo": "",
       "screenshot": null,
-      "evidence": null
+      "evidence": null,
+      "kind": "desktop"
     },
     {
       "repo": "Vacancy-Parser-Pro",
@@ -210,7 +225,8 @@
       "en": "Job aggregation, filtering, deduplication and export.",
       "demo": "",
       "screenshot": null,
-      "evidence": null
+      "evidence": null,
+      "kind": "desktop"
     }
   ]
 }

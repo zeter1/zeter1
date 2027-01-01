@@ -1,0 +1,522 @@
+{
+  "asOf": "2026-12-31",
+  "projects": {
+    "ZeTer-Photo-Editor": {
+      "sha": "3f8f750f997834c5e2985758d23462d37dfbd6a0",
+      "updated": "2026-12-09",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "latest": null,
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48345066050"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 0,
+      "issues": 0,
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "Python",
+        "HTML",
+        "Shell",
+        "Batchfile"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "zeter-video-editor": {
+      "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
+      "updated": "2026-12-09",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "latest": null,
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 0,
+      "issues": 1,
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "CSS",
+        "JavaScript",
+        "PowerShell",
+        "HTML"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "zeter-screen-recorder": {
+      "sha": "c369dd7473d7596e01fddfa09f4572c93795664e",
+      "updated": "2026-12-26",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "v109",
+        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/v109",
+        "prerelease": false
+      },
+      "stable": {
+        "tag": "v109",
+        "url": "https://github.com/zeter1/zeter-screen-recorder/releases/tag/v109",
+        "prerelease": false
+      },
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/51930587767"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 5,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "PowerShell",
+        "Batchfile"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "ZeTer-Video-Translator": {
+      "sha": "5c785fda784282b4850b5f8cf1fafc86a7318ff8",
+      "updated": "2026-12-31",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-d7d8086",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-d7d8086",
+        "prerelease": false
+      },
+      "stable": {
+        "tag": "build-d7d8086",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/releases/tag/build-d7d8086",
+        "prerelease": false
+      },
+      "ci": {
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/52972416131"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 11,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "CSS",
+        "Batchfile"
+      ],
+      "changelog": "CHANGELOG.md",
+      "entries": [
+        {
+          "title": "2026-12-31 — 2026.12.31.44 · Безопасное завершение Tcl/Tk",
+          "date": "2026-12-31",
+          "version": "2026.12.31.44",
+          "excerpt": "Наблюдатель диагностики больше не удерживает App/Tk через bound callback; получает только неизменяемый JSON-снимок очереди, подготовленный GUI с неблокирующей блокировкой. При недоступной очереди сохраняется последний сн…"
+        },
+        {
+          "title": "2026-12-31 — 2026.12.31.43 · Хранение журналов",
+          "date": "2026-12-31",
+          "version": "2026.12.31.43",
+          "excerpt": "Лимит структурированной диагностики увеличен с 80 до 300 уникальных сессий; срок хранения остаётся 120 дней. Части одной сессии за разные даты считаются вместе. Политика обычных текстовых журналов не изменена."
+        }
+      ],
+      "version": "2026.12.31.44"
+    },
+    "ZeTer-OS": {
+      "sha": "8984a69dd3b3b2ec6fbee50e167b7b5045ba34b6",
+      "updated": "2026-12-10",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-f59d531433db0bd4da81e94ac16febffced09416-48344376801-1",
+        "url": "https://github.com/zeter1/ZeTer-OS/releases/tag/build-f59d531433db0bd4da81e94ac16febffced09416-48344376801-1",
+        "prerelease": true
+      },
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/48571642335"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 3,
+      "issues": 0,
+      "languages": [
+        "JavaScript",
+        "Python",
+        "CSS",
+        "HTML",
+        "Batchfile",
+        "PowerShell"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "CYBER-RACE": {
+      "sha": "3f03acb1cbf31479ffe4d8ba52f5c169b835b1a2",
+      "updated": "2026-12-09",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "latest": null,
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/CYBER-RACE/actions/runs/48271882319"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 0,
+      "issues": 0,
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "ZeTer-VoiceFlow": {
+      "sha": "36566433b0f62719bf7e1719064a1b7556deb4cf",
+      "updated": "2026-12-26",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-3656643",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/releases/tag/build-3656643",
+        "prerelease": false
+      },
+      "stable": {
+        "tag": "build-3656643",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/releases/tag/build-3656643",
+        "prerelease": false
+      },
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/51934026003"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 3,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "BSOD-Investigator": {
+      "sha": "23057d2c75a147b5d3fc80d22a1a4a1fbb263a18",
+      "updated": "2026-12-09",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-14e9327",
+        "url": "https://github.com/zeter1/BSOD-Investigator/releases/tag/build-14e9327",
+        "prerelease": true
+      },
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/48274614539"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 9,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "Batchfile"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "BizPilot": {
+      "sha": "43c600d092af5db3f420aca2fc3d66ca72082645",
+      "updated": "2026-12-09",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "latest": null,
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/BizPilot/actions/runs/48271411928"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 0,
+      "issues": 0,
+      "languages": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Shell"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "ZAP-ZONE": {
+      "sha": "22e64fd707ae01ecce2072b4c3d6576a3d852fd8",
+      "updated": "2026-12-09",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "latest": null,
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZAP-ZONE/actions/runs/48270814563"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 0,
+      "issues": 0,
+      "languages": [
+        "JavaScript",
+        "Python",
+        "CSS",
+        "HTML"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "ForestHunter": {
+      "sha": "320df0c377c740c269fb99f97bad2202b7009ad9",
+      "updated": "2026-12-30",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "latest": null,
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/52813491741"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 0,
+      "issues": 0,
+      "languages": [
+        "JavaScript",
+        "Python",
+        "CSS",
+        "HTML"
+      ],
+      "changelog": "CHANGELOG.md",
+      "entries": [
+        {
+          "title": "2026-12-30T20:32:00+03:00 — 2026.12.30-improved / R137 (тайники егерей и воздушные грузы)",
+          "date": null,
+          "version": "2026.12.30-improved",
+          "excerpt": "На острове появились 15 видов тайников с пятью уровнями редкости. В начале охоты размещаются семь тайников, всего на карте может быть до 15. Подойдите на 2,5 м, посмотрите на тайник и нажмите E. Если клавиша занята, испо…"
+        },
+        {
+          "title": "2026-12-30T15:10:16+03:00 — 2026.12.30-improved / R136 (подсказка Opera и стрельба из «Бизона»)",
+          "date": null,
+          "version": "2026.12.30-improved",
+          "excerpt": "В Opera перед выходом на охоту и в «Управлении» доступна памятка о жестах мышью. Ссылку на раздел настроек можно скопировать. Подсказка содержит снимок с выключенным переключателем и ссылку на справку."
+        }
+      ],
+      "version": "2026.12.30-improved"
+    },
+    "ZeTer-Voice": {
+      "sha": "fdb1f29683ed20e176f62f56edb7af0ff8309a7f",
+      "updated": "2026-12-25",
+      "language": "Python",
+      "stars": 1,
+      "forks": 1,
+      "latest": {
+        "tag": "build-6e1375b",
+        "url": "https://github.com/zeter1/ZeTer-Voice/releases/tag/build-6e1375b",
+        "prerelease": false
+      },
+      "stable": {
+        "tag": "build-6e1375b",
+        "url": "https://github.com/zeter1/ZeTer-Voice/releases/tag/build-6e1375b",
+        "prerelease": false
+      },
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/51754076511"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 2,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "Batchfile"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "ZeTer-Video-Downloader": {
+      "sha": "3efd49d4ebaa82be812bd652f2a8098a58f1e701",
+      "updated": "2026-12-26",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-3efd49d",
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3efd49d",
+        "prerelease": false
+      },
+      "stable": {
+        "tag": "build-3efd49d",
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/releases/tag/build-3efd49d",
+        "prerelease": false
+      },
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/51988144014"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 6,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "Batchfile"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "ZeTer-Media-Converter": {
+      "sha": "13bdd857257c3b711a4780aff7b849f6ba48e276",
+      "updated": "2026-12-17",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "v3.3.6",
+        "url": "https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.6",
+        "prerelease": false
+      },
+      "stable": {
+        "tag": "v3.3.6",
+        "url": "https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.6",
+        "prerelease": false
+      },
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/49991399884"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 9,
+      "issues": 0,
+      "languages": [
+        "Python"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "Windows-PC-Locker": {
+      "sha": "6dd56aa43deb14b0ffa74431eec2df2c5aa382a6",
+      "updated": "2026-12-09",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-5dc6558",
+        "url": "https://github.com/zeter1/Windows-PC-Locker/releases/tag/build-5dc6558",
+        "prerelease": true
+      },
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/Windows-PC-Locker/actions/runs/48269215786"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 3,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "PowerShell",
+        "Batchfile"
+      ],
+      "changelog": null,
+      "entries": []
+    },
+    "Vacancy-Parser-Pro": {
+      "sha": "9a7835e480925473522972df9ca257af3ae20024",
+      "updated": "2026-12-09",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "latest": {
+        "tag": "build-0560f78",
+        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/releases/tag/build-0560f78",
+        "prerelease": true
+      },
+      "stable": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/48274670462"
+      },
+      "branch": "main",
+      "main": true,
+      "releaseKnown": true,
+      "downloads": 1,
+      "issues": 0,
+      "languages": [
+        "Python",
+        "PowerShell",
+        "Batchfile"
+      ],
+      "changelog": null,
+      "entries": []
+    }
+  }
+}
