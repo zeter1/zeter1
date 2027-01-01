@@ -23,8 +23,6 @@
 
 [Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram-группа](https://t.me/zeterchat)
 
-[Выбрать программу](USER_GUIDE.md) · [Технический обзор 5/15/30 мин](REVIEW_GUIDE.md) · [Инженерные доказательства](docs/EVIDENCE.md) · [Карта проектов](PROJECTS.md)
-
 ## Экосистема ZeTer
 
 Каталог публичных разработок ZeTer. Программы скачиваются через Releases (стабильные сборки - в Assets), веб-приложения и игры - ZIP ветки main. Версии исходников и стабильных релизов различаются. Карточки обновляются по данным GitHub; скриншоты взяты из репозиториев. Срез карточек: **2027-01-01**.
@@ -419,6 +417,11 @@ Local-first CRM, заказы, счета и прогноз денежного �
 [Подробные показатели всех проектов, источники и ограничения](docs/DASHBOARD.md) · [Публичная активность GitHub](https://github.com/zeter1?tab=overview)
 
 ## Документация и контакты
+
+- [Выбрать программу](USER_GUIDE.md)
+- [Технический обзор 5/15/30 мин](REVIEW_GUIDE.md)
+- [Инженерные доказательства](docs/EVIDENCE.md)
+- [Карта проектов](PROJECTS.md)
 
 [Руководство пользователя](USER_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [Участие](CONTRIBUTING.md) · [История](CHANGELOG.md)
 
