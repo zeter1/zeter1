@@ -19,9 +19,18 @@ My goal is to create functional, reliable, and user-friendly software that solve
 
 **Contacts & social profiles**
 
-[Website & portfolio](https://dkoles.com/) · [Email](mailto:zeter11@gmail.com) · [Telegram](https://t.me/zeter1) · [LinkedIn](https://www.linkedin.com/in/zeter/)
-
-[Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram group](https://t.me/zeterchat)
+- [Website & portfolio](https://dkoles.com/)
+- [Email](mailto:zeter11@gmail.com)
+- [Telegram](https://t.me/zeter1)
+- [LinkedIn](https://www.linkedin.com/in/zeter/)
+- [Facebook](https://www.facebook.com/zeter1)
+- [VK](https://vk.ru/zeter1)
+- [Instagram](https://www.instagram.com/zeter1992/)
+- [TenChat](https://tenchat.ru/zeter)
+- [X](https://x.com/zeter1)
+- [Threads](https://www.threads.com/@zeter1992)
+- [OK](https://ok.ru/zeter1)
+- [Telegram group](https://t.me/zeterchat)
 
 ## My projects
 
@@ -506,6 +515,15 @@ Check release status, requirements and checksums. Do not disable Windows protect
 
 **Contacts & social profiles**
 
-[Website & portfolio](https://dkoles.com/) · [Email](mailto:zeter11@gmail.com) · [Telegram](https://t.me/zeter1) · [LinkedIn](https://www.linkedin.com/in/zeter/)
-
-[Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram group](https://t.me/zeterchat)
+- [Website & portfolio](https://dkoles.com/)
+- [Email](mailto:zeter11@gmail.com)
+- [Telegram](https://t.me/zeter1)
+- [LinkedIn](https://www.linkedin.com/in/zeter/)
+- [Facebook](https://www.facebook.com/zeter1)
+- [VK](https://vk.ru/zeter1)
+- [Instagram](https://www.instagram.com/zeter1992/)
+- [TenChat](https://tenchat.ru/zeter)
+- [X](https://x.com/zeter1)
+- [Threads](https://www.threads.com/@zeter1992)
+- [OK](https://ok.ru/zeter1)
+- [Telegram group](https://t.me/zeterchat)
