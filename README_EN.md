@@ -7,7 +7,15 @@
   <img src="assets/hero-en-light-v4.svg" alt="Dmitry Kolesnichenko — Web &amp; Software Developer" width="640">
 </picture>
 
-I build websites and web applications, Windows desktop software, multimedia tools and local AI solutions. My focus is architecture, data integrity, system integration and verifiable results.
+I develop websites, web applications, Windows desktop software, browser-based 3D games, and solutions powered by artificial intelligence.
+
+I build and evolve my own ZeTer software ecosystem: graphics and video editors, multimedia processing tools, speech recognition and synthesis, video translation, workflow automation, business management, and computer system diagnostics.
+
+I focus on software architecture, performance, intuitive interfaces, data integrity, integration of modern technologies, and local operation without mandatory reliance on cloud services wherever practical.
+
+My approach covers the entire software product lifecycle, from concept and design to implementation, testing, documentation, release, and ongoing improvement.
+
+My goal is to create functional, reliable, and user-friendly software that solves real problems for individuals and businesses.
 
 **Contacts & social profiles**
 
