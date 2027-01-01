@@ -31,7 +31,9 @@
 
 #### <a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a>
 
-Графический редактор со слоями, масками и управлением цветом.
+Многофункциональный браузерный графический редактор для обработки фотографий, ретуши, создания дизайна и работы с многослойными изображениями. Поддерживает слои, маски, цветокоррекцию, фильтры, эффекты, текстовые и векторные инструменты, работу с PSD/PSB и собственным форматом проектов.
+
+Включает инструменты удаления фона и объектов с использованием искусственного интеллекта, историю действий и восстановление несохранённых документов. Работает непосредственно в браузере без обязательной загрузки изображений на внешние серверы.
 
 <a href="https://dkoles.com/servisi/PhotoEditor/index.html"><img alt="Открыть в браузере" src="https://img.shields.io/badge/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip"><img alt="Скачать ZIP" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -49,7 +51,9 @@
 
 #### <a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a>
 
-Многодорожечный видеоредактор для Windows; статус и возможности разработки - в репозитории.
+Многодорожечный видеоредактор для Windows, ориентированный на создание видеороликов для YouTube, TikTok, Shorts, Reels и других платформ.
+
+Проект объединяет классические инструменты видеомонтажа, работу со звуковыми дорожками, переходами, текстом и цветокоррекцией с локальным искусственным интеллектом для создания субтитров, удаления пауз и поиска интересных фрагментов видео. Предусмотрено аппаратное ускорение. Проект проходит стабилизацию после реализации MVP; стабильный публичный релиз пока не подтверждён.
 
 <a href="https://github.com/zeter1/zeter-video-editor/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -69,7 +73,9 @@
 
 #### <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a>
 
-Запись экрана и звука, скриншоты, восстановление захвата.
+Многофункциональная программа для записи экрана, создания скриншотов, видеоинструкций, обучающих материалов и демонстрации программного обеспечения.
+
+Поддерживает запись отдельных областей и мониторов, микрофона и системного звука, аппаратное ускорение NVIDIA, горячие клавиши, подсветку курсора и графические аннотации. Встроенные инструменты позволяют обрезать видеозаписи, создавать GIF-анимации и управлять сохранёнными материалами без использования дополнительных программ.
 
 <a href="https://github.com/zeter1/zeter-screen-recorder/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -103,7 +109,9 @@
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a>
 
-Очередь загрузки и обработки видео и аудио.
+Программа для скачивания и автоматической обработки видео с YouTube, Vimeo и Dailymotion. Позволяет загружать множество видеороликов через единую очередь, сохранять их в MP4 с качеством до Full HD и автоматически создавать аудиофайлы MP3.
+
+Поддерживает параллельные загрузки, импорт списков видеороликов, скачивание доступных субтитров, объединение аудиофайлов, обнаружение дубликатов, повторную обработку проблемных загрузок и подробную диагностику ошибок. Доступность загрузок зависит от источника и сети.
 
 <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -125,7 +133,9 @@
 
 #### <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a>
 
-Конвертация, объединение и проверка медиарезультатов.
+Программа для пакетной конвертации и объединения видео- и аудиоматериалов. Позволяет преобразовывать видеозаписи в MP3, создавать продолжительные аудиокурсы и объединять несколько видеороликов в MP4 с настройкой качества изображения и звука.
+
+Поддерживает автоматический поиск файлов в папках, очереди обработки, разделение продолжительных записей на части до 10 часов, проверку готовых файлов и защиту ранее сохранённых результатов. Особенно полезна для обработки образовательных курсов, лекций, вебинаров и больших коллекций видеоматериалов.
 
 <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -147,7 +157,9 @@
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a>
 
-Распознавание речи, перевод, озвучивание видео и создание субтитров с синхронизацией Pause Sync.
+Программа для перевода иностранных видеоматериалов, создания озвучивания и субтитров с использованием технологий искусственного интеллекта.
+
+Выполняет локальное распознавание речи с помощью Whisper и TinyASR, подготавливает задания для ручного перевода в ChatGPT, Codex или Qwen, импортирует и проверяет полученные переводы. Поддерживает русское озвучивание, создание субтитров на выбранном языке, обработку нескольких видео и синхронизацию озвучивания с видеорядом по технологии Pause Sync. Подходит для образовательных курсов, лекций, интервью и технических демонстраций.
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -175,7 +187,9 @@
 
 #### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
-Локальная диктовка и вставка текста в активное окно Windows.
+Интеллектуальная система голосового ввода и обработки текста для Windows, позволяющая заменять ручной набор текста естественной речью.
+
+Поддерживает локальное распознавание речи с помощью Whisper и GigaAM, различные стили обработки текста, голосовые команды, пользовательские словари, шаблоны и автоматическую вставку текста в активное приложение. Включает встроенный текстовый редактор и возможность использования локального искусственного интеллекта. Подходит для подготовки документов, сообщений, статей, программных заданий и взаимодействия с AI-агентами.
 
 <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -209,7 +223,9 @@
 
 #### <a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a>
 
-Озвучивание текстов и экспорт MP3 на Windows.
+Программа для преобразования текста в речь, прослушивания текстовых материалов и создания аудиофайлов MP3.
+
+Поддерживает системные голоса Windows, локальные нейросетевые голоса Silero и онлайн-озвучивание Microsoft Edge TTS. Позволяет работать с несколькими текстами одновременно, открывать текстовые документы и захватывать выделенный текст из других приложений с помощью горячих клавиш. Предназначена для озвучивания статей, книг, заметок, сценариев и образовательных материалов.
 
 <a href="https://github.com/zeter1/ZeTer-Voice/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -243,7 +259,9 @@
 
 #### <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a>
 
-Local-first рабочее пространство с окнами, задачами и файлами.
+Универсальное цифровое рабочее пространство с интерфейсом операционной системы, объединяющее повседневные инструменты для организации работы и управления информацией.
+
+Включает рабочие столы, оконную систему, меню приложений, файловый менеджер, заметки, задачи, календарь и инструменты резервного копирования. Поддерживает локальное хранение пользовательских данных и персонализацию интерфейса. Доступно в браузере и в виде приложения для Windows; не заменяет саму операционную систему.
 
 <a href="https://dkoles.com/zeteros/index.html"><img alt="Открыть в браузере" src="https://img.shields.io/badge/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip"><img alt="Скачать ZIP" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20ZIP-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -265,7 +283,9 @@ Local-first рабочее пространство с окнами, задач�
 
 #### <a href="https://github.com/zeter1/BizPilot">BizPilot</a>
 
-Local-first CRM, заказы, счета и прогноз денежного потока.
+Комплексное браузерное приложение для управления малым бизнесом, предпринимательской деятельностью и работой с клиентами.
+
+Объединяет CRM, управление заказами, сделками, продажами, счетами, доходами и расходами, каталогом услуг и финансовой аналитикой. Включает прогнозирование денежного потока, календарь, заметки, напоминания и систему резервного копирования. Сохраняет данные локально в браузере без обязательного сервера. Предназначено для предпринимателей, фрилансеров и самостоятельных специалистов.
 
 <a href="https://dkoles.com/portfolio/bizpilot/index.html"><img alt="Открыть в браузере" src="https://img.shields.io/badge/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip"><img alt="Скачать ZIP" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -283,7 +303,9 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 #### <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a>
 
-Агрегирование вакансий, фильтрация, дедупликация и экспорт.
+Программа для автоматизированного поиска, сбора и анализа вакансий из нескольких интернет-источников.
+
+Поддерживает расширенную фильтрацию по профессии, местоположению, заработной плате, опыту, формату работы и дате публикации. Автоматически удаляет дубликаты, формирует статистику по источникам, сохраняет профили поиска и экспортирует результаты в Excel. Позволяет сократить время поиска работы, систематизировать предложения работодателей и анализировать рынок труда.
 
 <a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -305,7 +327,9 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 #### <a href="https://github.com/zeter1/BSOD-Investigator">BSOD Investigator</a>
 
-Расследование сбоев Windows с оценкой уверенности диагностических гипотез.
+Инженерный инструмент для диагностики системных сбоев Windows и расследования причин появления синего экрана смерти (BSOD).
+
+Анализирует дампы памяти через Microsoft CDB/WinDbg, системные журналы, сведения о драйверах и историю предыдущих сбоев. Сопоставляет диагностические данные, формирует гипотезы о возможных причинах неисправностей и оценивает степень уверенности в полученных результатах. Предназначен для системных администраторов, специалистов технической поддержки и пользователей, занимающихся диагностикой компьютеров.
 
 <a href="https://github.com/zeter1/BSOD-Investigator/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -325,7 +349,9 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 #### <a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a>
 
-Блокировка Windows и предотвращение сна во время фоновых задач.
+Системная утилита для блокировки компьютера с возможностью продолжения длительных фоновых процессов.
+
+Позволяет предотвращать автоматический переход компьютера в спящий режим во время загрузки файлов, обработки видео, выполнения вычислений и других продолжительных задач. Поддерживает защитный таймер и управление энергосбережением. Использует штатные механизмы безопасности Windows, не заменяя системный экран блокировки и не сохраняя пользовательские пароли.
 
 <a href="https://github.com/zeter1/Windows-PC-Locker/releases"><img alt="Скачать" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -347,7 +373,9 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 #### <a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a>
 
-3D-гонки, автомобильный бой, AI-соперники и replay.
+Динамичная браузерная 3D-игра, объединяющая автомобильные гонки, боевые соревнования и развитие транспортных средств.
+
+Игрок участвует в заездах и чемпионатах, соревнуется с AI-соперниками, использует вооружение, нитроускорение и различные бонусы. В игре представлены разнообразные трассы, гараж, несколько классов автомобилей, улучшения двигателя, шин и брони, контракты и игровые награды. Поддерживает клавиатуру, геймпад и сенсорное управление.
 
 <a href="https://dkoles.com/Games/cyber-race/index.html"><img alt="Играть в браузере" src="https://img.shields.io/badge/%D0%98%D0%B3%D1%80%D0%B0%D1%82%D1%8C%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip"><img alt="Скачать ZIP" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -375,7 +403,9 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 #### <a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a>
 
-Браузерный командный 3D FPS с AI-ботами.
+Тактический браузерный 3D-шутер от первого лица с командными сражениями в формате 5×5 и адаптивным искусственным интеллектом противников и союзников.
+
+Игровой процесс объединяет захват территорий, разнообразное вооружение, баллистику, командное взаимодействие и тактическое принятие решений. AI-персонажи используют укрытия, подавляющий огонь, фланговые манёвры и адаптируют своё поведение к действиям игрока. Одиночные матчи демонстрируют возможности сложных игровых систем на современных веб-технологиях.
 
 <a href="https://dkoles.com/Games/ZAP_ZONE/index.html"><img alt="Играть в браузере" src="https://img.shields.io/badge/%D0%98%D0%B3%D1%80%D0%B0%D1%82%D1%8C%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip"><img alt="Скачать ZIP" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -403,7 +433,9 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 #### <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a>
 
-3D-игра с контрактами, развитием персонажа и боссом.
+Атмосферная браузерная 3D-игра от первого лица, объединяющая охоту, выживание, исследование лесного мира, тактические сражения и развитие персонажа.
+
+Игрок исследует окружающий мир, выслеживает противников, выполняет контракты, собирает трофеи, торгует с NPC и приобретает вооружение и снаряжение. В игре реализованы экономика и репутация, развитие персонажа, различные типы противников с искусственным интеллектом, интерактивные здания, ловушки и динамические эффекты окружающей среды. Финальная цель - победить Альфа-вепря.
 
 <a href="https://dkoles.com/Games/ForestHunter/index.html"><img alt="Играть в браузере" src="https://img.shields.io/badge/%D0%98%D0%B3%D1%80%D0%B0%D1%82%D1%8C%20%D0%B2%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/archive/refs/heads/main.zip"><img alt="Скачать ZIP" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/blob/main/CHANGELOG.md"><img alt="Что нового" src="https://img.shields.io/badge/%D0%A7%D1%82%D0%BE%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter"><img alt="Репозиторий" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter#readme"><img alt="Инструкция" src="https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/issues"><img alt="Сообщить о проблеме" src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B5-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
