@@ -33,7 +33,7 @@ export function renderCatalog(projects,categories,lang,cards){
    if(desktop)actions.push(badge(u+"/releases",tr("Скачать","Download"),"22863a","github"));
    if(zip)actions.push(badge(zip,tr("Скачать ZIP","Download ZIP"),desktop?"59636e":"22863a"));
    if(!desktop&&!web&&m.branch)actions.push(badge(u+"/archive/refs/heads/"+encodeURIComponent(branch)+".zip",tr("Скачать исходники","Download source"),"59636e"));
-   actions.push(badge(m.changelog?`${u}/blob/${encodeURIComponent(branch)}/${m.changelog.split("/").map(encodeURIComponent).join("/")}`:u+"/commits/"+encodeURIComponent(branch),tr("Что нового","What's new"),"0969da"));
+   if(m.changelog)actions.push(badge(`${u}/blob/${encodeURIComponent(branch)}/${m.changelog.split("/").map(encodeURIComponent).join("/")}`,tr("Что нового","What's new"),"0969da"));
    actions.push(badge(u,tr("Репозиторий","Repository"),"59636e","github"),badge(u+"#readme",tr("Инструкция","Guide"),"59636e"));
    if(m.hasIssues!==false)actions.push(badge(u+"/issues",tr("Сообщить о проблеме","Report issue"),"59636e"));
    out+=actions.join(" ")+"\n\n";
@@ -43,7 +43,7 @@ export function renderCatalog(projects,categories,lang,cards){
    if(desktop)out+=` · **${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"—"}`;
    out+="\n\n";
    if(m.entries?.length){out+=`**${tr("Что нового","What's new")}**${!ru?" (original changelog)":""}:\n\n`;for(const e of m.entries.slice(0,2))out+=`- ${esc(e.title)}${e.excerpt?" — "+esc(e.excerpt):""}\n`;out+="\n";}
-   else out+=`**${tr("Что нового","What's new")}:** ${tr("Смотрите историю проекта по кнопке выше.","See the project history using the button above.")}\n\n`;
+   else out+=`**${tr("Что нового","What's new")}:** ${(m.changelog?tr("Смотрите историю проекта по кнопке выше.","See the project history using the button above."):tr("Журнал изменений не подтверждён.","Changelog not verified."))}\n\n`;
    out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}${m.languages?.length?" · "+tr("Языки","Languages")+": "+esc(m.languages.join(", ")):""} · **${tr("Лицензия","License")}:** ${esc(m.license??"—")}\n\n`;
    const ci=m.ci?link(m.ci.url??u+"/actions",m.ci.status==="completed"?(m.ci.conclusion??"unknown"):m.ci.status):"—";
    out+=`**${tr("Звёзды","Stars")}:** ${stat(m.stars)} · **${tr("Скачивания файлов релизов","Release asset downloads")}:** ${stat(m.downloads)} · **${tr("Открытые Issues","Open issues")}:** ${stat(m.issues)} · **CI / HEAD:** ${ci}${p.evidence?" · "+link(p.evidence,tr("Технический обзор","Technical review")):""}\n\n`;
