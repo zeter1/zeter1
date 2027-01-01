@@ -96,19 +96,19 @@ Record selected regions or monitors, microphone and system audio, with NVIDIA ha
 
 <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.webp" alt="ZeTer Screen Recorder - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/01-screen-recording.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/01-screen-recording.webp" alt="ZeTer Screen Recorder - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.png" alt="ZeTer Screen Recorder - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/02-recent-recordings.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/02-recent-recordings.png" alt="ZeTer Screen Recorder - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.webp" alt="ZeTer Screen Recorder - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/02-recent-recordings.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/02-recent-recordings.webp" alt="ZeTer Screen Recorder - screenshot 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/03-settings.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/03-settings.png" alt="ZeTer Screen Recorder - screenshot 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/03-settings.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/03-settings.png" alt="ZeTer Screen Recorder - screenshot 5" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/04-about.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/04-about.png" alt="ZeTer Screen Recorder - screenshot 6" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/04-about.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/04-about.png" alt="ZeTer Screen Recorder - screenshot 6" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/05-recording-overlay.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/05-recording-overlay.webp" alt="ZeTer Screen Recorder - screenshot 7" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/05-recording-overlay.webp"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/05-recording-overlay.webp" alt="ZeTer Screen Recorder - screenshot 7" width="100%"></a>
 
 ---
 
@@ -130,7 +130,7 @@ Features include parallel downloads, video list import, available subtitles, aud
 
 **Technologies:** Python · yt-dlp · FFmpeg · Languages: Python, Batchfile
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - screenshot 1" width="100%"></a>
 
 ---
 
@@ -178,13 +178,13 @@ It performs local speech recognition with Whisper or TinyASR, prepares tasks for
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/home.png" alt="ZeTer Video Translator - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/home.png" alt="ZeTer Video Translator - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/editor.png" alt="ZeTer Video Translator - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/editor.png" alt="ZeTer Video Translator - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/light.png" alt="ZeTer Video Translator - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/light.png" alt="ZeTer Video Translator - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/voices.png" alt="ZeTer Video Translator - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/voices.png" alt="ZeTer Video Translator - screenshot 4" width="100%"></a>
 
 ---
 
@@ -208,19 +208,19 @@ It supports local Whisper and GigaAM speech recognition, multiple text styles, v
 
 <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/02-editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/02-editor.png" alt="ZeTer VoiceFlow - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/02-editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/02-editor.png" alt="ZeTer VoiceFlow - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/03-models.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/03-models.png" alt="ZeTer VoiceFlow - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/03-models.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/03-models.png" alt="ZeTer VoiceFlow - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/04-dictionary.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/04-dictionary.png" alt="ZeTer VoiceFlow - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/04-dictionary.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/04-dictionary.png" alt="ZeTer VoiceFlow - screenshot 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/05-commands.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/05-commands.png" alt="ZeTer VoiceFlow - screenshot 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/05-commands.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/05-commands.png" alt="ZeTer VoiceFlow - screenshot 5" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/06-compact.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/06-compact.png" alt="ZeTer VoiceFlow - screenshot 6" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/06-compact.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/06-compact.png" alt="ZeTer VoiceFlow - screenshot 6" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/07-settings.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/07-settings.png" alt="ZeTer VoiceFlow - screenshot 7" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/07-settings.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/07-settings.png" alt="ZeTer VoiceFlow - screenshot 7" width="100%"></a>
 
 ---
 
@@ -242,17 +242,17 @@ It supports Windows system voices, local Silero neural voices and online Microso
 
 **Technologies:** Python · Windows SAPI · FFmpeg · Languages: Python, Batchfile
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg" alt="ZeTer Voice - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261120.jpg" alt="ZeTer Voice - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261120.jpg" alt="ZeTer Voice - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-engines-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-engines-20261120.jpg" alt="ZeTer Voice - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261123.jpg" alt="ZeTer Voice - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-engines-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-engines-20261123.jpg" alt="ZeTer Voice - screenshot 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261120.jpg" alt="ZeTer Voice - screenshot 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-settings-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-settings-20261120.jpg" alt="ZeTer Voice - screenshot 5" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261123.jpg" alt="ZeTer Voice - screenshot 6" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-settings-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-settings-20261123.jpg" alt="ZeTer Voice - screenshot 6" width="100%"></a>
 
 ---
 
@@ -386,15 +386,15 @@ Compete in races and championships against AI opponents using weapons, nitro boo
 
 <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/02-machine-gun-tracers.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/02-machine-gun-tracers.jpg" alt="CYBER RACE - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/02-machine-gun-tracers.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/02-machine-gun-tracers.jpg" alt="CYBER RACE - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/03-homing-rocket-in-flight.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/03-homing-rocket-in-flight.jpg" alt="CYBER RACE - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/03-homing-rocket-in-flight.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/03-homing-rocket-in-flight.jpg" alt="CYBER RACE - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/04-rocket-impact-explosion.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/04-rocket-impact-explosion.jpg" alt="CYBER RACE - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/04-rocket-impact-explosion.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/04-rocket-impact-explosion.jpg" alt="CYBER RACE - screenshot 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/05-neon-drift-smoke.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/05-neon-drift-smoke.jpg" alt="CYBER RACE - screenshot 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/05-neon-drift-smoke.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/05-neon-drift-smoke.jpg" alt="CYBER RACE - screenshot 5" width="100%"></a>
 
 ---
 
@@ -414,15 +414,15 @@ Gameplay combines zone capture, varied weapons, ballistics, teamwork and tactica
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML
 
-<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg" alt="ZAP ZONE - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/02-plasma-fire.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/02-plasma-fire.jpg" alt="ZAP ZONE - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/03-rocket-launch.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/03-rocket-launch.jpg" alt="ZAP ZONE - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/03-rocket-launch.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/03-rocket-launch.jpg" alt="ZAP ZONE - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/04-bomb-explosion.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/04-bomb-explosion.jpg" alt="ZAP ZONE - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/04-bomb-explosion.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/04-bomb-explosion.jpg" alt="ZAP ZONE - screenshot 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/05-smoke-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/05-smoke-firefight.jpg" alt="ZAP ZONE - screenshot 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/05-smoke-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/05-smoke-firefight.jpg" alt="ZAP ZONE - screenshot 5" width="100%"></a>
 
 ---
 
@@ -442,21 +442,21 @@ Explore the world, track enemies, complete contracts, collect trophies, trade wi
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/coast-akm.jpg" alt="Forest Hunter - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/coast-akm.jpg" alt="Forest Hunter - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter - screenshot 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter - screenshot 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter - screenshot 5" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter - screenshot 6" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter - screenshot 6" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/menu-forest.jpg" alt="Forest Hunter - screenshot 7" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/menu-forest.jpg" alt="Forest Hunter - screenshot 7" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter - screenshot 8" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter - screenshot 8" width="100%"></a>
 
 ---
 

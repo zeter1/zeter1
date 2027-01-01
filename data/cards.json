@@ -2,10 +2,10 @@
   "asOf": "2027-01-01",
   "projects": {
     "BSOD-Investigator": {
-      "sha": "73429a0ac1fcbbb3f668012116e79d774dac08d2",
+      "sha": "c95c4a70466271faa7eb3b2c7f133b1327b66ce9",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:11:04Z",
+      "updated": "2027-01-01T13:10:45Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -26,7 +26,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493"
+        "url": "https://github.com/zeter1/BSOD-Investigator/actions/runs/53143143061"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -47,10 +47,10 @@
       "screenshots": []
     },
     "BizPilot": {
-      "sha": "27e99213cf350808fd8d134f3f5da48523ec2c44",
+      "sha": "dabde0fa205881da471015bb51896703b54a8e23",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:18:46Z",
+      "updated": "2027-01-01T13:11:32Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -70,7 +70,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/BizPilot/actions/runs/52989279677"
+        "url": "https://github.com/zeter1/BizPilot/actions/runs/53143233475"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -91,10 +91,10 @@
       "screenshots": []
     },
     "CYBER-RACE": {
-      "sha": "a0665b5e3585b1cfa5a756eb3e5a07f40511c82b",
+      "sha": "2016c7f901957b9d2f5a14cd1e9896a1253cbb83",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:18:47Z",
+      "updated": "2027-01-01T13:12:16Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -113,24 +113,24 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/CYBER-RACE/actions/runs/52989285558"
+        "url": "https://github.com/zeter1/CYBER-RACE/actions/runs/53143317392"
       },
       "changelog": "CHANGELOG.md",
       "entries": [],
       "version": null,
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg",
-        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/02-machine-gun-tracers.jpg",
-        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/03-homing-rocket-in-flight.jpg",
-        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/04-rocket-impact-explosion.jpg",
-        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/05-neon-drift-smoke.jpg"
+        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/01-nitro-overtake.jpg",
+        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/02-machine-gun-tracers.jpg",
+        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/03-homing-rocket-in-flight.jpg",
+        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/04-rocket-impact-explosion.jpg",
+        "https://raw.githubusercontent.com/zeter1/CYBER-RACE/2016c7f901957b9d2f5a14cd1e9896a1253cbb83/docs/screenshots/05-neon-drift-smoke.jpg"
       ]
     },
     "ForestHunter": {
-      "sha": "87cc23d1bd4efd541499a8807843e8aa14a5c43d",
+      "sha": "7cd63477e340364476fdd56623fdae8c6f3623cd",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:12:27Z",
+      "updated": "2027-01-01T13:12:13Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -148,8 +148,8 @@
       ],
       "ci": {
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/52988331422"
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/53143311496"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -168,21 +168,21 @@
       ],
       "version": "2026.12.30-improved",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/coast-akm.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/lookout-crossbow.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/alpha-grom.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/forest-arsenal.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/taiga-shop.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/menu-forest.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/01-main-menu.jpg"
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/camp-bizon.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/coast-akm.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/lookout-crossbow.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/alpha-grom.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/forest-arsenal.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/taiga-shop.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/menu-forest.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/01-main-menu.jpg"
       ]
     },
     "Vacancy-Parser-Pro": {
-      "sha": "86daac5d0c3f35d2faa164fba939ea137be4fe43",
+      "sha": "b78437f1bb14adc9a87b87e6356f273b8bff6de0",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:09:24Z",
+      "updated": "2027-01-01T13:11:05Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -204,7 +204,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876848"
+        "url": "https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/53143180062"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -225,10 +225,10 @@
       "screenshots": []
     },
     "Windows-PC-Locker": {
-      "sha": "7b816ea12cd4a955a65983a3b95e717316b7409b",
+      "sha": "f2fa6d7aa65caa17959711764831cc5c72d20f5a",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:11:03Z",
+      "updated": "2027-01-01T13:11:34Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -250,7 +250,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118663"
+        "url": "https://github.com/zeter1/Windows-PC-Locker/actions/runs/53143237181"
       },
       "changelog": "CHANGELOG.md",
       "entries": [],
@@ -258,10 +258,10 @@
       "screenshots": []
     },
     "ZAP-ZONE": {
-      "sha": "34cec5c77934dc8dc27abdd3b50cbe63a7649c7b",
+      "sha": "3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:12:28Z",
+      "updated": "2027-01-01T13:11:48Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -280,7 +280,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZAP-ZONE/actions/runs/52988337343"
+        "url": "https://github.com/zeter1/ZAP-ZONE/actions/runs/53143264008"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -299,18 +299,18 @@
       ],
       "version": "v22.2",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/03-rocket-launch.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/04-bomb-explosion.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/05-smoke-firefight.jpg"
+        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/01-rifle-firefight.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/02-plasma-fire.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/03-rocket-launch.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/04-bomb-explosion.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/05-smoke-firefight.jpg"
       ]
     },
     "ZeTer-Media-Converter": {
-      "sha": "24c9f3849197e1cb23dea48deb04bcc1efb2f40a",
+      "sha": "83522f6f276f5f84a4431c88c22de416452af4a3",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:20:08Z",
+      "updated": "2027-01-01T13:12:10Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -334,7 +334,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488085"
+        "url": "https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/53143306364"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -355,10 +355,10 @@
       "screenshots": []
     },
     "ZeTer-OS": {
-      "sha": "a1e5698316ee7c101e47b95fd191fd024e75afd9",
+      "sha": "4befd692ceb8363d3df8bfdc0943136b05a889f5",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T13:06:52Z",
+      "updated": "2027-01-01T13:10:28Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -382,7 +382,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/53142704743"
+        "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/53143108375"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -403,10 +403,10 @@
       "screenshots": []
     },
     "ZeTer-Photo-Editor": {
-      "sha": "fdc01e6606692cdb5769c3e0d8b36c748685fd29",
+      "sha": "f87b2dc5f56aac3293e8036c6e29a87d4f2e05ea",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:17:16Z",
+      "updated": "2027-01-01T13:11:46Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -424,9 +424,9 @@
         "Shell"
       ],
       "ci": {
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/52989061014"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/53143259281"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -447,10 +447,10 @@
       "screenshots": []
     },
     "ZeTer-Video-Downloader": {
-      "sha": "08abe74c73a0551b6a1a4079632fdc6d2cc385f7",
+      "sha": "7a26ae637eee98c4f8de6847fe31fc287fe4e946",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:20:10Z",
+      "updated": "2027-01-01T13:11:10Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -475,20 +475,20 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/52989494705"
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/53143189308"
       },
       "changelog": "CHANGELOG.md",
       "entries": [],
       "version": null,
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg"
       ]
     },
     "ZeTer-Video-Translator": {
-      "sha": "ae79f8e14136c76bf82dc4e04735d45689f4243e",
+      "sha": "f4b7e271bc828143efa6ee0e31da8cf0235b5cbb",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T13:07:11Z",
+      "updated": "2027-01-01T13:13:47Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -515,7 +515,7 @@
       "ci": {
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53142743687"
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53143489785"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -534,17 +534,17 @@
       ],
       "version": "2027.01.01.47",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/home.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/editor.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/light.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/voices.png"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/home.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/editor.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/light.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/voices.png"
       ]
     },
     "ZeTer-Voice": {
-      "sha": "26f955826b499b074c1df638e1fa7328a3571a16",
+      "sha": "2f66d46ab125a7bf928e674af3f57d4e82c813f3",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:14:09Z",
+      "updated": "2027-01-01T13:11:02Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -569,7 +569,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591459"
+        "url": "https://github.com/zeter1/ZeTer-Voice/actions/runs/53143175984"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -588,19 +588,19 @@
       ],
       "version": "4.2.11",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261120.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-engines-20261123.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261120.jpg",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-settings-20261123.jpg"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261123.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-editor-20261120.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-engines-20261120.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-engines-20261123.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-settings-20261120.jpg",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/2f66d46ab125a7bf928e674af3f57d4e82c813f3/docs/screenshots/zeter-voice-settings-20261123.jpg"
       ]
     },
     "ZeTer-VoiceFlow": {
-      "sha": "c363672e82ad1bde73ceea73257782f0abc0f721",
+      "sha": "1ca76047df835e934fa43924b0f82b190800f9e1",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T13:07:16Z",
+      "updated": "2027-01-01T13:11:07Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -625,9 +625,9 @@
         "HTML"
       ],
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/53142753302"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/53143185323"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -646,20 +646,20 @@
       ],
       "version": null,
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/01-dictation.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/02-editor.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/03-models.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/04-dictionary.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/05-commands.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/06-compact.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/07-settings.png"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/01-dictation.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/02-editor.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/03-models.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/04-dictionary.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/05-commands.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/06-compact.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/1ca76047df835e934fa43924b0f82b190800f9e1/docs/Screenshots/07-settings.png"
       ]
     },
     "zeter-screen-recorder": {
-      "sha": "7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8",
+      "sha": "cae476455dd8829615ccd0f7ccbdecca0a5ca62e",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:17:18Z",
+      "updated": "2027-01-01T13:10:48Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -685,7 +685,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/52989068195"
+        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/53143149041"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -698,20 +698,20 @@
       ],
       "version": "v109",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png",
-        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.webp",
-        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.png",
-        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/02-recent-recordings.webp",
-        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/03-settings.png",
-        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/04-about.png",
-        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/05-recording-overlay.webp"
+        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/01-screen-recording.png",
+        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/01-screen-recording.webp",
+        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/02-recent-recordings.png",
+        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/02-recent-recordings.webp",
+        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/03-settings.png",
+        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/04-about.png",
+        "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/cae476455dd8829615ccd0f7ccbdecca0a5ca62e/Docs/screenshots/05-recording-overlay.webp"
       ]
     },
     "zeter-video-editor": {
-      "sha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
+      "sha": "ae4cd106779f84b7c7f84b3d643a231ec79fa6b5",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-09T10:03:56Z",
+      "updated": "2027-01-01T13:12:08Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -729,9 +729,9 @@
         "PowerShell"
       ],
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/53143301811"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
