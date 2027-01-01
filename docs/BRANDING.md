@@ -24,3 +24,5 @@ Preserve repository-specific rules, licensing, history, release/version policy, 
 ## Website integration / Интеграция сайта
 
 `data/projects.json` is a public, curated data contract. A site can fetch it at `https://raw.githubusercontent.com/zeter1/zeter1/main/data/projects.json` after merge, using its own cache and fallback. Render localized `ru`/`en` fields, repo and verified demo links; use metadata only with its snapshot date. The website itself is outside this repository and is not changed here.
+
+- When the hero design changes, use a new versioned asset filename in both languages and both themes, to avoid stale GitHub image caches. Keep previously published assets for compatibility.

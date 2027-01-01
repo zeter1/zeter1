@@ -24,16 +24,16 @@ for f in ['README.md', 'README_EN.md']:
     assert '<details>' not in text and '/releases/tag/' not in text, f
     lang = 'en' if f == 'README_EN.md' else 'ru'
     name, role = ('Dmitry Kolesnichenko', 'Web & Software Developer') if lang == 'en' else ('Дмитрий Колесниченко', 'Веб-разработчик и разработчик ПО')
-    assert text.count('<picture>') == 5 and f'assets/hero-{lang}-light.svg' in text, f
+    assert text.count('<picture>') == 5 and f'assets/hero-{lang}-light-v2.svg' in text, f
     assert f'# {name}' not in text and f'**{role}**' not in text, f
     for theme in ['light', 'dark']:
-        hero = ET.parse(root / f'assets/hero-{lang}-{theme}.svg').getroot()
+        hero = ET.parse(root / f'assets/hero-{lang}-{theme}-v2.svg').getroot()
         assert hero.attrib['viewBox'] == '0 0 640 200', (f, theme, 'mobile-friendly hero')
         nodes = list(hero.iter('{http://www.w3.org/2000/svg}text'))
         labels = [node.text for node in nodes]
         assert next(int(n.attrib['font-size']) for n in nodes if n.text == name) >= 42, (f, theme)
         assert next(int(n.attrib['font-size']) for n in nodes if n.text == role) >= 30, (f, theme)
-        assert re.search(r'<img src="assets/hero-' + lang + r'-light\.svg"[^\n]*width="640"', text), f
+        assert re.search(r'<img src="assets/hero-' + lang + r'-light-v2\.svg"[^\n]*width="640"', text), f
         assert labels.count(name) == 1 and labels.count(role) == 1, (f, theme)
         assert not list(hero.iter('{http://www.w3.org/2000/svg}circle')), (f, theme)
     for contact in re.findall(r'\]\((https://[^)]+|mailto:[^)]+)\)', text.split('## ', 1)[0]):
