@@ -1,101 +1,173 @@
-**Язык / Language:** [Русский](USER_GUIDE.md) · **English**
+**[Русский](USER_GUIDE.md) · English**
 
-[Profile](README_EN.md) · **Applications** · [Technical review](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
 
-# Choose, download, and get started
+# ZeTer applications and user guides
 
-Choose your task below. Project names link to source and README instructions; **Builds** links lead to published Windows files. For a technical assessment, use the separate [code and verification review route](REVIEW_GUIDE_EN.md).
+Choose a product and open its official guide, demo or download. Detailed requirements and instructions belong to each repository. Versions and checks are refreshed in a separate report.
 
-Jump to: [browser applications and games](#browser-applications-and-games) · [Windows applications](#windows-applications) · [verify a downloaded file](#verifying-a-downloaded-file) · [safe updates](#safely-updating-a-windows-application) · [report a problem](#reporting-a-problem).
+[Installation and updates](#installation-and-updates) · [Support](SUPPORT_EN.md) · [Security and data](SECURITY_EN.md) · [Current releases and CI](docs/STATUS_EN.md)
 
-## Browser applications and games
+## Graphics & media
 
-| Project | Purpose | Getting started |
-|---|---|---|
-| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | Image editing, layers, selections, drawing, and effects | [Download ZIP](https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip) · [Instructions](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/README_EN.md#get-started). Extract it, open `start.bat` or `index.html`. Ordinary use does not require Python or Node.js. |
-| [BizPilot](https://github.com/zeter1/BizPilot) | Small-business clients, tasks, deals, income, and expenses | [Launch online](https://dkoles.com/portfolio/bizpilot/index.html) · [Download ZIP](https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip) · [Instructions](https://github.com/zeter1/BizPilot/blob/main/README_EN.md#get-started). Locally: extract it, open `index.html` in a modern browser. |
-| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | Browser 3D shooter with bots | [Download ZIP](https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip) · [Startup and controls](https://github.com/zeter1/ZAP-ZONE/blob/main/README_EN.md#get-started). Requires a modern desktop browser with WebGL; see its README for resource-loading requirements. |
-| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | Armed-car racing game | [Play online](https://dkoles.com/Games/cyber-race/index.html) · [Download ZIP](https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip) · [Startup and controls](https://github.com/zeter1/CYBER-RACE/blob/main/README_EN.md#get-started). For a local copy, an HTTP server is recommended; the command is documented in its README. |
-| [Forest Hunter](https://github.com/zeter1/ForestHunter) | 3D hunting and survival game | [Play online](https://dkoles.com/Games/ForestHunter/index.html) · [Download ZIP](https://github.com/zeter1/ForestHunter/archive/refs/heads/main.zip) · [Startup and controls](https://github.com/zeter1/ForestHunter/blob/main/README_EN.md#get-started). A local HTTP server is recommended; the command is documented in its README. |
+### ZeTer Photo Editor
 
-**Download a source ZIP:** open the repository → green **Code** button → **Download ZIP** → extract the entire folder. The image editor and BizPilot do not require an npm build for ordinary use. Game WebGL and network-library requirements are documented in their own READMEs.
+**Purpose:** Layered image editor with masks and color management.
 
-BizPilot stores its workspace in the browser. Export a ZIP backup from its data section before clearing browser storage or changing browsers. The online version and a local copy do not synchronize: use ZIP export and import to transfer data. Save image-editor projects to files; emergency autosave does not replace your own copy.
+Edit images, text, layers and masks in the browser. Open index.html or start.bat locally; Python and Node.js are not needed for normal use. Save editable projects separately.
 
-## Windows applications
+[Open in browser](https://dkoles.com/servisi/PhotoEditor/index.html) · [Source ZIP](https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip) · [Guide and requirements](https://github.com/zeter1/ZeTer-Photo-Editor#readme) · [What's new](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/CHANGELOG.md)
 
-Release status varies by project: builds may be regular releases or marked **Pre-release**. Check the builds page for the current version and release status. Each application's README owns its prerequisites and known limitations.
+### Zeter Video Editor
 
-| Task | Application and instructions | Download |
-|---|---|---|
-| Record the screen and audio, take screenshots | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/zeter-screen-recorder/releases) |
-| Dictate text into Windows applications | [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/ZeTer-VoiceFlow/releases) |
-| Translate and voice over videos | [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/ZeTer-Video-Translator/releases) |
-| Download videos or extract MP3 audio | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/README_EN.md#quick-start) | [Builds](https://github.com/zeter1/ZeTer-Video-Downloader/releases) |
-| Convert video lessons to MP3 and merge video courses | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [All builds](https://github.com/zeter1/ZeTer-Media-Converter/releases) |
-| Convert text to speech and MP3 | [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/ZeTer-Voice/releases) |
-| Find vacancies, deduplicate, and export to Excel | [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/Vacancy-Parser-Pro/releases) |
-| Investigate Windows blue-screen causes | [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/BSOD-Investigator/releases) |
-| Lock a Windows session and control sleep prevention | [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker/blob/main/README_EN.md#download-and-run-on-windows) | [Builds](https://github.com/zeter1/Windows-PC-Locker/releases) |
-| Organize notes, tasks, and a local workspace | [ZeTer OS](https://github.com/zeter1/ZeTer-OS/blob/main/README_EN.md#download-and-run-on-windows) | [Launch online](https://dkoles.com/zeteros/index.html) · [Builds](https://github.com/zeter1/ZeTer-OS/releases) |
+**Purpose:** Multitrack video editor for Windows; see the repository for development status and features.
 
-**ZeTer Media Converter:** Windows 10/11 x64 standalone EXE with Python, FFmpeg, and FFprobe bundled. It is not Authenticode-signed. Download from the [official builds page](https://github.com/zeter1/ZeTer-Media-Converter/releases) and verify its SHA-256 checksum.
+Multitrack Windows editing with Rust/Tauri/React/FFmpeg. In development: check build availability and PROJECT_STATUS; source code is not an installer.
 
-### Downloading a ready-made application
+[Builds and releases](https://github.com/zeter1/zeter-video-editor/releases) · [Guide and requirements](https://github.com/zeter1/zeter-video-editor#readme) · [What's new](https://github.com/zeter1/zeter-video-editor/blob/main/CHANGELOG.md)
 
-1. Follow its **Builds** link and read the release notes.
-2. Under **Assets**, select the application `.exe` or Windows-build `.zip`. **Source code** is not a ready-made application.
-3. Extract the entire archive and keep accompanying files beside the executable. Follow the application's README.
-4. If a SHA-256 checksum file is published, use it to verify download integrity.
+### ZeTer Screen Recorder
 
-A ready-made build may differ from the current source revision. FFmpeg, speech models, Windows voices, GPU drivers, and external-service requirements depend on the application. An `.exe` alone does not establish that every component is bundled. Source startup is documented separately in each project's README.
+**Purpose:** Screen and audio recording, screenshots and capture recovery.
 
-### Verifying a downloaded file
+Screen/audio capture, screenshots and recording management. Windows x64; NVENC requires a compatible NVIDIA GPU and driver; use CPU otherwise. Test audio before recording.
 
-ZeTer Screen Recorder provides an EXE and a checksum file, so it can be used as an example:
+[Builds and releases](https://github.com/zeter1/zeter-screen-recorder/releases) · [Guide and requirements](https://github.com/zeter1/zeter-screen-recorder#readme) · [What's new](https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md)
 
-1. Download `Screen-Recorder-Pro.exe` and `Screen-Recorder-Pro.sha256.txt` from **the same release** in [Releases](https://github.com/zeter1/zeter-screen-recorder/releases).
-2. Open PowerShell in the folder containing these files and run:
+### ZeTer Video Downloader
 
-```powershell
-Get-FileHash -LiteralPath '.\Screen-Recorder-Pro.exe' -Algorithm SHA256
-```
+**Purpose:** Queued video and audio downloads and processing.
 
-3. Compare **Hash** with the SHA-256 value in the downloaded `.sha256.txt`: all 64 characters must match, ignoring letter case. If they differ, do not run the file; download it again from the same release.
+Video/audio download queue, quality, subtitles when available and network strategies. Requires source access and permission to download.
 
-The command reads the file without launching the application. A match confirms agreement with the published checksum; it does not replace checking the download source or a digital signature. For another application, use its filename and checksum from the same release.
+[Builds and releases](https://github.com/zeter1/ZeTer-Video-Downloader/releases) · [Guide and requirements](https://github.com/zeter1/ZeTer-Video-Downloader#readme) · [What's new](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/CHANGELOG.md)
 
-## Safely updating a Windows application
+### ZeTer Media Converter
 
-1. Read the new release notes and the application's README for changes, requirements, and data-migration instructions.
-2. Finish current operations, save the result, and back up important data using the application's own tools. Fully close the application before copying files.
-3. Keep the previous build. If the README supports running from an extracted folder, extract the new version into a separate folder; for an installer, follow the project's instructions.
-4. Verify the checksum if provided, then try the new version with a copy or a small test file. Check opening, the main operation, and saving the result.
-5. Transfer working data only as described in the README. If the new version does not suit your needs, close it and return to the previous build with the data backup made before updating.
+**Purpose:** Media conversion, merging and output verification.
 
-A separate application folder does not guarantee separate storage: versions may share settings or a database. The project's documentation must establish whether data from the new version is compatible with the old one. If migration instructions are missing, [ask the developer](SUPPORT_EN.md) before opening your only copy of important data.
+Windows 10/11 x64; video to MP3 and merge into MP4 using FFmpeg. Check free disk space and write permissions.
 
-## Video editor under development
+[Builds and releases](https://github.com/zeter1/ZeTer-Media-Converter/releases) · [Guide and requirements](https://github.com/zeter1/ZeTer-Media-Converter#readme) · [What's new](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md)
 
-[Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) is a Windows video editor built with Tauri, React, TypeScript, Rust, and FFmpeg, with multi-track editing and local projects. There is no ready-made public build in GitHub Releases yet. Start with its [README](https://github.com/zeter1/zeter-video-editor#readme) and [current status](https://github.com/zeter1/zeter-video-editor/blob/main/PROJECT_STATUS.md); developer instructions describe source startup.
+## AI & speech
 
-## Reporting a problem
+### ZeTer Video Translator
 
-Open **Issues** in the relevant project. Include the version, Windows or browser details, steps, expected result, and actual result. Provide a small example without personal files or secrets; see the [bug-report guide](SUPPORT_EN.md).
+**Purpose:** Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 
-**Potential security vulnerability:** if an issue could expose data, grant unauthorized access, or cause dangerous code execution, do not post exploit details in a public issue. Follow the [private security reporting guide](SECURITY_EN.md); any repository-specific policy takes precedence.
+Local Whisper/TinyASR transcription → ZIP task export to external AI → import and review → dubbing and/or subtitles. Russian dubbing; other target languages for subtitles. TinyASR supports EN/RU/UK. External AI access is not included in the EXE.
 
-Contact:
+[Builds and releases](https://github.com/zeter1/ZeTer-Video-Translator/releases) · [Guide and requirements](https://github.com/zeter1/ZeTer-Video-Translator#readme) · [What's new](https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md)
 
-- [https://t.me/zeter1](https://t.me/zeter1)
-- [zeter11@gmail.com](mailto:zeter11@gmail.com)
-- [https://www.facebook.com/zeter1](https://www.facebook.com/zeter1)
-- [https://vk.ru/zeter1](https://vk.ru/zeter1)
-- [https://www.instagram.com/zeter1992/](https://www.instagram.com/zeter1992/)
-- [https://tenchat.ru/zeter](https://tenchat.ru/zeter)
-- [https://x.com/zeter1](https://x.com/zeter1)
-- [https://www.threads.com/@zeter1992](https://www.threads.com/@zeter1992)
-- [https://ok.ru/zeter1](https://ok.ru/zeter1)
-- [https://t.me/zeterchat](https://t.me/zeterchat) - Telegram group: about me, projects and chat
+### ZeTer VoiceFlow
 
-Technical detail: [project map](PROJECTS_EN.md) · [engineering approach](ENGINEERING_EN.md).
+**Purpose:** Local dictation and text insertion into the active Windows field.
+
+Dictation, editing and insertion in Windows applications. Check microphone, models and target window; requirements depend on the model.
+
+[Builds and releases](https://github.com/zeter1/ZeTer-VoiceFlow/releases) · [Guide and requirements](https://github.com/zeter1/ZeTer-VoiceFlow#readme) · [What's new](https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md)
+
+### ZeTer Voice
+
+**Purpose:** Text-to-speech and MP3 export on Windows.
+
+Speech synthesis and MP3 export on Windows 10/11 x64. SAPI uses system voices; Silero operates locally after model installation.
+
+[Builds and releases](https://github.com/zeter1/ZeTer-Voice/releases) · [Guide and requirements](https://github.com/zeter1/ZeTer-Voice#readme) · [What's new](https://github.com/zeter1/ZeTer-Voice/blob/main/CHANGELOG.md)
+
+## Productivity
+
+### ZeTer OS
+
+**Purpose:** Local-first workspace with windows, tasks and files.
+
+Workspace shell with windows and local data, not a Windows replacement. Desktop requires WebView2 Runtime; browser and desktop storage differ. Use export and backups.
+
+[Open in browser](https://dkoles.com/zeteros/index.html) · [Builds and releases](https://github.com/zeter1/ZeTer-OS/releases) · [Source ZIP](https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip) · [Guide and requirements](https://github.com/zeter1/ZeTer-OS#readme) · [What's new](https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md)
+
+### BizPilot
+
+**Purpose:** Local-first CRM, orders, invoices and cash-flow forecasting.
+
+Small-business CRM and finance; data stays in the current browser. No server synchronization; export a ZIP from Your Data before clearing browser storage.
+
+[Open in browser](https://dkoles.com/portfolio/bizpilot/index.html) · [Source ZIP](https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip) · [Guide and requirements](https://github.com/zeter1/BizPilot#readme) · [What's new](https://github.com/zeter1/BizPilot/blob/main/CHANGELOG.md)
+
+### Vacancy Parser Pro
+
+**Purpose:** Job aggregation, filtering, deduplication and export.
+
+Job search, filtering, deduplication, statistics and Excel export. Source availability depends on the network and sites.
+
+[Builds and releases](https://github.com/zeter1/Vacancy-Parser-Pro/releases) · [Guide and requirements](https://github.com/zeter1/Vacancy-Parser-Pro#readme) · [What's new](https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/CHANGELOG.md)
+
+## System tools
+
+### BSOD Investigator
+
+**Purpose:** Windows crash investigation with confidence-rated diagnostic hypotheses.
+
+Analyze Windows dumps, events and drivers with confidence estimates. Windows 10/11; follow debugging-tool instructions. A hypothesis is not a proven cause.
+
+[Builds and releases](https://github.com/zeter1/BSOD-Investigator/releases) · [Guide and requirements](https://github.com/zeter1/BSOD-Investigator#readme) · [What's new](https://github.com/zeter1/BSOD-Investigator/blob/main/CHANGELOG.md)
+
+### Windows PC Locker
+
+**Purpose:** Windows session locking and sleep prevention during background work.
+
+Lock Windows and prevent sleep. Check power settings and build status: a pre-release is not a stable release.
+
+[Builds and releases](https://github.com/zeter1/Windows-PC-Locker/releases) · [Guide and requirements](https://github.com/zeter1/Windows-PC-Locker#readme) · [What's new](https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md)
+
+## 3D & simulation
+
+### CYBER RACE
+
+**Purpose:** 3D racing, car combat, AI opponents and replay.
+
+3D racing and car combat; WebGL, JavaScript, keyboard, gamepad or touch controls. Reduce graphics quality if frame rate is low.
+
+[Play in browser](https://dkoles.com/Games/cyber-race/index.html) · [Source ZIP](https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip) · [Guide and requirements](https://github.com/zeter1/CYBER-RACE#readme) · [What's new](https://github.com/zeter1/CYBER-RACE/blob/main/CHANGELOG.md)
+
+### ZAP ZONE
+
+**Purpose:** Browser-based team 3D FPS with AI bots.
+
+5v5 browser shooter with bots. Desktop browser, keyboard, mouse, WebGL and internet for the CDN.
+
+[Play in browser](https://dkoles.com/Games/ZAP_ZONE/index.html) · [Source ZIP](https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip) · [Guide and requirements](https://github.com/zeter1/ZAP-ZONE#readme) · [What's new](https://github.com/zeter1/ZAP-ZONE/blob/main/CHANGELOG.md)
+
+### Forest Hunter
+
+**Purpose:** 3D game with contracts, progression and a boss.
+
+Hunting, contracts, trade, progression and 3D exploration. Requires a compatible WebGL browser; controls in README.
+
+[Play in browser](https://dkoles.com/Games/ForestHunter/index.html) · [Source ZIP](https://github.com/zeter1/ForestHunter/archive/refs/heads/main.zip) · [Guide and requirements](https://github.com/zeter1/ForestHunter#readme) · [What's new](https://github.com/zeter1/ForestHunter/blob/main/CHANGELOG.md)
+
+## Installation and updates
+
+### Windows
+
+1. Open the project's Releases page. Choose a stable release if available; pre-releases may be unstable. Do not download random executables if no build is available.
+2. Read requirements and release notes. Under Assets download the Windows package, not Source code. Extract the entire ZIP into a writable folder.
+3. Verify any published SHA-256: `Get-FileHash -Algorithm SHA256 "path-to-file"`. Do not disable Windows protections.
+4. Launch as described in README; install required models or components as documented.
+5. Back up files and settings before updating; close the program. A separate EXE folder does not guarantee separate data. Test the new version on a sample task.
+
+### Browser
+
+Open the online version or extract the source ZIP. Local startup may use index.html or an HTTP server. Back up data before clearing site storage. Online and local state may be separate.
+
+## Frequently asked questions
+
+**Why is there no stable build?** The project may be browser-based, in development or pre-release only. Check Releases.
+
+**Is internet required?** Model downloads, external AI, CDN and remote sources may require connectivity even when processing is local.
+
+**Where are changes listed?** Consult each project's CHANGELOG. [Portfolio history](CHANGELOG.md) describes profile changes only.
+
+**What if the program fails?** The [support center](SUPPORT_EN.md) helps prepare diagnostics.
+
+**Can I use programs together?** For example, download permitted media, translate and process it. This is a manual workflow, not automatic integration.

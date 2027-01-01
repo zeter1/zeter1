@@ -1,156 +1,173 @@
-**Язык / Language:** [Русский](PROJECTS.md) · **English**
+**[Русский](PROJECTS.md) · English**
 
-[Profile](README_EN.md) · [Applications](USER_GUIDE_EN.md) · [Technical review](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
 
-# Project map
+# ZeTer ecosystem map
 
-This page maps the projects and engineering decisions available for code review. The main areas are **Web Development** and **Python Development**, with hybrid applications and a new video editor listed separately. For choosing, downloading, and running a program, use the **[user catalog](USER_GUIDE_EN.md)**.
+Products are grouped by purpose. Shared technologies do not imply shared storage or automatic integration.
 
-## Web Development
+[Technical portfolio](REVIEW_GUIDE_EN.md) · [Engineering cases](docs/EVIDENCE_EN.md) · [Current releases and CI](docs/STATUS_EN.md)
+
+## Graphics & media
 
 ### [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor)
 
-**What it is:** a browser image editor with layers, masks, history, non-destructive editing, and a PSD/PSB pipeline.
+Edit images, text, layers and masks in the browser. Open index.html or start.bat locally; Python and Node.js are not needed for normal use. Save editable projects separately.
 
-**What to inspect:** Canvas 2D rendering/compositing, layers/groups, raster/vector masks, smart objects, PSD/PSB import/export, typed 16/32-bit pixel buffers, ICC/CMYK pipeline, IndexedDB crash autosave, regression tests, and CI.
+**Technologies:** JavaScript · Canvas · ICC · PSD/PSB
 
-**Engineering focus:** complex browser-side graphics, precision preservation, format compatibility, and evolution of a large JavaScript application.
+**What to inspect:** Document model, Canvas 2D compositing, layers and masks, PSD/PSB, 16/32-bit buffers, ICC/CMYK, Undo/Redo and state persistence.
 
----
-
-### [BizPilot](https://github.com/zeter1/BizPilot)
-
-**What it is:** a local-first workspace for customers, orders, deals, invoices, finance, notes, calendar, and analytics.
-
-**What to inspect:** static frontend without a mandatory backend, state model, `localStorage`, ZIP backup/restore, demo-data isolation, `js/cashflow.js`, cash-flow regression tests, and a real headless Chrome startup smoke. That smoke exposed a latent `cashflowForecast is not defined` startup failure; the root cause was fixed and covered by regression tests.
-
----
-
-### [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE)
-
-**What it is:** a browser 3D 5v5 FPS with allied and enemy AI bots.
-
-**What to inspect:** modular `src/`, Three.js/WebGL runtime, tactical/combat AI, weapon handling and ballistics, asset catalog, performance/recovery, and headless browser smoke testing.
-
----
-
-### [CYBER RACE](https://github.com/zeter1/CYBER-RACE)
-
-**[Play online](https://dkoles.com/Games/cyber-race/index.html)**
-
-**What it is:** a browser 3D combat racing game with AI opponents, weapons, pickups, and adaptive quality.
-
-**Engineering focus:** Three.js/WebGL loop, Web Audio, AI, combat systems, performance adaptation, and WebGL context recovery. Opponent frame/attack and homing kinematics now run through dependency-injected simulation contracts. `tests/scenarios.mjs` replays 180 seeded AI frames, attack decisions, and 90 homing-rocket frames before the headless WebGL integration gate.
-
----
-
-### [Forest Hunter](https://github.com/zeter1/ForestHunter)
-
-[Play online](https://dkoles.com/Games/ForestHunter/index.html)
-
-**What it is:** a browser 3D FPS with hunting, progression, loot, contracts, and AI enemies.
-
-**Engineering focus:** state-based AI, InstancedMesh, object pools, spatial collision grid, and real-time entities. Boar state transitions, stochastic damage rolls, reload/deployable timelines, and hit ordering are now replayable contracts with injected RNG. Seeded fixtures validate 150 AI frames and combat timelines before the headless WebGL integration gate; pointer lock, Web Audio, and real GPU behavior remain separate proof layers.
-
-## Python Development
-
-### [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder)
-
-**What it is:** a Windows application for screen, system-audio, microphone, and screenshot capture.
-
-**What to inspect:** FFmpeg Desktop Duplication, NVENC, CoreAudio loopback fallback, child-process lifecycle, modular `screen_recorder/`, capture recovery, save safety, and project verification.
-
----
-
-### [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator)
-
-**What it is:** a BSOD investigation tool built around crash dumps, Event Log data, and driver information.
-
-**What to inspect:** CDB/WinDbg, evidence model, crash fingerprints, SQLite history, self-test, and CI.
-
----
-
-### [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow)
-
-**What it is:** local speech-to-text for inserting text into the active field of a Windows application.
-
-**What to inspect:** faster-whisper, CPU/CUDA paths, background pipeline, Windows input, and diagnostics.
-
----
-
-### [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator)
-
-**What it is:** a Whisper → translation → TTS → FFmpeg pipeline for translating and re-voicing video.
-
-**What to inspect:** checkpoints, persistent cache, bounded retry, recovery, and final artifact validation.
-
----
-
-### [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro)
-
-**What it is:** multi-source vacancy aggregation with filtering, deduplication, and Excel export.
-
-**What to inspect:** source adapters, fault isolation, normalization/deduplication, and offline regression tests.
-
----
-
-### [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader)
-
-**What it is:** MP4/MP3 downloading with a compatibility-first strategy.
-
-**What to inspect:** yt-dlp format selection, remux/transcoding fallback, ffprobe validation, modular `src/`, tests, and code map.
-
----
-
-### [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter)
-
-**What it is:** a Windows utility that converts video courses to per-lesson MP3 and sequential audio parts up to 10 hours long, and merges videos into MP4 parts.
-
-**What to inspect:** Tkinter UI, `videovaudio/audio/`, `videovaudio/video/`, `process_runner.py` (FFmpeg lifecycle, cancellation, and timeouts), `diagnostics/`, `tools/test_audio_regressions.py`, [Windows EXE CI](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/.github/workflows/build-windows.yml).
-
-**Engineering focus:** verified previous-MP3 backups with a manifest, staged output validation, structured diagnostics, and standalone packaging with SHA-256 verification. [v3.3.5 release](https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5). Full GUI and multi-hour processing require manual testing.
-
----
-
-### [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice)
-
-**What it is:** Windows TTS + MP3 creation.
-
-**What to inspect:** Microsoft SAPI/COM, global hotkeys, state persistence, and long-job recovery.
-
----
-
-### [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
-
-**What it is:** a Windows utility for workstation locking and sleep-state control.
-
-**What to inspect:** WinAPI, WTS API, mutex, power management, self-test, and bounded logging.
-
-## Hybrid Desktop/Web
-
-### [ZeTer OS](https://github.com/zeter1/ZeTer-OS)
-
-**What it is:** a local workspace with a Python desktop shell and JavaScript frontend.
-
-**What to inspect:** pywebview bridge, modular frontend, local-first state, backup/recovery, and project-level verification.
-
-## Desktop / Video
+[Technical material](https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md)
 
 ### [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor)
 
-**What it is:** a Windows multi-track video editor with local projects, built with Tauri, React, TypeScript, Rust, and FFmpeg.
+Multitrack Windows editing with Rust/Tauri/React/FFmpeg. In development: check build availability and PROJECT_STATUS; source code is not an installer.
 
-**What to inspect:** [README](https://github.com/zeter1/zeter-video-editor#readme), [PROJECT_STATUS.md](https://github.com/zeter1/zeter-video-editor/blob/main/PROJECT_STATUS.md), and [package.json](https://github.com/zeter1/zeter-video-editor/blob/main/apps/desktop/package.json). The project is undergoing release-readiness work; there is no public GitHub release yet. PROJECT_STATUS.md owns the current implementation and verification status.
+**Technologies:** Rust · Tauri · React · TypeScript · FFmpeg
 
-## How to review the portfolio
+**What to inspect:** Rust/Tauri and React boundaries, editing timeline, A/V synchronization, FFmpeg, WebView2 testing.
 
-If time is limited:
-1. **ZeTer Photo Editor** - deep browser-side engineering.
-2. **ZAP ZONE** - WebGL, modular JavaScript, and AI.
-3. **ZeTer Screen Recorder** - Python/Windows/multimedia and recovery.
-4. **BSOD Investigator** - diagnostics and evidence handling.
-5. **ZeTer VoiceFlow** - local AI.
-6. **BizPilot** - local-first web architecture.
-7. **ZeTer OS** - hybrid Python + JavaScript.
+[Technical material](https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md)
 
-For concrete entry points and verification levels, see **[REVIEW_GUIDE_EN.md](REVIEW_GUIDE_EN.md)**.
+### [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder)
+
+Screen/audio capture, screenshots and recording management. Windows x64; NVENC requires a compatible NVIDIA GPU and driver; use CPU otherwise. Test audio before recording.
+
+**Technologies:** Python · FFmpeg · WinAPI · NVENC
+
+**What to inspect:** Capture and encoder selection, FFmpeg process lifecycle, capture recovery and safe publication.
+
+[Technical material](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json)
+
+### [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader)
+
+Video/audio download queue, quality, subtitles when available and network strategies. Requires source access and permission to download.
+
+**Technologies:** Python · yt-dlp · FFmpeg
+
+**What to inspect:** Job queue, network strategies, yt-dlp and FFmpeg calls, history persistence and diagnostics.
+
+### [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter)
+
+Windows 10/11 x64; video to MP3 and merge into MP4 using FFmpeg. Check free disk space and write permissions.
+
+**Technologies:** Python · Tkinter · FFmpeg
+
+**What to inspect:** FFmpeg/FFprobe, processing lifecycle, integrity checks and output diagnostics.
+
+[Technical material](https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md)
+
+## AI & speech
+
+### [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator)
+
+Local Whisper/TinyASR transcription → ZIP task export to external AI → import and review → dubbing and/or subtitles. Russian dubbing; other target languages for subtitles. TinyASR supports EN/RU/UK. External AI access is not included in the EXE.
+
+**Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg
+
+**What to inspect:** Transcription orchestration, task splitting, segment identifiers and import validation, Pause Sync, subtitles, job recovery and output publication.
+
+[Technical material](https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md)
+
+### [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow)
+
+Dictation, editing and insertion in Windows applications. Check microphone, models and target window; requirements depend on the model.
+
+**Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API
+
+**What to inspect:** Audio → ASR → text pipeline, desktop insertion boundary, CPU/CUDA selection and side-effect validation.
+
+[Technical material](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md)
+
+### [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice)
+
+Speech synthesis and MP3 export on Windows 10/11 x64. SAPI uses system voices; Silero operates locally after model installation.
+
+**Technologies:** Python · Windows SAPI · FFmpeg
+
+**What to inspect:** Engine and voice selection, speech lifecycle, MP3 export, settings and diagnostics.
+
+## Productivity
+
+### [ZeTer OS](https://github.com/zeter1/ZeTer-OS)
+
+Workspace shell with windows and local data, not a Windows replacement. Desktop requires WebView2 Runtime; browser and desktop storage differ. Use export and backups.
+
+**Technologies:** JavaScript · Python · pywebview
+
+**What to inspect:** Shared browser shell and Python/WebView2 boundary, state management, export and recovery.
+
+[Technical material](https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md)
+
+### [BizPilot](https://github.com/zeter1/BizPilot)
+
+Small-business CRM and finance; data stays in the current browser. No server synchronization; export a ZIP from Your Data before clearing browser storage.
+
+**Technologies:** JavaScript · localStorage
+
+**What to inspect:** Local state management, separation of financial calculations from UI, export and recovery.
+
+[Technical material](https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js)
+
+### [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro)
+
+Job search, filtering, deduplication, statistics and Excel export. Source availability depends on the network and sites.
+
+**Technologies:** Python · Tkinter · Excel
+
+**What to inspect:** Source separation, filtering, deduplication, GUI, Excel export and diagnostics.
+
+## System tools
+
+### [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator)
+
+Analyze Windows dumps, events and drivers with confidence estimates. Windows 10/11; follow debugging-tool instructions. A hypothesis is not a proven cause.
+
+**Technologies:** Python · WinDbg/CDB · Event Log
+
+**What to inspect:** Diagnostic evidence model, dump and event analysis, confidence estimation and incident history.
+
+[Technical material](https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md)
+
+### [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker)
+
+Lock Windows and prevent sleep. Check power settings and build status: a pre-release is not a stable release.
+
+**Technologies:** Python · WinAPI · WTS
+
+**What to inspect:** WinAPI/WTS, power state, lock lifecycle and safe self-test.
+
+## 3D & simulation
+
+### [CYBER RACE](https://github.com/zeter1/CYBER-RACE)
+
+3D racing and car combat; WebGL, JavaScript, keyboard, gamepad or touch controls. Reduce graphics quality if frame rate is low.
+
+**Technologies:** JavaScript · Three.js · WebGL
+
+**What to inspect:** Deterministic scenarios, opponent AI, ballistics, replay, lap ghost and graphics quality.
+
+[Technical material](https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md)
+
+### [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE)
+
+5v5 browser shooter with bots. Desktop browser, keyboard, mouse, WebGL and internet for the CDN.
+
+**Technologies:** JavaScript · Three.js · WebGL
+
+**What to inspect:** Engine, weapon and combat boundaries, tactical AI, WebGL and smoke tests.
+
+### [Forest Hunter](https://github.com/zeter1/ForestHunter)
+
+Hunting, contracts, trade, progression and 3D exploration. Requires a compatible WebGL browser; controls in README.
+
+**Technologies:** JavaScript · Three.js · WebGL
+
+**What to inspect:** Game state, boar AI, combat and economy boundaries; separate scenario and performance verification.
+
+## Example workflows
+
+- Video Downloader → Video Translator → Media Converter: manually transfer permitted media.
+- Photo Editor → Screen Recorder → editing: prepare graphics and demonstrations; check Video Editor availability separately.
+- VoiceFlow → BizPilot or ZeTer OS: dictation and work organization without automatic synchronization.

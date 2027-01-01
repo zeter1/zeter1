@@ -1,101 +1,173 @@
-**Язык / Language:** **Русский** · [English](USER_GUIDE_EN.md)
+**Русский · [English](USER_GUIDE_EN.md)**
 
-[Профиль](README.md) · **Программы** · [Технический обзор](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [Доказательства](docs/EVIDENCE.md)
+[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [История](CHANGELOG.md)
 
-# Выбор, скачивание и запуск
+# Каталог программ и руководства ZeTer
 
-Выберите задачу в таблицах ниже. Название проекта ведёт к его коду и README; ссылка «Сборки» - к опубликованным Windows-файлам. Для технического знакомства с разработкой есть отдельный [маршрут по коду и проверкам](REVIEW_GUIDE.md).
+Выберите нужный продукт и перейдите к официальной инструкции, запуску или скачиванию. Точные требования и подробные инструкции принадлежат конкретному репозиторию. Версии и проверки обновляются в отдельном отчёте.
 
-Быстрый переход: [браузерные приложения и игры](#браузерные-приложения-и-игры) · [Windows-программы](#windows-программы) · [проверка скачанного файла](#как-проверить-скачанный-файл) · [безопасное обновление](#как-безопасно-обновить-windows-программу) · [сообщить о проблеме](#если-возникла-проблема).
+[Установка и обновление](#установка-и-обновление) · [Поддержка](SUPPORT.md) · [Безопасность и данные](SECURITY.md) · [Актуальные релизы и CI](docs/STATUS.md)
 
-## Браузерные приложения и игры
+## Графика и видео
 
-| Проект | Для чего | Как начать |
-|---|---|---|
-| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | Редактирование изображений, слои, выделение, рисование и эффекты | [Скачать ZIP](https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip) · [Инструкция](https://github.com/zeter1/ZeTer-Photo-Editor#запуск-на-windows). Распаковать, открыть `start.bat` или `index.html`. Python и Node.js для обычного использования не нужны. |
-| [BizPilot](https://github.com/zeter1/BizPilot) | Клиенты, задачи, сделки, доходы и расходы малого бизнеса | [Запустить онлайн](https://dkoles.com/portfolio/bizpilot/index.html) · [Скачать ZIP](https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip) · [Инструкция](https://github.com/zeter1/BizPilot#запуск). Локально: распаковать, открыть `index.html` в современном браузере. |
-| [ZAP ZONE](https://github.com/zeter1/ZAP-ZONE) | Браузерный 3D-шутер с ботами | [Скачать ZIP](https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip) · [Запуск и управление](https://github.com/zeter1/ZAP-ZONE#readme). Нужен современный настольный браузер с WebGL; требования к загрузке ресурсов указаны в README. |
-| [CYBER RACE](https://github.com/zeter1/CYBER-RACE) | Гонки на вооружённых автомобилях | [Играть онлайн](https://dkoles.com/Games/cyber-race/index.html) · [Скачать ZIP](https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip) · [Запуск и управление](https://github.com/zeter1/CYBER-RACE#запуск). Для локальной копии рекомендуется HTTP-сервер; команда есть в README. |
-| [Forest Hunter](https://github.com/zeter1/ForestHunter) | 3D-игра про охоту и выживание | [Играть онлайн](https://dkoles.com/Games/ForestHunter/index.html) · [Скачать ZIP](https://github.com/zeter1/ForestHunter/archive/refs/heads/main.zip) · [Запуск и управление](https://github.com/zeter1/ForestHunter#запуск). Рекомендуется локальный HTTP-сервер; команда есть в README. |
+### ZeTer Photo Editor
 
-**Как скачать исходный ZIP:** откройте репозиторий → зелёная кнопка **Code** → **Download ZIP** → распакуйте всю папку. Для редактора и BizPilot не требуется сборка через npm. У игр свои требования к WebGL и сетевой загрузке библиотек; смотрите README выбранного проекта.
+**Для чего:** Графический редактор со слоями, масками и управлением цветом.
 
-BizPilot хранит рабочее состояние в браузере. Сохраняйте ZIP-резервную копию через раздел «Ваши данные» перед очисткой хранилища или сменой браузера. Онлайн-версия и локальная копия не синхронизируются: для переноса используйте ZIP-экспорт и импорт. В графическом редакторе сохраняйте рабочие проекты в файл: аварийное автосохранение не заменяет вашу копию.
+Редактирование изображений, текста, слоёв и масок в браузере. Локально откройте index.html или start.bat; Python и Node.js для обычной работы не нужны. Сохраняйте редактируемый проект отдельно.
 
-## Windows-программы
+[Открыть в браузере](https://dkoles.com/servisi/PhotoEditor/index.html) · [Исходники ZIP](https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip) · [Инструкция и требования](https://github.com/zeter1/ZeTer-Photo-Editor#readme) · [Что нового](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/CHANGELOG.md)
 
-Статус выпуска зависит от проекта: сборки могут быть обычными релизами или иметь пометку **Pre-release**. Актуальную версию и статус проверяйте на странице сборок; требования и известные ограничения определяет README конкретной программы.
+### Zeter Video Editor
 
-| Задача | Программа и инструкция | Скачать |
-|---|---|---|
-| Записывать экран, звук и делать скриншоты | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder#readme) | [Сборки](https://github.com/zeter1/zeter-screen-recorder/releases) |
-| Надиктовывать текст в Windows-приложения | [ZeTer VoiceFlow](https://github.com/zeter1/ZeTer-VoiceFlow#readme) | [Сборки](https://github.com/zeter1/ZeTer-VoiceFlow/releases) |
-| Переводить и озвучивать видео | [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator#readme) | [Сборки](https://github.com/zeter1/ZeTer-Video-Translator/releases) |
-| Скачивать видео и извлекать MP3 | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/README.md#быстрый-старт) | [Сборки](https://github.com/zeter1/ZeTer-Video-Downloader/releases) |
-| Преобразовывать видеокурсы в MP3 и объединять видео | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [Сборки](https://github.com/zeter1/ZeTer-Media-Converter/releases) |
-| Превращать текст в озвучку и MP3 | [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice#readme) | [Сборки](https://github.com/zeter1/ZeTer-Voice/releases) |
-| Искать вакансии, убирать дубликаты и экспортировать Excel | [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro#readme) | [Сборки](https://github.com/zeter1/Vacancy-Parser-Pro/releases) |
-| Исследовать причины синего экрана Windows | [BSOD Investigator](https://github.com/zeter1/BSOD-Investigator#readme) | [Сборки](https://github.com/zeter1/BSOD-Investigator/releases) |
-| Блокировать сеанс Windows с управлением переходом в сон | [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker#readme) | [Сборки](https://github.com/zeter1/Windows-PC-Locker/releases) |
-| Вести заметки, задачи и локальное рабочее пространство | [ZeTer OS](https://github.com/zeter1/ZeTer-OS#readme) | [Запустить онлайн](https://dkoles.com/zeteros/index.html) · [Сборки](https://github.com/zeter1/ZeTer-OS/releases) |
+**Для чего:** Многодорожечный видеоредактор для Windows; статус и возможности разработки - в репозитории.
 
-**ZeTer Media Converter:** Windows 10/11 x64, автономный EXE со встроенными Python, FFmpeg и FFprobe. Программа не подписана Authenticode. Скачивайте с [официальной страницы сборок](https://github.com/zeter1/ZeTer-Media-Converter/releases) и проверяйте контрольную сумму SHA-256.
+Многодорожечный монтаж Windows на Rust/Tauri/React/FFmpeg. Проект в разработке: проверяйте наличие готовой сборки и PROJECT_STATUS; исходники не равнозначны установщику.
 
-### Как скачать готовую программу
+[Сборки и релизы](https://github.com/zeter1/zeter-video-editor/releases) · [Инструкция и требования](https://github.com/zeter1/zeter-video-editor#readme) · [Что нового](https://github.com/zeter1/zeter-video-editor/blob/main/CHANGELOG.md)
 
-1. Перейдите по ссылке **Сборки** у выбранной программы и прочитайте описание выпуска.
-2. В разделе **Assets** выберите файл программы `.exe` или архив Windows-сборки `.zip`. **Source code** - исходный код, а не готовая программа.
-3. Архив распакуйте полностью; сохраните файлы рядом с исполняемым файлом. Следуйте README выбранной программы.
-4. Если опубликован файл контрольной суммы SHA-256, используйте его для проверки целостности скачанного файла.
+### ZeTer Screen Recorder
 
-Готовая сборка и исходный код могут отличаться по версии. FFmpeg, модели распознавания речи, Windows-голоса, GPU-драйверы и доступ к внешним сервисам зависят от выбранного приложения. Наличие `.exe` само по себе не означает, что все эти компоненты включены. Запуск из исходников описан отдельно в README проекта.
+**Для чего:** Запись экрана и звука, скриншоты, восстановление захвата.
 
-### Как проверить скачанный файл
+Запись экрана и звука, скриншоты, управление записями. Windows x64; NVENC требует совместимой NVIDIA и драйвера, иначе используйте CPU. Перед важной записью проверьте звук.
 
-Пример для ZeTer Screen Recorder, у которого опубликованы EXE и контрольная сумма:
+[Сборки и релизы](https://github.com/zeter1/zeter-screen-recorder/releases) · [Инструкция и требования](https://github.com/zeter1/zeter-screen-recorder#readme) · [Что нового](https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md)
 
-1. Скачайте `Screen-Recorder-Pro.exe` и `Screen-Recorder-Pro.sha256.txt` из **одного и того же выпуска** в [Releases](https://github.com/zeter1/zeter-screen-recorder/releases).
-2. Откройте PowerShell в папке с этими файлами и выполните:
+### ZeTer Video Downloader
 
-```powershell
-Get-FileHash -LiteralPath '.\Screen-Recorder-Pro.exe' -Algorithm SHA256
-```
+**Для чего:** Очередь загрузки и обработки видео и аудио.
 
-3. Сравните значение **Hash** с SHA-256 в скачанном `.sha256.txt`: все 64 символа должны совпасть, регистр букв не важен. При несовпадении не запускайте этот файл; скачайте его заново из того же выпуска.
+Очередь загрузки видео/аудио, качество, субтитры при доступности и сетевые стратегии. Нужны доступ к источнику и право скачивать контент.
 
-Команда читает файл и не запускает программу. Совпадение подтверждает соответствие опубликованной контрольной сумме; оно не заменяет проверку источника загрузки или цифровую подпись. Для другой программы используйте её имя файла и контрольную сумму из того же выпуска.
+[Сборки и релизы](https://github.com/zeter1/ZeTer-Video-Downloader/releases) · [Инструкция и требования](https://github.com/zeter1/ZeTer-Video-Downloader#readme) · [Что нового](https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/CHANGELOG.md)
 
-## Как безопасно обновить Windows-программу
+### ZeTer Media Converter
 
-1. Прочитайте описание нового выпуска и README программы: там указаны изменения, требования и порядок переноса данных.
-2. Завершите текущие операции, сохраните результат и сделайте резервную копию важных данных средствами программы. Полностью закройте приложение перед копированием файлов.
-3. Сохраните прежнюю сборку. Если README допускает запуск из распакованной папки, распакуйте новую версию в отдельную папку; для установщика следуйте инструкции проекта.
-4. Проверьте контрольную сумму, если она опубликована, и испытайте новую версию на копии или небольшом тестовом файле. Проверьте открытие, основную операцию и сохранение результата.
-5. Переносите рабочие данные только способом, описанным в README. Если новая версия не подходит, закройте её и возвращайтесь к прежней сборке с резервной копией данных, созданной до обновления.
+**Для чего:** Конвертация, объединение и проверка медиарезультатов.
 
-Отдельная папка программы не гарантирует отдельное хранилище: версии могут использовать общие настройки или базу данных. Совместимость данных новой версии со старой должна быть подтверждена документацией проекта. Если порядок переноса не описан, [уточните его у разработчика](SUPPORT.md), прежде чем открывать единственную копию важных данных.
+Windows 10/11 x64; видео в MP3 и объединение видео в MP4 через FFmpeg. Следите за свободным местом и правом записи.
 
-## Видеоредактор в разработке
+[Сборки и релизы](https://github.com/zeter1/ZeTer-Media-Converter/releases) · [Инструкция и требования](https://github.com/zeter1/ZeTer-Media-Converter#readme) · [Что нового](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md)
 
-[Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) - Windows-видеоредактор на Tauri, React, TypeScript, Rust и FFmpeg с многодорожечным монтажом и локальными проектами. Публичной готовой сборки в GitHub Releases пока нет. Начните с [README](https://github.com/zeter1/zeter-video-editor#readme) и [текущего статуса](https://github.com/zeter1/zeter-video-editor/blob/main/PROJECT_STATUS.md); инструкция для разработчиков относится к запуску из исходников.
+## AI и речь
 
-## Если возникла проблема
+### ZeTer Video Translator
 
-Откройте **Issues** именно нужного проекта. Укажите версию, Windows или браузер, шаги, ожидаемый и фактический результат. Подготовьте небольшой пример без личных файлов и секретов; подробности - в [руководстве по сообщениям об ошибках](SUPPORT.md).
+**Для чего:** Распознавание речи, перевод, озвучивание видео и создание субтитров с синхронизацией Pause Sync.
 
-**Возможная уязвимость:** если ошибка может раскрыть данные, дать несанкционированный доступ или привести к опасному выполнению кода, не публикуйте подробности и эксплойт в открытом Issue. Используйте [приватный порядок сообщения о безопасности](SECURITY.md); правила конкретного репозитория имеют приоритет.
+Локальное распознавание Whisper/TinyASR → экспорт ZIP-задания во внешний ИИ → импорт и проверка перевода → озвучка и/или субтитры. Озвучка на русском; другие целевые языки доступны для субтитров. TinyASR поддерживает EN/RU/UK. Доступ к внешней нейросети не входит в EXE.
 
-Связь с разработчиком:
+[Сборки и релизы](https://github.com/zeter1/ZeTer-Video-Translator/releases) · [Инструкция и требования](https://github.com/zeter1/ZeTer-Video-Translator#readme) · [Что нового](https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md)
 
-- [https://t.me/zeter1](https://t.me/zeter1)
-- [zeter11@gmail.com](mailto:zeter11@gmail.com)
-- [https://www.facebook.com/zeter1](https://www.facebook.com/zeter1)
-- [https://vk.ru/zeter1](https://vk.ru/zeter1)
-- [https://www.instagram.com/zeter1992/](https://www.instagram.com/zeter1992/)
-- [https://tenchat.ru/zeter](https://tenchat.ru/zeter)
-- [https://x.com/zeter1](https://x.com/zeter1)
-- [https://www.threads.com/@zeter1992](https://www.threads.com/@zeter1992)
-- [https://ok.ru/zeter1](https://ok.ru/zeter1)
-- [https://t.me/zeterchat](https://t.me/zeterchat) - Telegram-группа: обо мне, проекты и чат
+### ZeTer VoiceFlow
 
-Для знакомства с архитектурой: [карта проектов](PROJECTS.md) · [инженерный подход](ENGINEERING.md).
+**Для чего:** Локальная диктовка и вставка текста в активное окно Windows.
+
+Диктовка, редактирование и вставка текста в Windows-приложения. Проверьте микрофон, модели и целевое окно; требования зависят от модели.
+
+[Сборки и релизы](https://github.com/zeter1/ZeTer-VoiceFlow/releases) · [Инструкция и требования](https://github.com/zeter1/ZeTer-VoiceFlow#readme) · [Что нового](https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md)
+
+### ZeTer Voice
+
+**Для чего:** Озвучивание текстов и экспорт MP3 на Windows.
+
+Синтез речи и экспорт MP3, Windows 10/11 x64. SAPI использует системные голоса, Silero работает локально после установки модели.
+
+[Сборки и релизы](https://github.com/zeter1/ZeTer-Voice/releases) · [Инструкция и требования](https://github.com/zeter1/ZeTer-Voice#readme) · [Что нового](https://github.com/zeter1/ZeTer-Voice/blob/main/CHANGELOG.md)
+
+## Рабочие приложения
+
+### ZeTer OS
+
+**Для чего:** Local-first рабочее пространство с окнами, задачами и файлами.
+
+Рабочая оболочка с окнами и локальными данными, не замена Windows. Windows-версия требует WebView2 Runtime; браузерное и настольное хранилища раздельны. Используйте экспорт и резервные копии.
+
+[Открыть в браузере](https://dkoles.com/zeteros/index.html) · [Сборки и релизы](https://github.com/zeter1/ZeTer-OS/releases) · [Исходники ZIP](https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip) · [Инструкция и требования](https://github.com/zeter1/ZeTer-OS#readme) · [Что нового](https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md)
+
+### BizPilot
+
+**Для чего:** Local-first CRM, заказы, счета и прогноз денежного потока.
+
+CRM и финансы малого бизнеса; данные сохраняются в текущем браузере. Серверной синхронизации нет; перед очисткой браузера экспортируйте ZIP через «Ваши данные».
+
+[Открыть в браузере](https://dkoles.com/portfolio/bizpilot/index.html) · [Исходники ZIP](https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip) · [Инструкция и требования](https://github.com/zeter1/BizPilot#readme) · [Что нового](https://github.com/zeter1/BizPilot/blob/main/CHANGELOG.md)
+
+### Vacancy Parser Pro
+
+**Для чего:** Агрегирование вакансий, фильтрация, дедупликация и экспорт.
+
+Поиск вакансий, фильтрация, дедупликация, статистика и экспорт Excel. Доступность источников зависит от сети и сайтов.
+
+[Сборки и релизы](https://github.com/zeter1/Vacancy-Parser-Pro/releases) · [Инструкция и требования](https://github.com/zeter1/Vacancy-Parser-Pro#readme) · [Что нового](https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/CHANGELOG.md)
+
+## Системные инструменты
+
+### BSOD Investigator
+
+**Для чего:** Расследование сбоев Windows с оценкой уверенности диагностических гипотез.
+
+Диагностика дампов, событий Windows и драйверов с оценкой уверенности. Windows 10/11; следуйте инструкции по средствам отладки. Гипотеза не равна доказанной причине.
+
+[Сборки и релизы](https://github.com/zeter1/BSOD-Investigator/releases) · [Инструкция и требования](https://github.com/zeter1/BSOD-Investigator#readme) · [Что нового](https://github.com/zeter1/BSOD-Investigator/blob/main/CHANGELOG.md)
+
+### Windows PC Locker
+
+**Для чего:** Блокировка Windows и предотвращение сна во время фоновых задач.
+
+Блокировка Windows и предотвращение сна. Проверьте параметры питания и статус сборки: предрелиз не является стабильным выпуском.
+
+[Сборки и релизы](https://github.com/zeter1/Windows-PC-Locker/releases) · [Инструкция и требования](https://github.com/zeter1/Windows-PC-Locker#readme) · [Что нового](https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md)
+
+## 3D и симуляции
+
+### CYBER RACE
+
+**Для чего:** 3D-гонки, автомобильный бой, AI-соперники и replay.
+
+3D-гонки и автомобильные бои; WebGL, JavaScript, клавиатура, геймпад или экранное управление. При низкой частоте кадров снизьте графику.
+
+[Играть в браузере](https://dkoles.com/Games/cyber-race/index.html) · [Исходники ZIP](https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip) · [Инструкция и требования](https://github.com/zeter1/CYBER-RACE#readme) · [Что нового](https://github.com/zeter1/CYBER-RACE/blob/main/CHANGELOG.md)
+
+### ZAP ZONE
+
+**Для чего:** Браузерный командный 3D FPS с AI-ботами.
+
+Командный 3D-шутер 5×5 с ботами. Настольный браузер, клавиатура, мышь, WebGL и интернет для CDN.
+
+[Играть в браузере](https://dkoles.com/Games/ZAP_ZONE/index.html) · [Исходники ZIP](https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip) · [Инструкция и требования](https://github.com/zeter1/ZAP-ZONE#readme) · [Что нового](https://github.com/zeter1/ZAP-ZONE/blob/main/CHANGELOG.md)
+
+### Forest Hunter
+
+**Для чего:** 3D-игра с контрактами, развитием персонажа и боссом.
+
+Охота, контракты, торговля, развитие персонажа и исследование 3D-мира. Нужен совместимый браузер с WebGL; управление в README.
+
+[Играть в браузере](https://dkoles.com/Games/ForestHunter/index.html) · [Исходники ZIP](https://github.com/zeter1/ForestHunter/archive/refs/heads/main.zip) · [Инструкция и требования](https://github.com/zeter1/ForestHunter#readme) · [Что нового](https://github.com/zeter1/ForestHunter/blob/main/CHANGELOG.md)
+
+## Установка и обновление
+
+### Windows
+
+1. Откройте Releases конкретной программы. Выберите стабильный выпуск, если он доступен; предрелизы могут быть нестабильными. При отсутствии сборки не скачивайте случайный EXE.
+2. Прочитайте требования и описание выпуска. В Assets скачайте Windows-файл, а не Source code. ZIP полностью распакуйте в доступную для записи папку.
+3. Проверьте опубликованный SHA-256, если он есть: `Get-FileHash -Algorithm SHA256 "путь-к-файлу"`. Не отключайте защиту Windows.
+4. Запустите по README; установите необходимые модели или компоненты по инструкции.
+5. Перед обновлением сохраните важные файлы и настройки, закройте программу. Отдельная папка EXE не гарантирует отдельное хранилище. Проверьте новую версию на тестовой задаче.
+
+### Браузер
+
+Откройте онлайн-версию или распакуйте ZIP исходников. Локальный запуск зависит от продукта: index.html или HTTP-сервер. Не очищайте данные сайта до создания резервной копии. Онлайн- и локальное состояние могут быть раздельными.
+
+## Частые вопросы
+
+**Почему нет стабильной сборки?** Проект может быть браузерным, в разработке или иметь только предрелиз. Проверяйте Releases.
+
+**Нужен ли интернет?** Зависит от операции: загрузка моделей, внешний ИИ, CDN и сетевые источники требуют подключения даже при локальной обработке.
+
+**Где посмотреть изменения?** В CHANGELOG конкретного проекта. [История портфолио](CHANGELOG.md) описывает только изменения профиля.
+
+**Что делать при сбое?** [Центр поддержки](SUPPORT.md) поможет подготовить диагностику.
+
+**Можно ли использовать программы вместе?** Например, скачать разрешённый материал, перевести его и обработать результат. Это ручной сценарий, а не автоматическая интеграция.

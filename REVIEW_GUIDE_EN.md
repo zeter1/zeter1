@@ -1,8 +1,24 @@
-**Язык / Language:** [Русский](REVIEW_GUIDE.md) · **English**
+**[Русский](REVIEW_GUIDE.md) · English**
 
-[Profile](README_EN.md) · [Applications](USER_GUIDE_EN.md) · **Technical review** · [Support](SUPPORT_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
 
-# Technical portfolio review guide
+# ZeTer technical portfolio
+
+This portfolio explains architecture, testability and maintenance. Short review routes below are retained for technical interviews, but are not mandatory reading order.
+
+## Development areas
+
+- Web and graphics: Photo Editor (Canvas, PSD/PSB, ICC), BizPilot (local state and cash flow).
+- Windows: Screen Recorder (capture, FFmpeg), BSOD Investigator (dumps), ZeTer OS (Python/WebView), Video Editor (Rust/Tauri).
+- AI and media: Video Translator (local ASR, external translation, validation and assembly), VoiceFlow, Voice, Media Converter and Video Downloader.
+- 3D games: Forest Hunter, CYBER RACE, ZAP ZONE (Three.js, game state, simulation and AI).
+
+[Full project map](PROJECTS_EN.md) · [Engineering cases](docs/EVIDENCE_EN.md) · [Engineering practices](ENGINEERING_EN.md) · [Current releases and CI](docs/STATUS_EN.md)
+
+## How to assess quality
+
+Match source, tests and CI run SHA. Verify binaries, hardware and real performance separately. ChatGPT/Codex do not replace code review, testing or documenting limitations.
+
 
 This page provides a short route through the two main tracks of the profile: **Web Development** and **Python Development**. The goal is to move quickly from a description to code, architecture, tests, and verifiable engineering decisions.
 

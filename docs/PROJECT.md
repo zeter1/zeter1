@@ -14,6 +14,10 @@ The `zeter1/zeter1` repository supplies the GitHub profile README and navigation
 
 Application source, prerequisites, release status, testing and licenses remain owned by their respective repositories. Refer to those owners rather than creating a second setup manual here.
 
+## Documentation navigation
+
+The profile links to four primary entrypoints: the application catalog and guides, technical portfolio, support center and canonical changelog. Existing filenames are retained. The user center covers task selection and setup; the technical portfolio links to PROJECTS, EVIDENCE and ENGINEERING; support links to SECURITY and CONTRIBUTING. Each application retains ownership of detailed instructions and its own changelog. The generated STATUS pages are the live dated source for release and CI state. Refreshing metrics must not silently rewrite curated engineering claims or historical evidence.
+
 ## Verification
 
 Use `git diff --check` to check patch formatting. Review relative file links against the candidate files, and external repository paths against the target Git tree. Review GitHub's rendered Markdown after publication. A release asset listing proves availability, not runtime correctness or that external tools are bundled.

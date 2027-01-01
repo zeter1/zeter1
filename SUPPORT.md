@@ -1,10 +1,42 @@
-**Язык / Language:** **Русский** · [English](SUPPORT_EN.md)
+**Русский · [English](SUPPORT_EN.md)**
 
-[Профиль](README.md) · [Программы](USER_GUIDE.md) · [Технический обзор](REVIEW_GUIDE.md) · **Поддержка** · [Доказательства](docs/EVIDENCE.md)
+[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [История](CHANGELOG.md)
 
-# Поддержка и сообщения об ошибках
+# Центр поддержки ZeTer
 
-Быстрый переход: [шаблон ошибки](#шаблон-для-копирования) · [предложить функцию](#как-предложить-функцию) · [диагностика по программам](#диагностика-в-проектах) · [сообщить об уязвимости](#security-reports).
+## Решение проблем по шагам
+
+**Не скачивается:** проверьте Releases, тип выпуска, Assets и сеть. Не скачивайте неизвестные копии.
+
+**Не запускается:** проверьте требования, распакуйте весь архив, убедитесь в наличии компонентов и свободного места. Не отключайте защиту Windows.
+
+**Зависание или ошибка:** сохраните исходники и рабочие данные. Запишите этап, время, версию, параметры и последние строки журнала. Проверьте на небольшом безопасном примере.
+
+**Обновление:** сделайте резервную копию и следуйте [руководству](USER_GUIDE.md).
+
+**Логи:** ищите указанное в README место или функцию открытия журнала. Отправляйте только нужную диагностическую сессию; удалите личные пути, токены и содержимое файлов. Просмотрите архив до отправки.
+
+**Выберите проект для обращения:**
+
+- [ZeTer Photo Editor - Issues](https://github.com/zeter1/ZeTer-Photo-Editor/issues)
+- [Zeter Video Editor - Issues](https://github.com/zeter1/zeter-video-editor/issues)
+- [ZeTer Screen Recorder - Issues](https://github.com/zeter1/zeter-screen-recorder/issues)
+- [ZeTer Video Translator - Issues](https://github.com/zeter1/ZeTer-Video-Translator/issues)
+- [ZeTer OS - Issues](https://github.com/zeter1/ZeTer-OS/issues)
+- [CYBER RACE - Issues](https://github.com/zeter1/CYBER-RACE/issues)
+- [ZeTer VoiceFlow - Issues](https://github.com/zeter1/ZeTer-VoiceFlow/issues)
+- [BSOD Investigator - Issues](https://github.com/zeter1/BSOD-Investigator/issues)
+- [BizPilot - Issues](https://github.com/zeter1/BizPilot/issues)
+- [ZAP ZONE - Issues](https://github.com/zeter1/ZAP-ZONE/issues)
+- [Forest Hunter - Issues](https://github.com/zeter1/ForestHunter/issues)
+- [ZeTer Voice - Issues](https://github.com/zeter1/ZeTer-Voice/issues)
+- [ZeTer Video Downloader - Issues](https://github.com/zeter1/ZeTer-Video-Downloader/issues)
+- [ZeTer Media Converter - Issues](https://github.com/zeter1/ZeTer-Media-Converter/issues)
+- [Windows PC Locker - Issues](https://github.com/zeter1/Windows-PC-Locker/issues)
+- [Vacancy Parser Pro - Issues](https://github.com/zeter1/Vacancy-Parser-Pro/issues)
+
+
+Быстрый переход: [шаблон ошибки](#шаблон-для-копирования) · [предложить функцию](#как-предложить-функцию) · [диагностика по программам](#диагностика-в-проектах) · [сообщить об уязвимости](#сообщения-об-уязвимостях).
 
 В части основных репозиториев используются структурированные GitHub Issue Forms. Независимо от наличия формы, цель bug report одна: дать достаточно контекста, чтобы проблему можно было воспроизвести и отличить баг приложения от проблемы окружения, браузера, внешнего инструмента или данных.
 
@@ -131,7 +163,7 @@ Windows или браузер и его версия:
 
 ### ZeTer Video Translator
 
-Укажите этап pipeline: Whisper, перевод, Edge TTS/gTTS, Pause Sync, FFmpeg, финальная проверка или recovery.
+Укажите режим (озвучка, оригинал и субтитры или оба), этап (Whisper/TinyASR, экспорт ZIP, внешний ИИ, импорт/проверка перевода, TTS, Pause Sync, FFmpeg или восстановление), модель, язык, версию и время ошибки. Используйте журнал задачи и README. Не прикладывайте личное видео, полный текст речи или архив заданий без обезличивания.
 
 ### ZeTer OS
 
@@ -147,12 +179,16 @@ Windows или браузер и его версия:
 
 ### ZeTer Voice
 
-Укажите голос SAPI, сценарий чтения/MP3, аудиоустройство и безопасный фрагмент диагностики.
+Укажите голос и движок SAPI/Silero, сценарий чтения или экспорта MP3, аудиоустройство, версию и обезличенный фрагмент диагностики. В настройках «Логи проблем» проверьте запись и срок хранения.
 
 ### Windows PC Locker
 
 Укажите настройки предотвращения сна, таймер и последовательность lock/unlock. Для безопасной базовой проверки используйте встроенный `--self-test`.
 
-## Security reports
+## Сообщения об уязвимостях
 
 Для потенциальных уязвимостей, где публикация деталей может создать риск, используйте инструкции из `SECURITY.md` соответствующего репозитория и сначала свяжитесь приватно.
+
+## Участие в улучшении
+
+[Как предложить функцию, протестировать сборку или внести код](CONTRIBUTING.md).

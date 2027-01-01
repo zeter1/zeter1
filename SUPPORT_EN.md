@@ -1,8 +1,40 @@
-**Язык / Language:** [Русский](SUPPORT.md) · **English**
+**[Русский](SUPPORT.md) · English**
 
-[Profile](README_EN.md) · [Applications](USER_GUIDE_EN.md) · [Technical review](REVIEW_GUIDE_EN.md) · **Support** · [Evidence](docs/EVIDENCE_EN.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
 
-# Support and bug reports
+# ZeTer support center
+
+## Troubleshoot step by step
+
+**Cannot download:** check Releases, release type, Assets and connectivity. Avoid unknown copies.
+
+**Cannot start:** check requirements, extract the full archive, verify components and free space. Do not disable Windows protections.
+
+**Freeze or error:** preserve sources and working data. Record stage, time, version, settings and recent log lines. Reproduce on a small safe sample.
+
+**Updating:** back up first and follow the [guide](USER_GUIDE_EN.md).
+
+**Logs:** locate the folder or in-app log feature documented in README. Send only the relevant diagnostic session; redact personal paths, tokens and file contents. Review archives before sharing.
+
+**Choose the project for your report:**
+
+- [ZeTer Photo Editor - Issues](https://github.com/zeter1/ZeTer-Photo-Editor/issues)
+- [Zeter Video Editor - Issues](https://github.com/zeter1/zeter-video-editor/issues)
+- [ZeTer Screen Recorder - Issues](https://github.com/zeter1/zeter-screen-recorder/issues)
+- [ZeTer Video Translator - Issues](https://github.com/zeter1/ZeTer-Video-Translator/issues)
+- [ZeTer OS - Issues](https://github.com/zeter1/ZeTer-OS/issues)
+- [CYBER RACE - Issues](https://github.com/zeter1/CYBER-RACE/issues)
+- [ZeTer VoiceFlow - Issues](https://github.com/zeter1/ZeTer-VoiceFlow/issues)
+- [BSOD Investigator - Issues](https://github.com/zeter1/BSOD-Investigator/issues)
+- [BizPilot - Issues](https://github.com/zeter1/BizPilot/issues)
+- [ZAP ZONE - Issues](https://github.com/zeter1/ZAP-ZONE/issues)
+- [Forest Hunter - Issues](https://github.com/zeter1/ForestHunter/issues)
+- [ZeTer Voice - Issues](https://github.com/zeter1/ZeTer-Voice/issues)
+- [ZeTer Video Downloader - Issues](https://github.com/zeter1/ZeTer-Video-Downloader/issues)
+- [ZeTer Media Converter - Issues](https://github.com/zeter1/ZeTer-Media-Converter/issues)
+- [Windows PC Locker - Issues](https://github.com/zeter1/Windows-PC-Locker/issues)
+- [Vacancy Parser Pro - Issues](https://github.com/zeter1/Vacancy-Parser-Pro/issues)
+
 
 Jump to: [bug-report template](#copyable-template) · [suggest a feature](#how-to-suggest-a-feature) · [project diagnostics](#project-specific-diagnostics) · [report a vulnerability](#security-reports).
 
@@ -131,7 +163,7 @@ Include the Whisper model, CPU/CUDA mode, compute type, microphone, and the subs
 
 ### ZeTer Video Translator
 
-Identify the pipeline stage: Whisper, translation, Edge TTS/gTTS, Pause Sync, FFmpeg, final validation, or recovery.
+Report the mode (dubbing, original audio with subtitles or both), stage (Whisper/TinyASR, ZIP export, external AI, translation import/validation, TTS, Pause Sync, FFmpeg or recovery), model, language, version and error time. Use the task log and README. Do not attach private video, full transcripts or task archives without redaction.
 
 ### ZeTer OS
 
@@ -147,7 +179,7 @@ Include the site, video/MP3 mode, requested quality, yt-dlp version, and the rel
 
 ### ZeTer Voice
 
-Include the SAPI voice, reading/MP3 scenario, audio device, and a safe diagnostic excerpt.
+Report voice and SAPI/Silero engine, playback or MP3 export, audio device, version and redacted diagnostics. Review problem-log recording and retention settings.
 
 ### Windows PC Locker
 
@@ -156,3 +188,7 @@ Include sleep-prevention settings, timer configuration, and the lock/unlock sequ
 ## Security reports
 
 For potential vulnerabilities where public disclosure could create additional risk, follow the corresponding repository's `SECURITY.md` instructions and use a private contact path first.
+
+## Contribute improvements
+
+[Suggest a feature, test a build or contribute code](CONTRIBUTING_EN.md).

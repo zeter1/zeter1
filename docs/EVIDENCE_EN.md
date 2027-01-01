@@ -1,6 +1,13 @@
-[Profile](../README_EN.md) · [Technical review](../REVIEW_GUIDE_EN.md) · [Archived profile](archive/README_EN-2026-12-09.md)
+**[Русский](EVIDENCE.md) · English**
 
-# Engineering evidence
+[Profile](../README_EN.md) · [Applications and guides](../USER_GUIDE_EN.md) · [Technical portfolio](../REVIEW_GUIDE_EN.md) · [Support](../SUPPORT_EN.md) · [Security](../SECURITY_EN.md) · [History](../CHANGELOG.md)
+
+# Engineering decisions and software quality
+
+Cases connect a problem, decision, source code and observed verification. Pinned SHAs are historical evidence, not a promise of current state. The [automatically refreshed report](STATUS_EN.md) shows releases and CI for the latest snapshot. [Engineering practices](../ENGINEERING_EN.md).
+
+**How to read:** problem → decision → evidence → verification boundary.
+
 
 ## Engineering case studies
 
@@ -34,7 +41,17 @@ BSOD Investigator combines crash dumps, Event Log and driver metadata into a str
 
 **Code and evidence:** [BSOD architecture](https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md) · [BizPilot cash-flow engine](https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js).
 
-## Verifiable software quality
+### Translation exchange and subtitles
+
+The current Video Translator README documents local transcription, ZIP task export to external AI, import validation and dubbing or subtitle assembly. Missing parts can be exported again. This is a documented workflow, not a newly executed test.
+
+[README](https://github.com/zeter1/ZeTer-Video-Translator#readme) · [Actions](https://github.com/zeter1/ZeTer-Video-Translator/actions)
+
+### Recovery and diagnostics
+
+Media Converter documents media output validation and FFmpeg/FFprobe diagnostics. Specific hardware requires separate checks. [README](https://github.com/zeter1/ZeTer-Media-Converter#readme)
+
+## Historical verification snapshot
 
 The following is a GitHub Actions snapshot as of **9 December 2026**. For each of the six projects, a successful run matched the `main` commit SHA at review time. Links lead to specific runs and their results, not a generic badge.
 

@@ -13,7 +13,27 @@ for path in root.glob('assets/**/*.svg'):
     ET.parse(path)
 generated_pages = ['README.md', 'README_EN.md', 'docs/STATUS.md', 'docs/STATUS_EN.md',
                    'docs/DASHBOARD.md', 'docs/DASHBOARD_EN.md']
-for f in generated_pages:
+documentation_stems = ['USER_GUIDE', 'PROJECTS', 'REVIEW_GUIDE', 'docs/EVIDENCE',
+                       'SUPPORT', 'SECURITY', 'CONTRIBUTING']
+documentation_pages = [stem + suffix + '.md' for stem in documentation_stems for suffix in ('', '_EN')]
+# Static guides must not silently lose curated projects or their language counterparts.
+for suffix in ('', '_EN'):
+    for stem in ('USER_GUIDE', 'PROJECTS'):
+        page = (root / (stem + suffix + '.md')).read_text(encoding='utf-8')
+        for project in data['projects']:
+            assert 'https://github.com/zeter1/' + project['repo'] in page, (stem, suffix, project['repo'])
+    for stem in documentation_stems:
+        filename = stem + suffix + '.md'
+        counterpart = Path(stem + ('' if suffix else '_EN') + '.md').name
+        assert '](' + counterpart + ')' in (root / filename).read_text(encoding='utf-8'), (filename, counterpart)
+    readme = (root / ('README' + suffix + '.md')).read_text(encoding='utf-8')
+    heading = '## Documentation & contact' if suffix else '## Документация и контакты'
+    footer = readme.split(heading, 1)[1].split('**Contacts & social profiles**' if suffix else '**Контакты и социальные сети**', 1)[0]
+    assert re.findall(r'^- \[[^\]]+\]\(([^)]+)\)', footer, re.M) == [
+        'USER_GUIDE' + suffix + '.md', 'REVIEW_GUIDE' + suffix + '.md',
+        'SUPPORT' + suffix + '.md', 'CHANGELOG.md'], (suffix, 'documentation navigation')
+
+for f in generated_pages + documentation_pages:
     page = root / f
     text = page.read_text(encoding='utf-8')
     for link in re.findall(r'\]\(([^ )]+)\)', text) + re.findall(r'(?:src|srcset|href)="([^"]+)"', text):

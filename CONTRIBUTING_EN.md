@@ -1,8 +1,19 @@
-**Язык / Language:** [Русский](CONTRIBUTING.md) · **English**
+**[Русский](CONTRIBUTING.md) · English**
 
-[Profile](README_EN.md) · [Projects](PROJECTS_EN.md) · [Technical review](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Evidence](docs/EVIDENCE_EN.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
 
-# Propose a change or bug fix
+# Contributing to ZeTer projects
+
+## Choose a contribution path
+
+- **Feature idea:** describe the task, workaround and expected result; open an Issue in the relevant project.
+- **Testing:** specify version, OS/browser, test data, steps and result. Test pre-releases on copied data.
+- **Design and accessibility:** attach a redacted screenshot, explain the friction and suggest a verifiable improvement.
+- **Localization and documentation:** identify the page, original wording, correction and language; do not change commands without verification.
+- **Code:** follow the procedure below and the project's license terms.
+
+Acceptance depends on relevance, risk, compatibility and checks. AI assistance does not replace diff review, tests, dependency provenance and secret checks.
+
 
 This page helps prepare a reproducible contribution to a public repository listed on the profile. Each project has its own requirements: read its README, LICENSE (if present), CONTRIBUTING (if present), and open issues first. A pull request is not a promise of acceptance.
 

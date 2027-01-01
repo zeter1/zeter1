@@ -418,12 +418,10 @@ Automatic GitHub API snapshot for public projects. Personal commits are counted 
 
 ## Documentation & contact
 
-- [Find an application](USER_GUIDE_EN.md)
-- [5/15/30-minute review](REVIEW_GUIDE_EN.md)
-- [Engineering evidence](docs/EVIDENCE_EN.md)
-- [Project map](PROJECTS_EN.md)
-
-[User guide](USER_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [Contributing](CONTRIBUTING_EN.md) · [Changelog](CHANGELOG.md)
+- [Applications and user guides](USER_GUIDE_EN.md) - selection, launch, downloads and updates.
+- [Technical portfolio](REVIEW_GUIDE_EN.md) - architecture, engineering cases and project map.
+- [Support center](SUPPORT_EN.md) - diagnostics, security and contributing.
+- [Portfolio changelog](CHANGELOG.md)
 
 Check release status, requirements and checksums. Do not disable Windows protections to run an unverified build.
 
