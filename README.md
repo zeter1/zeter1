@@ -41,7 +41,7 @@
 
 **Технологии:** JavaScript · Canvas · ICC · PSD/PSB · Языки: JavaScript, CSS, Python, HTML, Shell
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 0 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/52989061014">failure</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Технический обзор</a>
+<a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Технический обзор</a>
 
 ---
 
@@ -63,7 +63,7 @@
 
 **Технологии:** Rust · Tauri · React · TypeScript · FFmpeg · Языки: TypeScript, Rust, CSS, JavaScript, PowerShell
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 0 · **Открытые Issues:** 1 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391">success</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Технический обзор</a>
+<a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Технический обзор</a>
 
 ---
 
@@ -85,7 +85,7 @@
 
 **Технологии:** Python · FFmpeg · WinAPI · NVENC · Языки: Python, PowerShell, Batchfile
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 5 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-screen-recorder/actions/runs/52989068195">success</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Технический обзор</a>
+<a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Технический обзор</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder - скриншот 1" width="100%"></a>
 
@@ -121,8 +121,6 @@
 
 **Технологии:** Python · yt-dlp · FFmpeg · Языки: Python, Batchfile
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 6 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/52989494705">success</a>
-
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - скриншот 1" width="100%"></a>
 
 ---
@@ -145,7 +143,7 @@
 
 **Технологии:** Python · Tkinter · FFmpeg · Языки: Python
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 9 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488085">success</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Технический обзор</a>
+<a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Технический обзор</a>
 
 ---
 
@@ -169,7 +167,7 @@
 
 **Технологии:** Python · Whisper · TinyASR · TTS · FFmpeg · Языки: Python, JavaScript, CSS, Batchfile
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 7 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099">success</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Технический обзор</a>
+<a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Технический обзор</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png" alt="ZeTer Video Translator - скриншот 1" width="100%"></a>
 
@@ -199,7 +197,7 @@
 
 **Технологии:** Python · Whisper · GigaAM · WebView2 · Windows API · Языки: Python, JavaScript, CSS, HTML
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 3 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/52987870888">success</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Технический обзор</a>
+<a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Технический обзор</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow - скриншот 1" width="100%"></a>
 
@@ -235,8 +233,6 @@
 
 **Технологии:** Python · Windows SAPI · FFmpeg · Языки: Python, Batchfile
 
-**Звёзды:** 1 · **Скачивания файлов релизов:** 2 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591459">success</a>
-
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice - скриншот 1" width="100%"></a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg" alt="ZeTer Voice - скриншот 2" width="100%"></a>
@@ -271,7 +267,7 @@
 
 **Технологии:** JavaScript · Python · pywebview · Языки: JavaScript, Python, CSS, HTML, Batchfile
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 3 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-OS/actions/runs/52989728079">success</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Технический обзор</a>
+<a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Технический обзор</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg" alt="ZeTer OS - скриншот 1" width="100%"></a>
 
@@ -293,7 +289,7 @@
 
 **Технологии:** JavaScript · localStorage · Языки: JavaScript, HTML, CSS, Shell, Python
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 0 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BizPilot/actions/runs/52989279677">success</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Технический обзор</a>
+<a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Технический обзор</a>
 
 ---
 
@@ -314,8 +310,6 @@
 **Стабильный релиз:** -
 
 **Технологии:** Python · Tkinter · Excel · Языки: Python, PowerShell, Batchfile
-
-**Звёзды:** 0 · **Скачивания файлов релизов:** 1 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876848">success</a>
 
 ---
 
@@ -339,7 +333,7 @@
 
 **Технологии:** Python · WinDbg/CDB · Event Log · Языки: Python, Batchfile
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 9 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493">success</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Технический обзор</a>
+<a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Технический обзор</a>
 
 ---
 
@@ -361,8 +355,6 @@
 
 **Технологии:** Python · WinAPI · WTS · Языки: Python, PowerShell, Batchfile
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 3 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118663">success</a>
-
 ---
 
 <br><br><br>
@@ -383,7 +375,7 @@
 
 **Технологии:** JavaScript · Three.js · WebGL · Языки: JavaScript, CSS, HTML, Python
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 0 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/CYBER-RACE/actions/runs/52989285558">success</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Технический обзор</a>
+<a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Технический обзор</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE - скриншот 1" width="100%"></a>
 
@@ -413,8 +405,6 @@
 
 **Технологии:** JavaScript · Three.js · WebGL · Языки: JavaScript, Python, CSS, HTML
 
-**Звёзды:** 0 · **Скачивания файлов релизов:** 0 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/52988337343">success</a>
-
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE - скриншот 1" width="100%"></a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg" alt="ZAP ZONE - скриншот 2" width="100%"></a>
@@ -442,8 +432,6 @@
 **Платформа:** Браузерная игра
 
 **Технологии:** JavaScript · Three.js · WebGL · Языки: JavaScript, Python, CSS, HTML
-
-**Звёзды:** 0 · **Скачивания файлов релизов:** 0 · **Открытые Issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ForestHunter/actions/runs/52988331422">failure</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter - скриншот 1" width="100%"></a>
 
