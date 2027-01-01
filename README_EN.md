@@ -41,6 +41,8 @@ Layered image editor with masks and color management.
 
 ---
 
+<br><br><br><br><br>
+
 #### <a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a>
 
 Multitrack video editor for Windows; see the repository for development status and features.
@@ -56,6 +58,8 @@ Multitrack video editor for Windows; see the repository for development status a
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 1 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391">success</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a>
 
 ---
+
+<br><br><br><br><br>
 
 #### <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a>
 
@@ -87,6 +91,8 @@ Screen and audio recording, screenshots and capture recovery.
 
 ---
 
+<br><br><br><br><br>
+
 #### <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a>
 
 Queued video and audio downloads and processing.
@@ -105,6 +111,8 @@ Queued video and audio downloads and processing.
 
 ---
 
+<br><br><br><br><br>
+
 #### <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a>
 
 Media conversion, merging and output verification.
@@ -120,6 +128,8 @@ Media conversion, merging and output verification.
 **Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488085">success</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a>
 
 ---
+
+<br><br><br><br><br>
 
 ### AI & speech
 
@@ -146,6 +156,8 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/voices.png" alt="ZeTer Video Translator - screenshot 4" width="100%"></a>
 
 ---
+
+<br><br><br><br><br>
 
 #### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
@@ -177,6 +189,8 @@ Local dictation and text insertion into the active Windows field.
 
 ---
 
+<br><br><br><br><br>
+
 #### <a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a>
 
 Text-to-speech and MP3 export on Windows.
@@ -205,6 +219,8 @@ Text-to-speech and MP3 export on Windows.
 
 ---
 
+<br><br><br><br><br>
+
 ### Productivity
 
 #### <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a>
@@ -225,6 +241,8 @@ Local-first workspace with windows, tasks and files.
 
 ---
 
+<br><br><br><br><br>
+
 #### <a href="https://github.com/zeter1/BizPilot">BizPilot</a>
 
 Local-first CRM, orders, invoices and cash-flow forecasting.
@@ -238,6 +256,8 @@ Local-first CRM, orders, invoices and cash-flow forecasting.
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BizPilot/actions/runs/52989279677">success</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a>
 
 ---
+
+<br><br><br><br><br>
 
 #### <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a>
 
@@ -254,6 +274,8 @@ Job aggregation, filtering, deduplication and export.
 **Stars:** 0 · **Release asset downloads:** 1 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876848">success</a>
 
 ---
+
+<br><br><br><br><br>
 
 ### System tools
 
@@ -273,6 +295,8 @@ Windows crash investigation with confidence-rated diagnostic hypotheses.
 
 ---
 
+<br><br><br><br><br>
+
 #### <a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a>
 
 Windows session locking and sleep prevention during background work.
@@ -288,6 +312,8 @@ Windows session locking and sleep prevention during background work.
 **Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118663">success</a>
 
 ---
+
+<br><br><br><br><br>
 
 ### 3D & simulation
 
@@ -315,6 +341,8 @@ Windows session locking and sleep prevention during background work.
 
 ---
 
+<br><br><br><br><br>
+
 #### <a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a>
 
 Browser-based team 3D FPS with AI bots.
@@ -338,6 +366,8 @@ Browser-based team 3D FPS with AI bots.
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/05-smoke-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/05-smoke-firefight.jpg" alt="ZAP ZONE - screenshot 5" width="100%"></a>
 
 ---
+
+<br><br><br><br><br>
 
 #### <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a>
 

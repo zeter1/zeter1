@@ -19,6 +19,7 @@ export function renderCatalog(projects,categories,lang,cards){
  const badge=(url,label,color,logo)=>`<a href="${esc(url)}"><img alt="${esc(label)}" src="https://img.shields.io/badge/${encodeURIComponent(label).replace(/-/g,"--")}-${color}?style=for-the-badge${logo?"&amp;logo="+logo:""}&amp;logoColor=white"></a>`;
  const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`,stat=x=>Number.isInteger(x)&&x>=0?String(x):"-",rows=cards.projects??{};
  let out="\n";
+ let remaining=projects.filter(p=>Object.hasOwn(categories,p.category)).length;
  for(const [cat,labels] of Object.entries(categories)){
   out+=`### ${labels[ru?0:1]}\n\n`;
   for(const p of projects.filter(p=>p.category===cat)){
@@ -44,6 +45,7 @@ export function renderCatalog(projects,categories,lang,cards){
    const images=m.screenshots?.length?m.screenshots:p.screenshots??(p.screenshot?[p.screenshot]:[]);
    for(const [i,image] of images.entries())out+=`<a href="${esc(image)}"><img src="${esc(image)}" alt="${esc(p.name)} - ${tr("скриншот","screenshot")} ${i+1}" width="100%"></a>\n\n`;
    out+="---\n\n";
+   if(--remaining>0)out+="<br><br><br><br><br>\n\n";
   }
  }return out.trimEnd()+"\n";
 }
