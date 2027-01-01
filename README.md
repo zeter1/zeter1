@@ -27,6 +27,8 @@
 
 ### Графика и видео
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a>
 
 Графический редактор со слоями, масками и управлением цветом.
@@ -42,6 +44,8 @@
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a>
 
@@ -60,6 +64,8 @@
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a>
 
@@ -93,6 +99,8 @@
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a>
 
 Очередь загрузки и обработки видео и аудио.
@@ -113,6 +121,8 @@
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a>
 
 Конвертация, объединение и проверка медиарезультатов.
@@ -132,6 +142,8 @@
 <br><br><br>
 
 ### AI и речь
+
+---
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a>
 
@@ -158,6 +170,8 @@
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
@@ -191,6 +205,8 @@
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a>
 
 Озвучивание текстов и экспорт MP3 на Windows.
@@ -223,6 +239,8 @@
 
 ### Рабочие приложения
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a>
 
 Local-first рабочее пространство с окнами, задачами и файлами.
@@ -243,6 +261,8 @@ Local-first рабочее пространство с окнами, задач�
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/BizPilot">BizPilot</a>
 
 Local-first CRM, заказы, счета и прогноз денежного потока.
@@ -258,6 +278,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a>
 
@@ -279,6 +301,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 ### Системные инструменты
 
+---
+
 #### <a href="https://github.com/zeter1/BSOD-Investigator">BSOD Investigator</a>
 
 Расследование сбоев Windows с оценкой уверенности диагностических гипотез.
@@ -296,6 +320,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a>
 
@@ -316,6 +342,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 <br><br><br>
 
 ### 3D и симуляции
+
+---
 
 #### <a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a>
 
@@ -343,6 +371,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a>
 
 Браузерный командный 3D FPS с AI-ботами.
@@ -368,6 +398,8 @@ Local-first CRM, заказы, счета и прогноз денежного �
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a>
 

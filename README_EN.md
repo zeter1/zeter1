@@ -27,6 +27,8 @@ My goal is to create functional, reliable, and user-friendly software that solve
 
 ### Graphics & media
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a>
 
 Layered image editor with masks and color management.
@@ -42,6 +44,8 @@ Layered image editor with masks and color management.
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a>
 
@@ -60,6 +64,8 @@ Multitrack video editor for Windows; see the repository for development status a
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a>
 
@@ -93,6 +99,8 @@ Screen and audio recording, screenshots and capture recovery.
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a>
 
 Queued video and audio downloads and processing.
@@ -113,6 +121,8 @@ Queued video and audio downloads and processing.
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a>
 
 Media conversion, merging and output verification.
@@ -132,6 +142,8 @@ Media conversion, merging and output verification.
 <br><br><br>
 
 ### AI & speech
+
+---
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a>
 
@@ -158,6 +170,8 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
@@ -191,6 +205,8 @@ Local dictation and text insertion into the active Windows field.
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a>
 
 Text-to-speech and MP3 export on Windows.
@@ -223,6 +239,8 @@ Text-to-speech and MP3 export on Windows.
 
 ### Productivity
 
+---
+
 #### <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a>
 
 Local-first workspace with windows, tasks and files.
@@ -243,6 +261,8 @@ Local-first workspace with windows, tasks and files.
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/BizPilot">BizPilot</a>
 
 Local-first CRM, orders, invoices and cash-flow forecasting.
@@ -258,6 +278,8 @@ Local-first CRM, orders, invoices and cash-flow forecasting.
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a>
 
@@ -279,6 +301,8 @@ Job aggregation, filtering, deduplication and export.
 
 ### System tools
 
+---
+
 #### <a href="https://github.com/zeter1/BSOD-Investigator">BSOD Investigator</a>
 
 Windows crash investigation with confidence-rated diagnostic hypotheses.
@@ -296,6 +320,8 @@ Windows crash investigation with confidence-rated diagnostic hypotheses.
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a>
 
@@ -316,6 +342,8 @@ Windows session locking and sleep prevention during background work.
 <br><br><br>
 
 ### 3D & simulation
+
+---
 
 #### <a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a>
 
@@ -343,6 +371,8 @@ Windows session locking and sleep prevention during background work.
 
 <br><br><br>
 
+---
+
 #### <a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a>
 
 Browser-based team 3D FPS with AI bots.
@@ -368,6 +398,8 @@ Browser-based team 3D FPS with AI bots.
 ---
 
 <br><br><br>
+
+---
 
 #### <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a>
 

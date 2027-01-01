@@ -25,7 +25,7 @@ export function renderCatalog(projects,categories,lang,cards){
   for(const p of projects.filter(p=>p.category===cat)){
    const u="https://github.com/zeter1/"+p.repo,m=rows[p.repo]??{},kind=p.kind??"source",desktop=kind==="desktop"||kind==="hybrid",web=["web","game","hybrid"].includes(kind),branch=m.branch??"main",zip=web&&m.main===true?`${u}/archive/refs/heads/main.zip`:null;
    const platform=kind==="game"?tr("Браузерная игра","Browser game"):kind==="web"?tr("Веб-приложение","Web application"):kind==="hybrid"?tr("Windows и браузер","Windows & browser"):desktop?"Windows":tr("Исходный код","Source code");
-   out+=`#### <a href="${u}">${esc(p.name)}</a>\n\n${esc(p[lang])}\n\n`;
+   out+=`---\n\n#### <a href="${u}">${esc(p.name)}</a>\n\n${esc(p[lang])}\n\n`;
    const actions=[];
    if(p.demo)actions.push(badge(p.demo,kind==="game"?tr("Играть в браузере","Play in browser"):tr("Открыть в браузере","Open in browser"),"22863a","googlechrome"));
    if(desktop)actions.push(badge(u+"/releases",tr("Скачать","Download"),"22863a","github"));
