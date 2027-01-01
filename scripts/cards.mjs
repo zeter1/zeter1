@@ -38,7 +38,7 @@ export function renderCatalog(projects,categories,lang,cards){
    const release=m.stable?.tag;
    out+=`**${tr("Платформа","Platform")}:** ${platform}\n\n`;
    if(desktop)out+=`**${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"-"}\n\n`;
-   out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}${m.languages?.length?" · "+tr("Языки","Languages")+": "+esc(m.languages.join(", ")):""}\n\n`;
+   out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}\n\n`;
    if(p.evidence)out+=link(p.evidence,tr("Технический обзор","Technical review"))+"\n\n";
    if(web&&!zip)out+=`${tr("ZIP ветки main пока не подтверждён.","The main branch ZIP is not verified yet.")}\n\n`;
    const images=m.screenshots?.length?m.screenshots:p.screenshots??(p.screenshot?[p.screenshot]:[]);
