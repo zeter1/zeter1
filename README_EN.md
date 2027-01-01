@@ -29,11 +29,9 @@ Layered image editor with masks and color management.
 
 <a href="https://dkoles.com/servisi/PhotoEditor/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Web application · **Status:** Source code
+**Platform:** Web application
 
-**Source version:** 1.60.0 · **Updated:** 2026-12-31
-
-**Technologies:** JavaScript · Canvas · ICC · PSD/PSB · Languages: JavaScript, CSS, Python, HTML, Shell · **License:** —
+**Technologies:** JavaScript · Canvas · ICC · PSD/PSB · Languages: JavaScript, CSS, Python, HTML, Shell
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/52989061014">failure</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Technical review</a>
 
@@ -45,11 +43,11 @@ Multitrack video editor for Windows; see the repository for development status a
 
 <a href="https://github.com/zeter1/zeter-video-editor/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** No stable build found
+**Platform:** Windows
 
-**Source version:** 0.1.0-alpha.59 · **Updated:** 2026-12-09 · **Stable release:** —
+**Stable release:** —
 
-**Technologies:** Rust · Tauri · React · TypeScript · FFmpeg · Languages: TypeScript, Rust, CSS, JavaScript, PowerShell · **License:** —
+**Technologies:** Rust · Tauri · React · TypeScript · FFmpeg · Languages: TypeScript, Rust, CSS, JavaScript, PowerShell
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 1 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391">success</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a>
 
@@ -61,11 +59,11 @@ Screen and audio recording, screenshots and capture recovery.
 
 <a href="https://github.com/zeter1/zeter-screen-recorder/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable build published
+**Platform:** Windows
 
-**Source version:** v109 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/zeter-screen-recorder/releases">v109</a>
+**Stable release:** <a href="https://github.com/zeter1/zeter-screen-recorder/releases">v109</a>
 
-**Technologies:** Python · FFmpeg · WinAPI · NVENC · Languages: Python, PowerShell, Batchfile · **License:** —
+**Technologies:** Python · FFmpeg · WinAPI · NVENC · Languages: Python, PowerShell, Batchfile
 
 **Stars:** 0 · **Release asset downloads:** 5 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-screen-recorder/actions/runs/52989068195">success</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Technical review</a>
 
@@ -91,11 +89,11 @@ Queued video and audio downloads and processing.
 
 <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable build published
+**Platform:** Windows
 
-**Source version:** 08abe74c · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">build-3efd49d</a>
+**Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">build-3efd49d</a>
 
-**Technologies:** Python · yt-dlp · FFmpeg · Languages: Python, Batchfile · **License:** —
+**Technologies:** Python · yt-dlp · FFmpeg · Languages: Python, Batchfile
 
 **Stars:** 0 · **Release asset downloads:** 6 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/52989494705">success</a>
 
@@ -109,11 +107,11 @@ Media conversion, merging and output verification.
 
 <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable build published
+**Platform:** Windows
 
-**Source version:** 3.3.6 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">v3.3.6</a>
+**Stable release:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">v3.3.6</a>
 
-**Technologies:** Python · Tkinter · FFmpeg · Languages: Python · **License:** —
+**Technologies:** Python · Tkinter · FFmpeg · Languages: Python
 
 **Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488085">success</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a>
 
@@ -127,11 +125,11 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable build published
+**Platform:** Windows
 
-**Source version:** 2027.01.01.47 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">build-2c3c467</a>
+**Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">build-2c3c467</a>
 
-**Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg · Languages: Python, JavaScript, CSS, Batchfile · **License:** —
+**Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg · Languages: Python, JavaScript, CSS, Batchfile
 
 **Stars:** 0 · **Release asset downloads:** 5 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099">success</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
 
@@ -151,11 +149,11 @@ Local dictation and text insertion into the active Windows field.
 
 <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable build published
+**Platform:** Windows
 
-**Source version:** a5499365 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">build-3656643</a>
+**Stable release:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">build-3656643</a>
 
-**Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API · Languages: Python, JavaScript, CSS, HTML · **License:** —
+**Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API · Languages: Python, JavaScript, CSS, HTML
 
 **Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/52987870888">success</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a>
 
@@ -181,11 +179,11 @@ Text-to-speech and MP3 export on Windows.
 
 <a href="https://github.com/zeter1/ZeTer-Voice/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Stable release without recognized Windows build
+**Platform:** Windows
 
-**Source version:** 4.2.11 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Voice/releases">build-6e1375b</a>
+**Stable release:** <a href="https://github.com/zeter1/ZeTer-Voice/releases">build-6e1375b</a>
 
-**Technologies:** Python · Windows SAPI · FFmpeg · Languages: Python, Batchfile · **License:** —
+**Technologies:** Python · Windows SAPI · FFmpeg · Languages: Python, Batchfile
 
 **Stars:** 1 · **Release asset downloads:** 2 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591459">success</a>
 
@@ -211,11 +209,11 @@ Local-first workspace with windows, tasks and files.
 
 <a href="https://dkoles.com/zeteros/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows & browser · **Status:** Pre-release only in snapshot
+**Platform:** Windows & browser
 
-**Source version:** 4.0.162 · **Updated:** 2026-12-31 · **Stable release:** —
+**Stable release:** —
 
-**Technologies:** JavaScript · Python · pywebview · Languages: JavaScript, Python, CSS, HTML, Batchfile · **License:** —
+**Technologies:** JavaScript · Python · pywebview · Languages: JavaScript, Python, CSS, HTML, Batchfile
 
 **Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-OS/actions/runs/52989728079">success</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Technical review</a>
 
@@ -229,11 +227,9 @@ Local-first CRM, orders, invoices and cash-flow forecasting.
 
 <a href="https://dkoles.com/portfolio/bizpilot/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Web application · **Status:** Source code
+**Platform:** Web application
 
-**Source version:** 27e99213 · **Updated:** 2026-12-31
-
-**Technologies:** JavaScript · localStorage · Languages: JavaScript, HTML, CSS, Shell, Python · **License:** —
+**Technologies:** JavaScript · localStorage · Languages: JavaScript, HTML, CSS, Shell, Python
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BizPilot/actions/runs/52989279677">success</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a>
 
@@ -245,11 +241,11 @@ Job aggregation, filtering, deduplication and export.
 
 <a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Pre-release only in snapshot
+**Platform:** Windows
 
-**Source version:** 4.9 · **Updated:** 2026-12-31 · **Stable release:** —
+**Stable release:** —
 
-**Technologies:** Python · Tkinter · Excel · Languages: Python, PowerShell, Batchfile · **License:** —
+**Technologies:** Python · Tkinter · Excel · Languages: Python, PowerShell, Batchfile
 
 **Stars:** 0 · **Release asset downloads:** 1 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876848">success</a>
 
@@ -263,11 +259,11 @@ Windows crash investigation with confidence-rated diagnostic hypotheses.
 
 <a href="https://github.com/zeter1/BSOD-Investigator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Pre-release only in snapshot
+**Platform:** Windows
 
-**Source version:** 1.6.0 · **Updated:** 2026-12-31 · **Stable release:** —
+**Stable release:** —
 
-**Technologies:** Python · WinDbg/CDB · Event Log · Languages: Python, Batchfile · **License:** —
+**Technologies:** Python · WinDbg/CDB · Event Log · Languages: Python, Batchfile
 
 **Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493">success</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a>
 
@@ -279,11 +275,11 @@ Windows session locking and sleep prevention during background work.
 
 <a href="https://github.com/zeter1/Windows-PC-Locker/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Windows · **Status:** Pre-release only in snapshot
+**Platform:** Windows
 
-**Source version:** 7b816ea1 · **Updated:** 2026-12-31 · **Stable release:** —
+**Stable release:** —
 
-**Technologies:** Python · WinAPI · WTS · Languages: Python, PowerShell, Batchfile · **License:** —
+**Technologies:** Python · WinAPI · WTS · Languages: Python, PowerShell, Batchfile
 
 **Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118663">success</a>
 
@@ -297,11 +293,9 @@ Windows session locking and sleep prevention during background work.
 
 <a href="https://dkoles.com/Games/cyber-race/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Browser game · **Status:** Source code
+**Platform:** Browser game
 
-**Source version:** a0665b5e · **Updated:** 2026-12-31
-
-**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, CSS, HTML, Python · **License:** —
+**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, CSS, HTML, Python
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/CYBER-RACE/actions/runs/52989285558">success</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a>
 
@@ -323,11 +317,9 @@ Browser-based team 3D FPS with AI bots.
 
 <a href="https://dkoles.com/Games/ZAP_ZONE/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Browser game · **Status:** Source code
+**Platform:** Browser game
 
-**Source version:** v22.2 · **Updated:** 2026-12-31
-
-**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML · **License:** —
+**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/52988337343">success</a>
 
@@ -349,11 +341,9 @@ Browser-based team 3D FPS with AI bots.
 
 <a href="https://dkoles.com/Games/ForestHunter/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
-**Platform:** Browser game · **Status:** Source code
+**Platform:** Browser game
 
-**Source version:** 2026.12.30-improved · **Updated:** 2026-12-31
-
-**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML · **License:** —
+**Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ForestHunter/actions/runs/52988331422">failure</a>
 

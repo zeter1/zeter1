@@ -34,12 +34,10 @@ export function renderCatalog(projects,categories,lang,cards){
    actions.push(badge(u,tr("Репозиторий","Repository"),"59636e","github"),badge(u+"#readme",tr("Инструкция","Guide"),"59636e"));
    if(m.hasIssues!==false)actions.push(badge(u+"/issues",tr("Сообщить о проблеме","Report issue"),"59636e"));
    out+=actions.join(" ")+"\n\n";
-   const release=m.stable?.tag,availability=m.stable?.binary;
-   out+=`**${tr("Платформа","Platform")}:** ${platform} · **${tr("Состояние","Status")}:** ${m.archived?tr("Архив","Archived"):desktop?(release?(availability===false?tr("Стабильный релиз без распознанной Windows-сборки","Stable release without recognized Windows build"):availability===true?tr("Стабильная сборка опубликована","Stable build published"):tr("Стабильный релиз; наличие сборки уточняйте","Stable release; check build availability")):m.latest?.prerelease?tr("Только предварительный релиз в срезе","Pre-release only in snapshot"):m.releaseKnown?tr("Стабильная сборка не найдена","No stable build found"):tr("Релиз не проверен","Release not verified")):tr("Исходный код","Source code")}\n\n`;
-   out+=`**${tr("Версия исходников","Source version")}:** ${esc(m.version??m.sha?.slice(0,8)??"—")} · **${tr("Обновлено","Updated")}:** ${esc(m.updated?.slice(0,10)??"—")}`;
-   if(desktop)out+=` · **${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"—"}`;
-   out+="\n\n";
-   out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}${m.languages?.length?" · "+tr("Языки","Languages")+": "+esc(m.languages.join(", ")):""} · **${tr("Лицензия","License")}:** ${esc(m.license??"—")}\n\n`;
+   const release=m.stable?.tag;
+   out+=`**${tr("Платформа","Platform")}:** ${platform}\n\n`;
+   if(desktop)out+=`**${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"—"}\n\n`;
+   out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}${m.languages?.length?" · "+tr("Языки","Languages")+": "+esc(m.languages.join(", ")):""}\n\n`;
    const ci=m.ci?link(m.ci.url??u+"/actions",m.ci.status==="completed"?(m.ci.conclusion??"unknown"):m.ci.status):"—";
    out+=`**${tr("Звёзды","Stars")}:** ${stat(m.stars)} · **${tr("Скачивания файлов релизов","Release asset downloads")}:** ${stat(m.downloads)} · **${tr("Открытые Issues","Open issues")}:** ${stat(m.issues)} · **CI / HEAD:** ${ci}${p.evidence?" · "+link(p.evidence,tr("Технический обзор","Technical review")):""}\n\n`;
    if(web&&!zip)out+=`${tr("ZIP ветки main пока не подтверждён.","The main branch ZIP is not verified yet.")}\n\n`;

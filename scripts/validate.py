@@ -47,6 +47,7 @@ for f in ['README.md', 'README_EN.md']:
     headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
     assert len(headings) == len(projects) and set(headings) == set(projects), (f, 'complete project headings')
     assert not re.search(r"^\*\*(?:Что нового|What's new)", text, re.M), (f, 'changelog button only')
+    assert not re.search(r"\*\*(?:Лицензия|License|Версия исходников|Source version|Обновлено|Updated|Состояние|Status):\*\*", text), (f, 'compact card fields')
     for repo in projects:
         card = next((p for p in data['projects'] if p['repo'] == repo), {})
         kind = card.get('kind', 'source')
