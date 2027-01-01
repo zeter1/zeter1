@@ -19,9 +19,18 @@
 
 **Контакты и социальные сети**
 
-[Сайт и портфолио](https://dkoles.com/) · [Email](mailto:zeter11@gmail.com) · [Telegram](https://t.me/zeter1) · [LinkedIn](https://www.linkedin.com/in/zeter/)
-
-[Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram-группа](https://t.me/zeterchat)
+- [Сайт и портфолио](https://dkoles.com/)
+- [Email](mailto:zeter11@gmail.com)
+- [Telegram](https://t.me/zeter1)
+- [LinkedIn](https://www.linkedin.com/in/zeter/)
+- [Facebook](https://www.facebook.com/zeter1)
+- [VK](https://vk.ru/zeter1)
+- [Instagram](https://www.instagram.com/zeter1992/)
+- [TenChat](https://tenchat.ru/zeter)
+- [X](https://x.com/zeter1)
+- [Threads](https://www.threads.com/@zeter1992)
+- [OK](https://ok.ru/zeter1)
+- [Telegram-группа](https://t.me/zeterchat)
 
 ## Мои разработки
 
@@ -506,6 +515,15 @@
 
 **Контакты и социальные сети**
 
-[Сайт и портфолио](https://dkoles.com/) · [Email](mailto:zeter11@gmail.com) · [Telegram](https://t.me/zeter1) · [LinkedIn](https://www.linkedin.com/in/zeter/)
-
-[Facebook](https://www.facebook.com/zeter1) · [VK](https://vk.ru/zeter1) · [Instagram](https://www.instagram.com/zeter1992/) · [TenChat](https://tenchat.ru/zeter) · [X](https://x.com/zeter1) · [Threads](https://www.threads.com/@zeter1992) · [OK](https://ok.ru/zeter1) · [Telegram-группа](https://t.me/zeterchat)
+- [Сайт и портфолио](https://dkoles.com/)
+- [Email](mailto:zeter11@gmail.com)
+- [Telegram](https://t.me/zeter1)
+- [LinkedIn](https://www.linkedin.com/in/zeter/)
+- [Facebook](https://www.facebook.com/zeter1)
+- [VK](https://vk.ru/zeter1)
+- [Instagram](https://www.instagram.com/zeter1992/)
+- [TenChat](https://tenchat.ru/zeter)
+- [X](https://x.com/zeter1)
+- [Threads](https://www.threads.com/@zeter1992)
+- [OK](https://ok.ru/zeter1)
+- [Telegram-группа](https://t.me/zeterchat)
