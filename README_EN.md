@@ -20,7 +20,7 @@ My goal is to create functional, reliable, and user-friendly software that solve
 **Contacts & social profiles**
 
 - [Website & portfolio](https://dkoles.com/)
-- [Email](mailto:zeter11@gmail.com)
+- `zeter11@gmail.com`
 - [Telegram](https://t.me/zeter1)
 - [LinkedIn](https://www.linkedin.com/in/zeter/)
 - [Facebook](https://www.facebook.com/zeter1)
@@ -516,7 +516,7 @@ Check release status, requirements and checksums. Do not disable Windows protect
 **Contacts & social profiles**
 
 - [Website & portfolio](https://dkoles.com/)
-- [Email](mailto:zeter11@gmail.com)
+- `zeter11@gmail.com`
 - [Telegram](https://t.me/zeter1)
 - [LinkedIn](https://www.linkedin.com/in/zeter/)
 - [Facebook](https://www.facebook.com/zeter1)
