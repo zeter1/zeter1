@@ -17,7 +17,7 @@ export function parseChangelog(text){
 export function renderCatalog(projects,categories,lang,cards){
  const ru=lang==="ru",tr=(a,b)=>ru?a:b,esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  const badge=(url,label,color,logo)=>`<a href="${esc(url)}"><img alt="${esc(label)}" src="https://img.shields.io/badge/${encodeURIComponent(label).replace(/-/g,"--")}-${color}?style=for-the-badge${logo?"&amp;logo="+logo:""}&amp;logoColor=white"></a>`;
- const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`,stat=x=>Number.isInteger(x)&&x>=0?String(x):"-",rows=cards.projects??{};
+ const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`,rows=cards.projects??{};
  let out="\n";
  let remaining=projects.filter(p=>Object.hasOwn(categories,p.category)).length;
  for(const [cat,labels] of Object.entries(categories)){
@@ -39,8 +39,7 @@ export function renderCatalog(projects,categories,lang,cards){
    out+=`**${tr("Платформа","Platform")}:** ${platform}\n\n`;
    if(desktop)out+=`**${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"-"}\n\n`;
    out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}${m.languages?.length?" · "+tr("Языки","Languages")+": "+esc(m.languages.join(", ")):""}\n\n`;
-   const ci=m.ci?link(m.ci.url??u+"/actions",m.ci.status==="completed"?(m.ci.conclusion??"unknown"):m.ci.status):"-";
-   out+=`**${tr("Звёзды","Stars")}:** ${stat(m.stars)} · **${tr("Скачивания файлов релизов","Release asset downloads")}:** ${stat(m.downloads)} · **${tr("Открытые Issues","Open issues")}:** ${stat(m.issues)} · **CI / HEAD:** ${ci}${p.evidence?" · "+link(p.evidence,tr("Технический обзор","Technical review")):""}\n\n`;
+   if(p.evidence)out+=link(p.evidence,tr("Технический обзор","Technical review"))+"\n\n";
    if(web&&!zip)out+=`${tr("ZIP ветки main пока не подтверждён.","The main branch ZIP is not verified yet.")}\n\n`;
    const images=m.screenshots?.length?m.screenshots:p.screenshots??(p.screenshot?[p.screenshot]:[]);
    for(const [i,image] of images.entries())out+=`<a href="${esc(image)}"><img src="${esc(image)}" alt="${esc(p.name)} - ${tr("скриншот","screenshot")} ${i+1}" width="100%"></a>\n\n`;
