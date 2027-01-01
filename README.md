@@ -2,9 +2,9 @@
 **Русский · [English](README_EN.md)**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark-v2.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-ru-light-v2.svg">
-  <img src="assets/hero-ru-light-v2.svg" alt="Дмитрий Колесниченко — Веб-разработчик и разработчик ПО" width="640">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark-v3.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-ru-light-v3.svg">
+  <img src="assets/hero-ru-light-v3.svg" alt="Дмитрий Колесниченко — Веб-разработчик и разработчик ПО" width="640">
 </picture>
 
 Разрабатываю сайты и веб-приложения, настольное ПО для Windows, мультимедийные инструменты и локальные AI-решения. Фокус — архитектура, сохранность данных, системные интеграции и проверяемые результаты.

@@ -8,7 +8,7 @@
 - One accessible, theme-aware text banner with name and professional role; no duplicate text heading or decorative logo; accessible image alt text, single-column project sections, one visible heading per project, compact technology labels; avoid fake metrics and remote tracking counters.
 - Use real screenshots only, sourced from a verified app or repository. Prefer commit-pinned screenshot URLs. Do not generate decorative project logos, placeholder screenshots or branded SVG cards.
 
-- Profile hero: compact 640×200 SVG with a 42-unit name and 30-unit role, 640px display-width cap, matching light/dark and RU/EN versions. At a 320px content width, nominal text sizes are 21px and 15px; keep text within the canvas.
+- Profile hero: compact 640×160 SVG with a 42-unit name and 30-unit role, 640px display-width cap, matching light/dark and RU/EN versions. At a 320px content width, nominal text sizes are 21px and 15px; keep text within the canvas; omit the bottom technology tagline.
 
 ## Application README contract / Стандарт README приложения
 
