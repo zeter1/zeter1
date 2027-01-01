@@ -4,7 +4,7 @@
 
 # Гайд по техническому просмотру портфолио
 
-Этот файл даёт короткий маршрут по двум основным направлениям профиля: **Web Development** и **Python Development**. Цель — быстро перейти от описания к коду, архитектуре, тестам и проверяемым инженерным решениям.
+Этот файл даёт короткий маршрут по двум основным направлениям профиля: **Web Development** и **Python Development**. Цель - быстро перейти от описания к коду, архитектуре, тестам и проверяемым инженерным решениям.
 
 ## 5 минут
 
@@ -12,9 +12,9 @@
 
 | Направление | Код → проверка | На что обратить внимание |
 |---|---|---|
-| Web / бизнес-приложения — **BizPilot** | [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js) → [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs) | Как финансовые расчёты отделены от интерфейса и какие граничные случаи проверяются. |
-| Python / Windows — **ZeTer Screen Recorder** | [`screen_recorder/`](https://github.com/zeter1/zeter-screen-recorder/tree/main/screen_recorder) → [`tests/verify_capture_recovery.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_capture_recovery.py) · [`tests/verify_save_safety.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_save_safety.py) | Как устроены восстановление захвата и сохранение результата; какие сценарии покрывают проверки. |
-| Web / графика — **ZeTer Photo Editor** | [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters) → [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs) | Граница между форматом файла и внутренними данными изображения; проверки управления цветом. |
+| Web / бизнес-приложения - **BizPilot** | [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js) → [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs) | Как финансовые расчёты отделены от интерфейса и какие граничные случаи проверяются. |
+| Python / Windows - **ZeTer Screen Recorder** | [`screen_recorder/`](https://github.com/zeter1/zeter-screen-recorder/tree/main/screen_recorder) → [`tests/verify_capture_recovery.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_capture_recovery.py) · [`tests/verify_save_safety.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_save_safety.py) | Как устроены восстановление захвата и сохранение результата; какие сценарии покрывают проверки. |
+| Web / графика - **ZeTer Photo Editor** | [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters) → [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs) | Граница между форматом файла и внутренними данными изображения; проверки управления цветом. |
 
 За пять минут: **1)** прочитайте описание проекта; **2)** откройте код и соответствующую проверку из таблицы; **3)** посмотрите, что запускает workflow в `.github/workflows/`, и результат нужного запуска во вкладке **Actions**. Сверяйте ветку и commit: зелёный запуск другой ревизии не подтверждает текущую.
 
@@ -34,25 +34,25 @@
 | Local speech-to-text | ZeTer VoiceFlow | `voiceflow.py`, `docs/` | faster-whisper, CPU/CUDA, Windows input |
 | Long AI/multimedia workflow | ZeTer Video Translator | `videotranslator/`, `tests/`, `tools/`, `AGENTS.md` | checkpoints, recovery, staged processing |
 | Hybrid desktop/web | ZeTer OS | `app/`, `tools/check_project.py` | Python/native bridge + modular JavaScript frontend |
-| Windows media converter / standalone EXE | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [audio pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/audio/folder_workflow.py) · [video pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/video/folder_workflow.py) · [regressions](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/tools/test_audio_regressions.py) · [EXE CI](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/.github/workflows/build-windows.yml) · [релиз v3.3.5](https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5) | subprocess lifecycle, recovery прежних MP3, валидация результатов, диагностические отчёты, headless smoke собранного EXE; полный GUI — NOT VERIFIED |
+| Windows media converter / standalone EXE | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [audio pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/audio/folder_workflow.py) · [video pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/video/folder_workflow.py) · [regressions](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/tools/test_audio_regressions.py) · [EXE CI](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/.github/workflows/build-windows.yml) · [релиз v3.3.5](https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5) | subprocess lifecycle, recovery прежних MP3, валидация результатов, диагностические отчёты, headless smoke собранного EXE; полный GUI - NOT VERIFIED |
 | Downloader/media pipeline | ZeTer Video Downloader | `src/`, `tests/`, `problem_log_validator.py` | format strategy, validation и diagnostics |
 
 ## 15 минут
 
 ### 1. Сравнить Web-архитектуры
 
-- **ZeTer Photo Editor** — крупный browser application с rendering, format adapters, masks, typed pixel data и persistence.
-- **ZAP ZONE** — realtime Three.js application с выделенными runtime/gameplay modules.
-- **BizPilot** — local-first business application с тестируемым cash-flow engine, regression suite и диагностируемым headless browser boot.
-- **CYBER RACE / Forest Hunter** — после modularization добавлен replay layer: seeded fixtures прогоняют последовательности AI/combat кадров детерминированно, а headless WebGL boot остаётся финальным integration gate.
+- **ZeTer Photo Editor** - крупный browser application с rendering, format adapters, masks, typed pixel data и persistence.
+- **ZAP ZONE** - realtime Three.js application с выделенными runtime/gameplay modules.
+- **BizPilot** - local-first business application с тестируемым cash-flow engine, regression suite и диагностируемым headless browser boot.
+- **CYBER RACE / Forest Hunter** - после modularization добавлен replay layer: seeded fixtures прогоняют последовательности AI/combat кадров детерминированно, а headless WebGL boot остаётся финальным integration gate.
 
 ### 2. Сравнить Python-архитектуры
 
-- `Screen-Recorder-Pro/screen_recorder/` — модульное Windows multimedia-приложение;
-- `ZeTer-Video-Downloader/src/` — downloader с отдельными tests/scripts/docs;
-- `ZeTer-Video-Translator/videotranslator/` — package structure длительного pipeline;
-- `ZeTer-OS/app/` — hybrid Python + JavaScript boundary;
-- `Vacancy-Parser-Pro` — scraper / GUI / logging responsibilities.
+- `Screen-Recorder-Pro/screen_recorder/` - модульное Windows multimedia-приложение;
+- `ZeTer-Video-Downloader/src/` - downloader с отдельными tests/scripts/docs;
+- `ZeTer-Video-Translator/videotranslator/` - package structure длительного pipeline;
+- `ZeTer-OS/app/` - hybrid Python + JavaScript boundary;
+- `Vacancy-Parser-Pro` - scraper / GUI / logging responsibilities.
 
 ### 3. Посмотреть verification strategy
 
@@ -67,7 +67,7 @@
 
 ## 30 минут
 
-### A. Web graphics — ZeTer Photo Editor
+### A. Web graphics - ZeTer Photo Editor
 
 Проверить:
 - модель документа, layers/groups/masks;
@@ -78,7 +78,7 @@
 - crash autosave;
 - regression tests и CI.
 
-### B. WebGL / AI — ZAP ZONE
+### B. WebGL / AI - ZAP ZONE
 
 Проверить:
 - разделение engine / weapons / combat / entities / progression / runtime;
@@ -87,7 +87,7 @@
 - browser boot smoke test;
 - performance/recovery contracts.
 
-### C. Windows multimedia — ZeTer Screen Recorder
+### C. Windows multimedia - ZeTer Screen Recorder
 
 Проверить:
 - FFmpeg command construction;
@@ -97,7 +97,7 @@
 - save safety;
 - что реально запускает GitHub Actions.
 
-### D. System diagnostics — BSOD Investigator
+### D. System diagnostics - BSOD Investigator
 
 Проверить:
 - как dump/Event Log/driver data превращаются в evidence model;
@@ -105,7 +105,7 @@
 - историю независимых сбоев;
 - safe self-test.
 
-### E. Local AI — ZeTer VoiceFlow
+### E. Local AI - ZeTer VoiceFlow
 
 Проверить:
 - audio → faster-whisper pipeline;

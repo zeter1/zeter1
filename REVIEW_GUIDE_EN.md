@@ -12,9 +12,9 @@ Choose **one route relevant to the role**. Start with one project and compare a 
 
 | Area | Code → checks | What to inspect |
 |---|---|---|
-| Web / business applications — **BizPilot** | [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js) → [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs) | How financial calculations are separated from the UI, and which edge cases are checked. |
-| Python / Windows — **ZeTer Screen Recorder** | [`screen_recorder/`](https://github.com/zeter1/zeter-screen-recorder/tree/main/screen_recorder) → [`tests/verify_capture_recovery.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_capture_recovery.py) · [`tests/verify_save_safety.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_save_safety.py) | Capture recovery and output saving, and the scenarios covered by the checks. |
-| Web / graphics — **ZeTer Photo Editor** | [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters) → [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs) | The boundary between file formats and internal image data; color-management checks. |
+| Web / business applications - **BizPilot** | [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js) → [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs) | How financial calculations are separated from the UI, and which edge cases are checked. |
+| Python / Windows - **ZeTer Screen Recorder** | [`screen_recorder/`](https://github.com/zeter1/zeter-screen-recorder/tree/main/screen_recorder) → [`tests/verify_capture_recovery.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_capture_recovery.py) · [`tests/verify_save_safety.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_save_safety.py) | Capture recovery and output saving, and the scenarios covered by the checks. |
+| Web / graphics - **ZeTer Photo Editor** | [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters) → [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs) | The boundary between file formats and internal image data; color-management checks. |
 
 In five minutes: **1)** read the project description; **2)** open its code and corresponding checks from the table; **3)** inspect what the workflow in `.github/workflows/` runs, and the relevant result under **Actions**. Match the branch and commit: a green run for another revision does not verify the current one.
 
@@ -41,18 +41,18 @@ This route identifies a topic for discussion. It does not replace a detailed rev
 
 ### 1. Compare Web architectures
 
-- **ZeTer Photo Editor** — a large browser application with rendering, format adapters, masks, typed pixel data, and persistence.
-- **ZAP ZONE** — a real-time Three.js application with separated runtime/gameplay modules.
-- **BizPilot** — a local-first business application with a testable cash-flow engine, regression suite, and diagnosable headless browser boot.
-- **CYBER RACE / Forest Hunter** — beyond modularization, seeded replay fixtures exercise deterministic AI/combat frame sequences while headless WebGL boot remains the final integration gate.
+- **ZeTer Photo Editor** - a large browser application with rendering, format adapters, masks, typed pixel data, and persistence.
+- **ZAP ZONE** - a real-time Three.js application with separated runtime/gameplay modules.
+- **BizPilot** - a local-first business application with a testable cash-flow engine, regression suite, and diagnosable headless browser boot.
+- **CYBER RACE / Forest Hunter** - beyond modularization, seeded replay fixtures exercise deterministic AI/combat frame sequences while headless WebGL boot remains the final integration gate.
 
 ### 2. Compare Python architectures
 
-- `Screen-Recorder-Pro/screen_recorder/` — modular Windows multimedia application;
-- `ZeTer-Video-Downloader/src/` — downloader with separate tests/scripts/docs;
-- `ZeTer-Video-Translator/videotranslator/` — package structure for a long-running pipeline;
-- `ZeTer-OS/app/` — hybrid Python + JavaScript boundary;
-- `Vacancy-Parser-Pro` — scraper / GUI / logging responsibilities.
+- `Screen-Recorder-Pro/screen_recorder/` - modular Windows multimedia application;
+- `ZeTer-Video-Downloader/src/` - downloader with separate tests/scripts/docs;
+- `ZeTer-Video-Translator/videotranslator/` - package structure for a long-running pipeline;
+- `ZeTer-OS/app/` - hybrid Python + JavaScript boundary;
+- `Vacancy-Parser-Pro` - scraper / GUI / logging responsibilities.
 
 ### 3. Review the verification strategy
 
@@ -67,7 +67,7 @@ The key rule: a claim should match the level of verification that was actually p
 
 ## 30-minute review
 
-### A. Web graphics — ZeTer Photo Editor
+### A. Web graphics - ZeTer Photo Editor
 
 Inspect:
 - document model, layers/groups/masks;
@@ -78,7 +78,7 @@ Inspect:
 - crash autosave;
 - regression tests and CI.
 
-### B. WebGL / AI — ZAP ZONE
+### B. WebGL / AI - ZAP ZONE
 
 Inspect:
 - engine / weapons / combat / entities / progression / runtime boundaries;
@@ -87,7 +87,7 @@ Inspect:
 - browser boot smoke test;
 - performance/recovery contracts.
 
-### C. Windows multimedia — ZeTer Screen Recorder
+### C. Windows multimedia - ZeTer Screen Recorder
 
 Inspect:
 - FFmpeg command construction;
@@ -97,7 +97,7 @@ Inspect:
 - save safety;
 - what GitHub Actions actually execute.
 
-### D. System diagnostics — BSOD Investigator
+### D. System diagnostics - BSOD Investigator
 
 Inspect:
 - how dump/Event Log/driver data become an evidence model;
@@ -105,7 +105,7 @@ Inspect:
 - history across independent crashes;
 - safe self-test.
 
-### E. Local AI — ZeTer VoiceFlow
+### E. Local AI - ZeTer VoiceFlow
 
 Inspect:
 - audio → faster-whisper pipeline;

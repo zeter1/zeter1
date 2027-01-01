@@ -1,4 +1,4 @@
-# ZeTer — Hybrid Engineering Portfolio + Software Brand
+# ZeTer - Hybrid Engineering Portfolio + Software Brand
 
 [Русский профиль](../README.md) · [English profile](../README_EN.md)
 

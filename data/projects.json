@@ -44,7 +44,7 @@
       "name": "Zeter Video Editor",
       "category": "media",
       "stack": "Rust · Tauri · React · TypeScript · FFmpeg",
-      "ru": "Многодорожечный видеоредактор для Windows; статус и возможности разработки — в репозитории.",
+      "ru": "Многодорожечный видеоредактор для Windows; статус и возможности разработки - в репозитории.",
       "en": "Multitrack video editor for Windows; see the repository for development status and features.",
       "demo": "",
       "screenshot": null,

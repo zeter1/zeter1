@@ -8,13 +8,13 @@
 
 Partial copies, disk exhaustion and filename collisions must not corrupt user output. ZeTer Video Translator separates publication from candidate preparation and validation; tests simulate copy failures and destination collisions. Screen Recorder verifies preservation of original segments using SHA-256.
 
-**Code and evidence:** [ZeTer Video Translator — atomic publication](https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder — save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
+**Code and evidence:** [ZeTer Video Translator - atomic publication](https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder - save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
 
 ### System boundaries and side effects
 
 ZeTer VoiceFlow separates text recognition from Windows insertion through TextInsertionPort and VoiceActionPort. Text is committed as delivered only after a successful desktop action; core logic can be tested without a microphone or CUDA.
 
-**Code and evidence:** [ZeTer VoiceFlow — delivery ports](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
+**Code and evidence:** [ZeTer VoiceFlow - delivery ports](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
 
 ### Graphics and state correctness
 
@@ -26,7 +26,7 @@ Photo Editor checks ICC transforms, actual Chromium pixel results, Undo/Redo and
 
 CYBER RACE best-lap ghost tests check interpolation at 30, 60 and 144 FPS, best-result selection and rejection of invalid laps. These are logic checks, not a claim about real performance on every GPU.
 
-**Code and evidence:** [CYBER RACE — lap ghost regression](https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/tests/lap-ghost.mjs).
+**Code and evidence:** [CYBER RACE - lap ghost regression](https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/tests/lap-ghost.mjs).
 
 ### Evidence-based diagnostics
 

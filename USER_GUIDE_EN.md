@@ -96,6 +96,6 @@ Contact:
 - [https://x.com/zeter1](https://x.com/zeter1)
 - [https://www.threads.com/@zeter1992](https://www.threads.com/@zeter1992)
 - [https://ok.ru/zeter1](https://ok.ru/zeter1)
-- [https://t.me/zeterchat](https://t.me/zeterchat) — Telegram group: about me, projects and chat
+- [https://t.me/zeterchat](https://t.me/zeterchat) - Telegram group: about me, projects and chat
 
 Technical detail: [project map](PROJECTS_EN.md) · [engineering approach](ENGINEERING_EN.md).

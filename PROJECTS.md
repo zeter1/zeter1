@@ -4,7 +4,7 @@
 
 # Карта проектов
 
-Здесь собраны проекты профиля и инженерные решения, которые можно изучить в коде. Основные направления — **Web Development** и **Python Development**; отдельно представлены гибридные приложения и новый видеоредактор. Для выбора, скачивания и запуска программы используйте **[пользовательский каталог](USER_GUIDE.md)**.
+Здесь собраны проекты профиля и инженерные решения, которые можно изучить в коде. Основные направления - **Web Development** и **Python Development**; отдельно представлены гибридные приложения и новый видеоредактор. Для выбора, скачивания и запуска программы используйте **[пользовательский каталог](USER_GUIDE.md)**.
 
 ## Web Development
 
@@ -149,12 +149,12 @@
 ## Как смотреть портфолио
 
 Если времени мало:
-1. **ZeTer Photo Editor** — глубокая browser-side инженерия.
-2. **ZAP ZONE** — WebGL, modular JavaScript и AI.
-3. **ZeTer Screen Recorder** — Python/Windows/multimedia и recovery.
-4. **BSOD Investigator** — diagnostics и evidence handling.
-5. **ZeTer VoiceFlow** — local AI.
-6. **BizPilot** — local-first web architecture.
-7. **ZeTer OS** — hybrid Python + JavaScript.
+1. **ZeTer Photo Editor** - глубокая browser-side инженерия.
+2. **ZAP ZONE** - WebGL, modular JavaScript и AI.
+3. **ZeTer Screen Recorder** - Python/Windows/multimedia и recovery.
+4. **BSOD Investigator** - diagnostics и evidence handling.
+5. **ZeTer VoiceFlow** - local AI.
+6. **BizPilot** - local-first web architecture.
+7. **ZeTer OS** - hybrid Python + JavaScript.
 
 Для конкретных точек входа и уровней проверки: **[REVIEW_GUIDE.md](REVIEW_GUIDE.md)**.

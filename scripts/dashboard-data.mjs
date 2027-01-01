@@ -54,7 +54,7 @@ export function projectCatalog(catalog, dashboard) {
     categories: discovered.length ? {...categories, discovered: ['Новые репозитории', 'New repositories']} : categories,
     projects: [...projects.filter(p => dashboard.projectScope.includes(p.repo)), ...discovered.map(repo => ({
       repo, name: repo, category: 'discovered', ru: 'Публичный репозиторий ZeTer.', en: 'Public ZeTer repository.',
-      stack: dashboard.repositories[repo]?.primaryLanguage || '—',
+      stack: dashboard.repositories[repo]?.primaryLanguage || '-',
     }))],
   };
 }

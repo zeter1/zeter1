@@ -81,7 +81,7 @@ Live 14-day API window per repository. Unique counts describe one repository in 
 | Windows PC Locker | 3 / 2 | 13 / 11 |
 | Vacancy Parser Pro | 0 / 0 | 14 / 11 |
 | zeter1 profile | 6 / 1 | 211 / 90 |
-| All projects | 621 / — | 2301 / — |
+| All projects | 621 / - | 2301 / - |
 
 Totals cover completed UTC days. A partial period shows the subtotal and its number of observed days.
 
@@ -137,22 +137,22 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | Project | Lines | Branches | Tests: total / passed / failed / skipped | Checked (UTC) | SHA / CI |
 | --- | ---: | ---: | ---: | --- | --- |
-| ZeTer Photo Editor | — | — | — | — | — |
+| ZeTer Photo Editor | - | - | - | - | - |
 | Zeter Video Editor | 84.9% (3360/3956) | 79.7% (3360/4218) | 401 / 401 / 0 / 0 | 2026-12-09 | [`93e374a05d1a`](https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391) |
-| ZeTer Screen Recorder | — | — | — | — | — |
-| ZeTer Video Translator | 69.2% (14083/20364) | 57.8% (4173/7214) | — | 2026-12-31 | [`2fdd9047ae3e`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099) |
-| ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | — | 2026-12-31 | [`4001f9a746af`](https://github.com/zeter1/ZeTer-OS/actions/runs/52989727965) |
+| ZeTer Screen Recorder | - | - | - | - | - |
+| ZeTer Video Translator | 69.2% (14083/20364) | 57.8% (4173/7214) | - | 2026-12-31 | [`2fdd9047ae3e`](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099) |
+| ZeTer OS | 30.6% (15081/49255) | 60.5% (3605/5956) | - | 2026-12-31 | [`4001f9a746af`](https://github.com/zeter1/ZeTer-OS/actions/runs/52989727965) |
 | CYBER RACE | 44.7% (3375/7550) | 87.0% (1797/2065) | 28 / 28 / 0 / 0 | 2026-12-31 | [`a0665b5e3585`](https://github.com/zeter1/CYBER-RACE/actions/runs/52989285558) |
-| ZeTer VoiceFlow | — | — | — | — | — |
-| BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | — | 2026-12-31 | [`73429a0ac1fc`](https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493) |
+| ZeTer VoiceFlow | - | - | - | - | - |
+| BSOD Investigator | 28.9% (811/2802) | 20.2% (171/848) | - | 2026-12-31 | [`73429a0ac1fc`](https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493) |
 | BizPilot | 5.8% (184/3189) | 61.2% (52/85) | 1 / 1 / 0 / 0 | 2026-12-31 | [`27e99213cf35`](https://github.com/zeter1/BizPilot/actions/runs/52989279782) |
 | ZAP ZONE | 10.0% (1321/13201) | 73.8% (540/732) | 333 / 333 / 0 / 0 | 2026-12-31 | [`34cec5c77934`](https://github.com/zeter1/ZAP-ZONE/actions/runs/52988337343) |
-| Forest Hunter | — | — | — | — | — |
-| ZeTer Voice | 66.5% (5929/8916) | 52.2% (1456/2790) | — | 2026-12-31 | [`26f955826b49`](https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591448) |
-| ZeTer Video Downloader | — | — | — | — | — |
-| ZeTer Media Converter | 17.1% (708/4145) | 1.9% (23/1226) | — | 2026-12-31 | [`24c9f3849197`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488136) |
-| Windows PC Locker | 27.7% (247/891) | 12.1% (26/214) | — | 2026-12-31 | [`7b816ea12cd4`](https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118735) |
-| Vacancy Parser Pro | 53.6% (1758/3281) | 44.9% (590/1314) | — | 2026-12-31 | [`86daac5d0c3f`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876806) |
+| Forest Hunter | - | - | - | - | - |
+| ZeTer Voice | 66.5% (5929/8916) | 52.2% (1456/2790) | - | 2026-12-31 | [`26f955826b49`](https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591448) |
+| ZeTer Video Downloader | - | - | - | - | - |
+| ZeTer Media Converter | 17.1% (708/4145) | 1.9% (23/1226) | - | 2026-12-31 | [`24c9f3849197`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488136) |
+| Windows PC Locker | 27.7% (247/891) | 12.1% (26/214) | - | 2026-12-31 | [`7b816ea12cd4`](https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118735) |
+| Vacancy Parser Pro | 53.6% (1758/3281) | 44.9% (590/1314) | - | 2026-12-31 | [`86daac5d0c3f`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876806) |
 
 ### Recent coverage observations
 

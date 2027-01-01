@@ -8,13 +8,13 @@
 
 Неполное копирование, нехватка места или конфликт имени не должны повреждать результат пользователя. В ZeTer Video Translator публикация отделена от подготовки и валидации кандидата; тесты моделируют ошибки копирования и коллизии на диске. В Screen Recorder проверяется сохранность исходных сегментов по SHA-256.
 
-**Код и доказательства:** [ZeTer Video Translator — atomic publication](https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder — save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
+**Код и доказательства:** [ZeTer Video Translator - atomic publication](https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/tests/test_atomic_video_publish.py) · [Screen Recorder - save safety](https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/tests/verify_save_safety.py).
 
 ### Границы системы и побочные эффекты
 
 В ZeTer VoiceFlow распознавание текста отделено от вставки в Windows через TextInsertionPort и VoiceActionPort. Текст фиксируется как доставленный только после успешного системного действия; основную логику можно проверять без микрофона и CUDA.
 
-**Код и доказательства:** [ZeTer VoiceFlow — delivery ports](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
+**Код и доказательства:** [ZeTer VoiceFlow - delivery ports](https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md).
 
 ### Корректность графики и состояния
 
@@ -26,7 +26,7 @@
 
 В CYBER RACE тесты призрака лучшего круга проверяют интерполяцию при 30, 60 и 144 FPS, выбор лучшего результата и исключение некорректных заездов. Это проверки логики, а не утверждение о реальной производительности на любом GPU.
 
-**Код и доказательства:** [CYBER RACE — lap ghost regression](https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/tests/lap-ghost.mjs).
+**Код и доказательства:** [CYBER RACE - lap ghost regression](https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/tests/lap-ghost.mjs).
 
 ### Диагностика на основе доказательств
 
@@ -36,7 +36,7 @@
 
 ## Проверяемое качество
 
-Ниже — исторический срез GitHub Actions на **9 декабря 2026 года**. Для каждого из шести проектов успешный запуск совпадал с SHA ветки `main` на момент проверки. Ссылки ведут к конкретным запускам и их результатам, а не к общему бейджу.
+Ниже - исторический срез GitHub Actions на **9 декабря 2026 года**. Для каждого из шести проектов успешный запуск совпадал с SHA ветки `main` на момент проверки. Ссылки ведут к конкретным запускам и их результатам, а не к общему бейджу.
 
 | Проект | Успешный запуск / SHA | Выполненные проверки |
 | --- | --- | --- |

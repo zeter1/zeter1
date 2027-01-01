@@ -145,12 +145,12 @@ This page maps the projects and engineering decisions available for code review.
 ## How to review the portfolio
 
 If time is limited:
-1. **ZeTer Photo Editor** — deep browser-side engineering.
-2. **ZAP ZONE** — WebGL, modular JavaScript, and AI.
-3. **ZeTer Screen Recorder** — Python/Windows/multimedia and recovery.
-4. **BSOD Investigator** — diagnostics and evidence handling.
-5. **ZeTer VoiceFlow** — local AI.
-6. **BizPilot** — local-first web architecture.
-7. **ZeTer OS** — hybrid Python + JavaScript.
+1. **ZeTer Photo Editor** - deep browser-side engineering.
+2. **ZAP ZONE** - WebGL, modular JavaScript, and AI.
+3. **ZeTer Screen Recorder** - Python/Windows/multimedia and recovery.
+4. **BSOD Investigator** - diagnostics and evidence handling.
+5. **ZeTer VoiceFlow** - local AI.
+6. **BizPilot** - local-first web architecture.
+7. **ZeTer OS** - hybrid Python + JavaScript.
 
 For concrete entry points and verification levels, see **[REVIEW_GUIDE_EN.md](REVIEW_GUIDE_EN.md)**.

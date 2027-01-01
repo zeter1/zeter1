@@ -6,7 +6,7 @@ export function parseChangelog(text){
   const h=line.match(/^##\s+(.+?)\s*$/);
   if(h){active=null;const title=h[1].replace(/[\[\]*`]/g,"").trim(),date=title.match(/\b20\d{2}-\d{2}-\d{2}\b/)?.[0]??null;
    const cleaned=title.replace(/20\d{2}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:\d{2})?)?/g,"");
-   const version=cleaned.match(/(?:^|[\s—/·(])((?:v\d+(?:\.\d+)*(?:[-.][A-Za-z0-9]+)*|\d+\.\d+(?:\.\d+){0,3}(?:-[A-Za-z0-9.-]+)?|R\d+|build-[a-f0-9]+))(?=$|[\s—/·),])/i)?.[1]??null;
+   const version=cleaned.match(/(?:^|[\s\u2014/·(-])((?:v\d+(?:\.\d+)*(?:[-.][A-Za-z0-9]+)*|\d+\.\d+(?:\.\d+){0,3}(?:-[A-Za-z0-9.-]+)?|R\d+|build-[a-f0-9]+))(?=$|[\s\u2014/·),-])/i)?.[1]??null;
    if(date||version){if(entries.length===8)break;active={title:title.slice(0,200),date,version,excerpt:""};entries.push(active);}continue;
   }
   if(!active||active.excerpt||!line.trim()||/^#|^<!--|^\||^!|^<|^\*\*(?:Причина|Проверки|Подробности|Compatibility|Tests)/i.test(line))continue;
@@ -17,7 +17,7 @@ export function parseChangelog(text){
 export function renderCatalog(projects,categories,lang,cards){
  const ru=lang==="ru",tr=(a,b)=>ru?a:b,esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  const badge=(url,label,color,logo)=>`<a href="${esc(url)}"><img alt="${esc(label)}" src="https://img.shields.io/badge/${encodeURIComponent(label).replace(/-/g,"--")}-${color}?style=for-the-badge${logo?"&amp;logo="+logo:""}&amp;logoColor=white"></a>`;
- const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`,stat=x=>Number.isInteger(x)&&x>=0?String(x):"—",rows=cards.projects??{};
+ const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`,stat=x=>Number.isInteger(x)&&x>=0?String(x):"-",rows=cards.projects??{};
  let out="\n";
  for(const [cat,labels] of Object.entries(categories)){
   out+=`### ${labels[ru?0:1]}\n\n`;
@@ -36,13 +36,13 @@ export function renderCatalog(projects,categories,lang,cards){
    out+=actions.join(" ")+"\n\n";
    const release=m.stable?.tag;
    out+=`**${tr("Платформа","Platform")}:** ${platform}\n\n`;
-   if(desktop)out+=`**${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"—"}\n\n`;
+   if(desktop)out+=`**${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"-"}\n\n`;
    out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}${m.languages?.length?" · "+tr("Языки","Languages")+": "+esc(m.languages.join(", ")):""}\n\n`;
-   const ci=m.ci?link(m.ci.url??u+"/actions",m.ci.status==="completed"?(m.ci.conclusion??"unknown"):m.ci.status):"—";
+   const ci=m.ci?link(m.ci.url??u+"/actions",m.ci.status==="completed"?(m.ci.conclusion??"unknown"):m.ci.status):"-";
    out+=`**${tr("Звёзды","Stars")}:** ${stat(m.stars)} · **${tr("Скачивания файлов релизов","Release asset downloads")}:** ${stat(m.downloads)} · **${tr("Открытые Issues","Open issues")}:** ${stat(m.issues)} · **CI / HEAD:** ${ci}${p.evidence?" · "+link(p.evidence,tr("Технический обзор","Technical review")):""}\n\n`;
    if(web&&!zip)out+=`${tr("ZIP ветки main пока не подтверждён.","The main branch ZIP is not verified yet.")}\n\n`;
    const images=m.screenshots?.length?m.screenshots:p.screenshots??(p.screenshot?[p.screenshot]:[]);
-   for(const [i,image] of images.entries())out+=`<a href="${esc(image)}"><img src="${esc(image)}" alt="${esc(p.name)} — ${tr("скриншот","screenshot")} ${i+1}" width="100%"></a>\n\n`;
+   for(const [i,image] of images.entries())out+=`<a href="${esc(image)}"><img src="${esc(image)}" alt="${esc(p.name)} - ${tr("скриншот","screenshot")} ${i+1}" width="100%"></a>\n\n`;
    out+="---\n\n";
   }
  }return out.trimEnd()+"\n";
