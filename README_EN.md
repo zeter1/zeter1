@@ -37,11 +37,6 @@ Layered image editor with masks and color management.
 
 **Source version:** 1.60.0 · **Updated:** 2026-12-31
 
-**What's new** (original changelog):
-
-- 1.60.0 — текущая версия: изолированная RGB16-группа как база обтравки (2026-12-09) — Единственный журнал проекта. Старые сведения описывают свою версию. Правила будущих записей · Первоначальный текст.
-- 1.59.0 — предыдущая версия: нативная обтравка растров RGB16 (2026-12-09) — Исправлено: обтравочные растровые слои в encoded-sRGB16 больше не увеличивают alpha базового слоя и не рисуют за его пределами. Общий typed композитор preview и PSD/PSB; contiguous raster stack одного родителя, 16 поддер…
-
 **Technologies:** JavaScript · Canvas · ICC · PSD/PSB · Languages: JavaScript, CSS, Python, HTML, Shell · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/52989061014">failure</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Technical review</a>
@@ -58,11 +53,6 @@ Multitrack video editor for Windows; see the repository for development status a
 
 **Source version:** 0.1.0-alpha.59 · **Updated:** 2026-12-09 · **Stable release:** —
 
-**What's new** (original changelog):
-
-- 0.1.0-alpha.59 — 2026-12-06 — &gt; Предварительная версия разработки, пока не опубликована публично.
-- 0.1.0-alpha.58 — 2026-12-05 — &gt; PR #125 интегрирован в main; post-merge CI #47550059829 SUCCESS. Исторические отметки незавершённой приёмки ниже относятся к предыдущим этапам разработки.
-
 **Technologies:** Rust · Tauri · React · TypeScript · FFmpeg · Languages: TypeScript, Rust, CSS, JavaScript, PowerShell · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 1 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391">success</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a>
@@ -78,10 +68,6 @@ Screen and audio recording, screenshots and capture recovery.
 **Platform:** Windows · **Status:** Stable build published
 
 **Source version:** v109 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/zeter-screen-recorder/releases">v109</a>
-
-**What's new** (original changelog):
-
-- 🎥 v109 — Очистка истории и сохранение видео — 2026-12-26T12:36:28+03:00 · 2026-12-26-direct-save-v109
 
 **Technologies:** Python · FFmpeg · WinAPI · NVENC · Languages: Python, PowerShell, Batchfile · **License:** —
 
@@ -113,8 +99,6 @@ Queued video and audio downloads and processing.
 
 **Source version:** 08abe74c · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases">build-3efd49d</a>
 
-**What's new:** See the project history using the button above.
-
 **Technologies:** Python · yt-dlp · FFmpeg · Languages: Python, Batchfile · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 6 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/52989494705">success</a>
@@ -133,11 +117,6 @@ Media conversion, merging and output verification.
 
 **Source version:** 3.3.6 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases">v3.3.6</a>
 
-**What's new** (original changelog):
-
-- 3.3.6 — Зачем это изменение и что оно даёт: Некорректный вывод FFprobe, расхождение длительности аудио и неполное завершение папок могли мешать обработке больших коллекций. Теперь проверки результата и управление ресурсами учиты…
-- 3.3.5 — Документация: контактный раздел внизу README оформлен единым списком из 12 адресов; добавлены недостающие ссылки, включая https://dkoles.com/, и уточнена подпись Telegram-группы.
-
 **Technologies:** Python · Tkinter · FFmpeg · Languages: Python · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488085">success</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a>
@@ -155,11 +134,6 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 **Platform:** Windows · **Status:** Stable build published
 
 **Source version:** 2027.01.01.47 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases">build-2c3c467</a>
-
-**What's new** (original changelog):
-
-- 2027-01-01T00:06:41+03:00 — 2027.01.01.47 · Диагностика по видео, история сбоев и проверка восстановления — При нескольких переводах за сеанс одинаковые сообщения могли объединиться в одну карточку с данными разных роликов. В отчёте оставались паузы предыдущего видео. Поток предупреждений мог вытеснить первую ошибку из списка …
-- 2026-12-31T23:28:52+03:00 — 2026.12.31.46 · Субтитры перевода и диагностика финальной сборки — Нужен способ посмотреть перевод на самом видео, в том числе с исходной речью и музыкой. В журнале ожидание ответа от нейросети могло выглядеть как неудачная обработка 0/1. Показатель скорости записи видео принимали за ус…
 
 **Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg · Languages: Python, JavaScript, CSS, Batchfile · **License:** —
 
@@ -184,11 +158,6 @@ Local dictation and text insertion into the active Windows field.
 **Platform:** Windows · **Status:** Stable build published
 
 **Source version:** a5499365 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases">build-3656643</a>
-
-**What's new** (original changelog):
-
-- 2026-12-25 — ZeTer VoiceFlow · Единый бренд и публикация — Обновлены название, ссылки, галерея из семи скриншотов и стабильная Windows-сборка.
-- 2026-09-25 — модульная архитектура и AI-навигация — Монолитный voiceflow.py разделён на пакет voiceflow_app: runtime, services, ui и app boundaries.
 
 **Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API · Languages: Python, JavaScript, CSS, HTML · **License:** —
 
@@ -220,11 +189,6 @@ Text-to-speech and MP3 export on Windows.
 
 **Source version:** 4.2.11 · **Updated:** 2026-12-31 · **Stable release:** <a href="https://github.com/zeter1/ZeTer-Voice/releases">build-6e1375b</a>
 
-**What's new** (original changelog):
-
-- 2026-12-25T11:07:17+03:00 - 4.2.11 - Ускорена перерисовка при изменении размера окна — Увеличены фоновые фрагменты вкладок, карточек, полей и кнопок. При растягивании окна Tk повторяет их реже. Скругления и цвета сохранены.
-- 2026-12-09T12:05:25+03:00 - 4.2.10 - Покрытие офлайн-регрессий — Workflow Python checks объединяет покрытие дочерних процессов общего прогона и публикует Cobertura XML в артефакте zeter-coverage.
-
 **Technologies:** Python · Windows SAPI · FFmpeg · Languages: Python, Batchfile · **License:** —
 
 **Stars:** 1 · **Release asset downloads:** 2 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591459">success</a>
@@ -255,11 +219,6 @@ Local-first workspace with windows, tasks and files.
 
 **Source version:** 4.0.162 · **Updated:** 2026-12-31 · **Stable release:** —
 
-**What's new** (original changelog):
-
-- 4.0.162 - 2026-12-10 — Актуализирован официальный веб-адрес ZeTer OS: https://dkoles.com/zeteros/index.html. Инструкции uCoz, ссылки приложения, сборщик и тестовые пути согласованы. Пользовательские данные не мигрируются автоматически.
-- 4.0.161 - 2026-12-09 — Устаревший Google Drive OAuth, сервер синхронизации, Native Bridge и неиспользуемые уведомления. Локальные ZIP и существующие вложения сохранены; данные пользователей не удаляются.
-
 **Technologies:** JavaScript · Python · pywebview · Languages: JavaScript, Python, CSS, HTML, Batchfile · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-OS/actions/runs/52989728079">success</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Technical review</a>
@@ -278,11 +237,6 @@ Local-first CRM, orders, invoices and cash-flow forecasting.
 
 **Source version:** 27e99213 · **Updated:** 2026-12-31
 
-**What's new** (original changelog):
-
-- 2026-09-25 — Восстановление расчёта денежных потоков — Найдена реальная startup-регрессия через новый headless browser smoke: dashboard падал на cashflowForecast is not defined.
-- 2026-09-25 — Проверка запуска в браузере — Startup BizPilot теперь выставляет data-bizpilot-boot=&quot;ready&quot; только после завершения синхронной инициализации приложения.
-
 **Technologies:** JavaScript · localStorage · Languages: JavaScript, HTML, CSS, Shell, Python · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BizPilot/actions/runs/52989279677">success</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a>
@@ -298,11 +252,6 @@ Job aggregation, filtering, deduplication and export.
 **Platform:** Windows · **Status:** Pre-release only in snapshot
 
 **Source version:** 4.9 · **Updated:** 2026-12-31 · **Stable release:** —
-
-**What's new** (original changelog):
-
-- 4.9 — Пользовательский результат: переходы между страницами поиска Belmeta сохраняют профессию; улучшается получение работодателей и выбор местоположения, не добавляются посторонние вакансии.
-- 4.8 — Пользовательский результат: больше корректно найденных работодателей и страниц вакансий при изменении структуры сайтов.
 
 **Technologies:** Python · Tkinter · Excel · Languages: Python, PowerShell, Batchfile · **License:** —
 
@@ -322,11 +271,6 @@ Windows crash investigation with confidence-rated diagnostic hypotheses.
 
 **Source version:** 1.6.0 · **Updated:** 2026-12-31 · **Stable release:** —
 
-**What's new** (original changelog):
-
-- 1.6.0 — Пользовательский результат: старая история синих экранов восстанавливается без уничтожения предыдущих анализов; неоднозначные старые записи не должны искусственно повышать уверенность в виновнике.
-- 1.5.0 — Пользовательский результат: хронология перед сбоем и состояние дампа становятся понятнее; два файла одного сбоя не считаются двумя независимыми авариями.
-
 **Technologies:** Python · WinDbg/CDB · Event Log · Languages: Python, Batchfile · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493">success</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a>
@@ -342,8 +286,6 @@ Windows session locking and sleep prevention during background work.
 **Platform:** Windows · **Status:** Pre-release only in snapshot
 
 **Source version:** 7b816ea1 · **Updated:** 2026-12-31 · **Stable release:** —
-
-**What's new:** See the project history using the button above.
 
 **Technologies:** Python · WinAPI · WTS · Languages: Python, PowerShell, Batchfile · **License:** —
 
@@ -362,8 +304,6 @@ Windows session locking and sleep prevention during background work.
 **Platform:** Browser game · **Status:** Source code
 
 **Source version:** a0665b5e · **Updated:** 2026-12-31
-
-**What's new:** See the project history using the button above.
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, CSS, HTML, Python · **License:** —
 
@@ -391,11 +331,6 @@ Browser-based team 3D FPS with AI bots.
 
 **Source version:** v22.2 · **Updated:** 2026-12-31
 
-**What's new** (original changelog):
-
-- Unreleased — 2026-10-01 — Исправлено: плоские cloud/near/far/wisp и inside-картинки заменены мировым3D-объёмом с постепенным ростом, движущейся плотностью, внутренними тенями и рассеиванием. Пол/крыша ограничивают нижнюю границу; глубина сцены от…
-- v22.2 — 2026-09-25 — добавлено реальное время вскидывания после смены оружия;
-
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML · **License:** —
 
 **Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/52988337343">success</a>
@@ -421,11 +356,6 @@ Browser-based team 3D FPS with AI bots.
 **Platform:** Browser game · **Status:** Source code
 
 **Source version:** 2026.12.30-improved · **Updated:** 2026-12-31
-
-**What's new** (original changelog):
-
-- 2026-12-30T20:32:00+03:00 — 2026.12.30-improved / R137 (тайники егерей и воздушные грузы) — На острове появились 15 видов тайников с пятью уровнями редкости. В начале охоты размещаются семь тайников, всего на карте может быть до 15. Подойдите на 2,5 м, посмотрите на тайник и нажмите E. Если клавиша занята, испо…
-- 2026-12-30T15:10:16+03:00 — 2026.12.30-improved / R136 (подсказка Opera и стрельба из «Бизона») — В Opera перед выходом на охоту и в «Управлении» доступна памятка о жестах мышью. Ссылку на раздел настроек можно скопировать. Подсказка содержит снимок с выключенным переключателем и ссылку на справку.
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML · **License:** —
 

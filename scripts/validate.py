@@ -40,6 +40,7 @@ for f in ['README.md', 'README_EN.md']:
     assert '<table>' not in text and '<td' not in text, (f, 'single-column catalog')
     headings = re.findall(r'^#### <a href="https://github.com/zeter1/([^"]+)">', text, re.M)
     assert len(headings) == len(projects) and set(headings) == set(projects), (f, 'complete project headings')
+    assert not re.search(r"^\*\*(?:Что нового|What's new)", text, re.M), (f, 'changelog button only')
     for repo in projects:
         card = next((p for p in data['projects'] if p['repo'] == repo), {})
         kind = card.get('kind', 'source')

@@ -42,8 +42,6 @@ export function renderCatalog(projects,categories,lang,cards){
    out+=`**${tr("Версия исходников","Source version")}:** ${esc(m.version??m.sha?.slice(0,8)??"—")} · **${tr("Обновлено","Updated")}:** ${esc(m.updated?.slice(0,10)??"—")}`;
    if(desktop)out+=` · **${tr("Стабильный релиз","Stable release")}:** ${release?link(u+"/releases",release):"—"}`;
    out+="\n\n";
-   if(m.entries?.length){out+=`**${tr("Что нового","What's new")}**${!ru?" (original changelog)":""}:\n\n`;for(const e of m.entries.slice(0,2))out+=`- ${esc(e.title)}${e.excerpt?" — "+esc(e.excerpt):""}\n`;out+="\n";}
-   else out+=`**${tr("Что нового","What's new")}:** ${(m.changelog?tr("Смотрите историю проекта по кнопке выше.","See the project history using the button above."):tr("Журнал изменений не подтверждён.","Changelog not verified."))}\n\n`;
    out+=`**${tr("Технологии","Technologies")}:** ${esc(p.stack)}${m.languages?.length?" · "+tr("Языки","Languages")+": "+esc(m.languages.join(", ")):""} · **${tr("Лицензия","License")}:** ${esc(m.license??"—")}\n\n`;
    const ci=m.ci?link(m.ci.url??u+"/actions",m.ci.status==="completed"?(m.ci.conclusion??"unknown"):m.ci.status):"—";
    out+=`**${tr("Звёзды","Stars")}:** ${stat(m.stars)} · **${tr("Скачивания файлов релизов","Release asset downloads")}:** ${stat(m.downloads)} · **${tr("Открытые Issues","Open issues")}:** ${stat(m.issues)} · **CI / HEAD:** ${ci}${p.evidence?" · "+link(p.evidence,tr("Технический обзор","Technical review")):""}\n\n`;
