@@ -19,9 +19,6 @@ export function renderCatalog(projects,categories,lang,cards){
  const badge=(url,label,color,logo)=>`<a href="${esc(url)}"><img alt="${esc(label)}" src="https://img.shields.io/badge/${encodeURIComponent(label).replace(/-/g,"--")}-${color}?style=for-the-badge${logo?"&amp;logo="+logo:""}&amp;logoColor=white"></a>`;
  const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`,stat=x=>Number.isInteger(x)&&x>=0?String(x):"—",rows=cards.projects??{};
  let out="\n";
- const recent=projects.filter(p=>rows[p.repo]?.updated).sort((a,b)=>rows[b.repo].updated.localeCompare(rows[a.repo].updated)||a.name.localeCompare(b.name)).slice(0,5);
- if(recent.length)out+=`**${tr("Недавно обновлены","Recently updated")}**: ${recent.map(p=>link("https://github.com/zeter1/"+p.repo,p.name)+" ("+esc(rows[p.repo].updated.slice(0,10))+")").join(" · ")}\n\n`;
- out+=`**${tr("Категории","Categories")}**: ${Object.entries(categories).filter(([cat])=>projects.some(p=>p.category===cat)).map(([cat,labels])=>link("#"+labels[ru?0:1].toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu,"").replace(/\s/g,"-"),labels[ru?0:1])).join(" · ")}\n\n`;
  for(const [cat,labels] of Object.entries(categories)){
   out+=`### ${labels[ru?0:1]}\n\n`;
   for(const p of projects.filter(p=>p.category===cat)){

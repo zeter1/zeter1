@@ -21,10 +21,6 @@ I build websites and web applications, Windows desktop software, multimedia tool
 
 Public ZeTer project catalog. Download desktop software via Releases (stable builds under Assets); web apps and games use main branch ZIP archives. Source and stable release versions are distinct. Cards use GitHub data and repository screenshots. Card snapshot: **2027-01-01**.
 
-**Recently updated**: <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a> (2026-12-31) · <a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a> (2026-12-31)
-
-**Categories**: <a href="#graphics--media">Graphics &amp; media</a> · <a href="#ai--speech">AI &amp; speech</a> · <a href="#productivity">Productivity</a> · <a href="#system-tools">System tools</a> · <a href="#3d--simulation">3D &amp; simulation</a>
-
 ### Graphics & media
 
 #### <a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a>

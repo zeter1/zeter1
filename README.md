@@ -21,10 +21,6 @@
 
 Каталог публичных разработок ZeTer. Программы скачиваются через Releases (стабильные сборки — в Assets), веб-приложения и игры — ZIP ветки main. Версии исходников и стабильных релизов различаются. Карточки обновляются по данным GitHub; скриншоты взяты из репозиториев. Срез карточек: **2027-01-01**.
 
-**Недавно обновлены**: <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a> (2026-12-31) · <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a> (2026-12-31) · <a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a> (2026-12-31)
-
-**Категории**: <a href="#графика-и-видео">Графика и видео</a> · <a href="#ai-и-речь">AI и речь</a> · <a href="#рабочие-приложения">Рабочие приложения</a> · <a href="#системные-инструменты">Системные инструменты</a> · <a href="#3d-и-симуляции">3D и симуляции</a>
-
 ### Графика и видео
 
 #### <a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a>
