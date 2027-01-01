@@ -20,7 +20,7 @@
 **Контакты и социальные сети**
 
 - [Сайт и портфолио](https://dkoles.com/)
-- [Email](mailto:zeter11@gmail.com)
+- `zeter11@gmail.com`
 - [Telegram](https://t.me/zeter1)
 - [LinkedIn](https://www.linkedin.com/in/zeter/)
 - [Facebook](https://www.facebook.com/zeter1)
@@ -516,7 +516,7 @@
 **Контакты и социальные сети**
 
 - [Сайт и портфолио](https://dkoles.com/)
-- [Email](mailto:zeter11@gmail.com)
+- `zeter11@gmail.com`
 - [Telegram](https://t.me/zeter1)
 - [LinkedIn](https://www.linkedin.com/in/zeter/)
 - [Facebook](https://www.facebook.com/zeter1)
