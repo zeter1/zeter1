@@ -41,7 +41,7 @@ AI-assisted background and object removal, undo/redo history and recovery of uns
 
 **Technologies:** JavaScript · Canvas · ICC · PSD/PSB · Languages: JavaScript, CSS, Python, HTML, Shell
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/52989061014">failure</a> · <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Technical review</a>
+<a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/70c7a1f0e1c5b14d6d57e662cfff5c5e1a6dd684/docs/architecture/BOUNDARIES.md">Technical review</a>
 
 ---
 
@@ -63,7 +63,7 @@ The project combines conventional editing, audio tracks, transitions, text and c
 
 **Technologies:** Rust · Tauri · React · TypeScript · FFmpeg · Languages: TypeScript, Rust, CSS, JavaScript, PowerShell
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 1 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-video-editor/actions/runs/48277236391">success</a> · <a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a>
+<a href="https://github.com/zeter1/zeter-video-editor/blob/9d171a064f17e1e8750d7b7fbc78c777ac1db49e/PROJECT_STATUS.md">Technical review</a>
 
 ---
 
@@ -85,7 +85,7 @@ Record selected regions or monitors, microphone and system audio, with NVIDIA ha
 
 **Technologies:** Python · FFmpeg · WinAPI · NVENC · Languages: Python, PowerShell, Batchfile
 
-**Stars:** 0 · **Release asset downloads:** 5 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/zeter-screen-recorder/actions/runs/52989068195">success</a> · <a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Technical review</a>
+<a href="https://github.com/zeter1/zeter-screen-recorder/blob/7371ca3f011ade4e8bdbb5afc638fd7358b66da5/Docs/architecture_contract.json">Technical review</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png"><img src="https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png" alt="ZeTer Screen Recorder - screenshot 1" width="100%"></a>
 
@@ -121,8 +121,6 @@ Features include parallel downloads, video list import, available subtitles, aud
 
 **Technologies:** Python · yt-dlp · FFmpeg · Languages: Python, Batchfile
 
-**Stars:** 0 · **Release asset downloads:** 6 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/52989494705">success</a>
-
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - screenshot 1" width="100%"></a>
 
 ---
@@ -145,7 +143,7 @@ It supports automatic discovery of files in folders, processing queues, splittin
 
 **Technologies:** Python · Tkinter · FFmpeg · Languages: Python
 
-**Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/52989488085">success</a> · <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a>
+<a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md">Technical review</a>
 
 ---
 
@@ -169,7 +167,7 @@ It performs local speech recognition with Whisper or TinyASR, prepares tasks for
 
 **Technologies:** Python · Whisper · TinyASR · TTS · FFmpeg · Languages: Python, JavaScript, CSS, Batchfile
 
-**Stars:** 0 · **Release asset downloads:** 7 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099">success</a> · <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
+<a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png" alt="ZeTer Video Translator - screenshot 1" width="100%"></a>
 
@@ -199,7 +197,7 @@ It supports local Whisper and GigaAM speech recognition, multiple text styles, v
 
 **Technologies:** Python · Whisper · GigaAM · WebView2 · Windows API · Languages: Python, JavaScript, CSS, HTML
 
-**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/52987870888">success</a> · <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a>
+<a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Technical review</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow - screenshot 1" width="100%"></a>
 
@@ -235,8 +233,6 @@ It supports Windows system voices, local Silero neural voices and online Microso
 
 **Technologies:** Python · Windows SAPI · FFmpeg · Languages: Python, Batchfile
 
-**Stars:** 1 · **Release asset downloads:** 2 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-Voice/actions/runs/52988591459">success</a>
-
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg" alt="ZeTer Voice - screenshot 1" width="100%"></a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261120.jpg" alt="ZeTer Voice - screenshot 2" width="100%"></a>
@@ -271,7 +267,7 @@ It includes desktops, windows, an application menu, file management, notes, task
 
 **Technologies:** JavaScript · Python · pywebview · Languages: JavaScript, Python, CSS, HTML, Batchfile
 
-**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZeTer-OS/actions/runs/52989728079">success</a> · <a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Technical review</a>
+<a href="https://github.com/zeter1/ZeTer-OS/blob/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/ARCHITECTURE.md">Technical review</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-OS/761e3d29c8778b7d4f2659ff11a6bc03a63baff6/docs/images/zeter-os/01-desktop.jpg" alt="ZeTer OS - screenshot 1" width="100%"></a>
 
@@ -293,7 +289,7 @@ It combines CRM, orders, deals, sales, invoices, income and expenses, service ca
 
 **Technologies:** JavaScript · localStorage · Languages: JavaScript, HTML, CSS, Shell, Python
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BizPilot/actions/runs/52989279677">success</a> · <a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a>
+<a href="https://github.com/zeter1/BizPilot/blob/dbf46945bf313306fa56762b22a85bddfc5e007e/js/cashflow.js">Technical review</a>
 
 ---
 
@@ -314,8 +310,6 @@ It provides filters for profession, location, salary, experience, work arrangeme
 **Stable release:** -
 
 **Technologies:** Python · Tkinter · Excel · Languages: Python, PowerShell, Batchfile
-
-**Stars:** 0 · **Release asset downloads:** 1 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/52987876848">success</a>
 
 ---
 
@@ -339,7 +333,7 @@ It analyzes memory dumps via Microsoft CDB/WinDbg, system event logs, driver inf
 
 **Technologies:** Python · WinDbg/CDB · Event Log · Languages: Python, Batchfile
 
-**Stars:** 0 · **Release asset downloads:** 9 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/BSOD-Investigator/actions/runs/52988124493">success</a> · <a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a>
+<a href="https://github.com/zeter1/BSOD-Investigator/blob/1f9f13d863bbac9d0f2185889ea35795c675b247/docs/ARCHITECTURE.md">Technical review</a>
 
 ---
 
@@ -361,8 +355,6 @@ It can prevent automatic sleep during downloads, video processing, computations 
 
 **Technologies:** Python · WinAPI · WTS · Languages: Python, PowerShell, Batchfile
 
-**Stars:** 0 · **Release asset downloads:** 3 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/Windows-PC-Locker/actions/runs/52988118663">success</a>
-
 ---
 
 <br><br><br>
@@ -383,7 +375,7 @@ Compete in races and championships against AI opponents using weapons, nitro boo
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, CSS, HTML, Python
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/CYBER-RACE/actions/runs/52989285558">success</a> · <a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a>
+<a href="https://github.com/zeter1/CYBER-RACE/blob/3cd24e2e11ac1cb344e6b6bf4e411e0a30b11b8a/docs/ARCHITECTURE.md">Technical review</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg"><img src="https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg" alt="CYBER RACE - screenshot 1" width="100%"></a>
 
@@ -413,8 +405,6 @@ Gameplay combines zone capture, varied weapons, ballistics, teamwork and tactica
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML
 
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ZAP-ZONE/actions/runs/52988337343">success</a>
-
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg" alt="ZAP ZONE - screenshot 1" width="100%"></a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/02-plasma-fire.jpg" alt="ZAP ZONE - screenshot 2" width="100%"></a>
@@ -442,8 +432,6 @@ Explore the world, track enemies, complete contracts, collect trophies, trade wi
 **Platform:** Browser game
 
 **Technologies:** JavaScript · Three.js · WebGL · Languages: JavaScript, Python, CSS, HTML
-
-**Stars:** 0 · **Release asset downloads:** 0 · **Open issues:** 0 · **CI / HEAD:** <a href="https://github.com/zeter1/ForestHunter/actions/runs/52988331422">failure</a>
 
 <a href="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter - screenshot 1" width="100%"></a>
 
