@@ -2,9 +2,9 @@
 **[Русский](README.md) · English**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark-v3.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light-v3.svg">
-  <img src="assets/hero-en-light-v3.svg" alt="Dmitry Kolesnichenko — Web &amp; Software Developer" width="640">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark-v4.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light-v4.svg">
+  <img src="assets/hero-en-light-v4.svg" alt="Dmitry Kolesnichenko — Web &amp; Software Developer" width="640">
 </picture>
 
 I build websites and web applications, Windows desktop software, multimedia tools and local AI solutions. My focus is architecture, data integrity, system integration and verifiable results.

@@ -23,19 +23,19 @@ for f in ['README.md', 'README_EN.md']:
     text = (root / f).read_text(encoding='utf-8')
     assert '<details>' not in text and '/releases/tag/' not in text, f
     lang = 'en' if f == 'README_EN.md' else 'ru'
-    name, role = ('Dmitry Kolesnichenko', 'Web & Software Developer') if lang == 'en' else ('Дмитрий Колесниченко', 'Веб-разработчик и разработчик ПО')
-    assert text.count('<picture>') == 5 and f'assets/hero-{lang}-light-v3.svg' in text, f
+    name, role = ('Dmitry Kolesnichenko', 'Web & Software Developer') if lang == 'en' else ('Дмитрий Колесниченко', 'Веб-разработчик и разработчик программного обеспечения')
+    assert text.count('<picture>') == 5 and f'assets/hero-{lang}-light-v4.svg' in text, f
     assert f'# {name}' not in text and f'**{role}**' not in text, f
     for theme in ['light', 'dark']:
-        hero = ET.parse(root / f'assets/hero-{lang}-{theme}-v3.svg').getroot()
+        hero = ET.parse(root / f'assets/hero-{lang}-{theme}-v4.svg').getroot()
         assert hero.attrib['viewBox'] == '0 0 640 160', (f, theme, 'mobile-friendly hero')
         nodes = list(hero.iter('{http://www.w3.org/2000/svg}text'))
         labels = [node.text for node in nodes]
         assert next(int(n.attrib['font-size']) for n in nodes if n.text == name) >= 42, (f, theme)
-        assert next(int(n.attrib['font-size']) for n in nodes if n.text == role) >= 30, (f, theme)
-        assert re.search(r'<img src="assets/hero-' + lang + r'-light-v3\.svg"[^\n]*width="640"', text), f
-        assert labels.count(name) == 1 and labels.count(role) == 1, (f, theme)
-        assert len(labels) == 3 and not any('MULTIMEDIA · LOCAL AI' in (label or '') for label in labels), (f, theme, 'no technology tagline')
+        assert all(int(n.attrib['font-size']) >= 30 for n in nodes[1:]), (f, theme)
+        assert re.search(r'<img src="assets/hero-' + lang + r'-light-v4\.svg"[^\n]*width="640"', text), f
+        assert labels[0] == name and ' '.join(labels[1:]) == role, (f, theme)
+        assert len(labels) == (3 if lang == 'ru' else 2), (f, theme, 'name and role only')
         assert not list(hero.iter('{http://www.w3.org/2000/svg}circle')), (f, theme)
     for contact in re.findall(r'\]\((https://[^)]+|mailto:[^)]+)\)', text.split('## ', 1)[0]):
         if contact.startswith('mailto:') or any(domain in contact for domain in ['dkoles.com/', 'linkedin.com/', 't.me/', 'facebook.com/', 'vk.ru/', 'instagram.com/', 'tenchat.ru/', 'x.com/', 'threads.com/', 'ok.ru/']):
