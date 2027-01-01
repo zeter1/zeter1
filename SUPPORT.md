@@ -55,7 +55,7 @@
 
 **Куда отправить:** найдите программу в [пользовательском каталоге](USER_GUIDE.md), откройте её репозиторий → **Issues** → **New issue**. Используйте предложенную форму, если она есть; иначе скопируйте шаблон ниже. Так отчёт попадёт к нужному проекту. Для обращения без публичного отчёта:
 
-- [zeter11@gmail.com](mailto:zeter11@gmail.com)
+- `zeter11@gmail.com`
 - [https://t.me/zeter1](https://t.me/zeter1)
 - [https://www.facebook.com/zeter1](https://www.facebook.com/zeter1)
 - [https://vk.ru/zeter1](https://vk.ru/zeter1)

@@ -142,7 +142,7 @@ This is a general reporting route for projects listed on the `zeter1` profile. A
 
 If an issue might expose data, trigger unintended code execution, bypass a security boundary, or destroy user files, **do not post exploit steps, credentials, dumps, tokens, or personal information in a public issue**.
 
-Email [zeter11@gmail.com](mailto:zeter11@gmail.com) with subject “Security: project name” and include:
+Email `zeter11@gmail.com` with subject “Security: project name” and include:
 
 1. Repository, version, release or commit, and affected operating system/browser.
 2. The suspected impact and minimal, safe reproduction steps on **your own test data**.

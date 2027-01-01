@@ -55,7 +55,7 @@ Some of the main repositories use structured GitHub Issue Forms. Whether or not 
 
 **Where to report:** find the application in the [user catalog](USER_GUIDE_EN.md), open its repository → **Issues** → **New issue**. Use the provided form if available; otherwise copy the template below. This routes the report to the correct project. To contact me without a public report:
 
-- [zeter11@gmail.com](mailto:zeter11@gmail.com)
+- `zeter11@gmail.com`
 - [https://t.me/zeter1](https://t.me/zeter1)
 - [https://www.facebook.com/zeter1](https://www.facebook.com/zeter1)
 - [https://vk.ru/zeter1](https://vk.ru/zeter1)

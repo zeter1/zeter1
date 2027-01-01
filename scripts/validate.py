@@ -102,11 +102,11 @@ for f in ['README.md', 'README_EN.md']:
         assert len(labels) == (3 if lang == 'ru' else 2), (f, theme, 'name and role only')
         assert not list(hero.iter('{http://www.w3.org/2000/svg}circle')), (f, theme)
     contact_heading = '**Контакты и социальные сети**' if lang == 'ru' else '**Contacts & social profiles**'
-    contact_blocks = re.findall(re.escape(contact_heading) + r'\n\n((?:- \[[^\n]+\n?)+)', text)
+    contact_blocks = re.findall(re.escape(contact_heading) + r'\n\n((?:- [^\n]+\n?)+)', text)
     assert len(contact_blocks) == 2, (f, 'two vertical contact blocks')
     for block in contact_blocks:
         lines = block.strip().splitlines()
-        assert len(lines) == 12 and all(re.fullmatch(r'- \[[^\]]+\]\((?:https://|mailto:)[^)]+\)', line) for line in lines), (f, 'one contact per line')
+        assert len(lines) == 12 and lines.count('- `zeter11@gmail.com`') == 1 and all(line == '- `zeter11@gmail.com`' or re.fullmatch(r'- \[[^\]]+\]\(https://[^)]+\)', line) for line in lines), (f, 'one contact per line; non-clickable email')
     assert contact_blocks[0].strip() == contact_blocks[1].strip(), (f, 'matching contact blocks')
     for contact in re.findall(r'\]\((https://[^)]+|mailto:[^)]+)\)', text.split('## ', 1)[0]):
         if contact.startswith('mailto:') or any(domain in contact for domain in ['dkoles.com/', 'linkedin.com/', 't.me/', 'facebook.com/', 'vk.ru/', 'instagram.com/', 'tenchat.ru/', 'x.com/', 'threads.com/', 'ok.ru/']):

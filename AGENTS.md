@@ -6,7 +6,7 @@ This repository owns the GitHub profile and project navigation, not the applicat
 - Keep Russian and English entrypoints equivalent. Preserve the separate user and technical-review routes.
 - Verify project features, release availability and startup instructions against the relevant repository; avoid fixed project counts and unsupported proficiency claims.
 - Release links must distinguish pre-release builds from stable releases. Do not infer that dependencies are bundled from the presence of an executable.
-- Preserve public contact links and existing history. Every contact and social profile must be on its own Markdown list line in both languages and both profile contact blocks; never combine contacts inline. Apply the same rule to project READMEs. Document accepted changes once in root CHANGELOG.md.
+- Preserve public contact links and existing history. Display the email exactly as `zeter11@gmail.com` in inline code, never as a clickable link or mailto URL, in profile and project READMEs (both languages). Every contact and social profile must be on its own Markdown list line in both languages and both profile contact blocks; never combine contacts inline. Apply the same rule to project READMEs. Document accepted changes once in root CHANGELOG.md.
 
 - Edit `data/projects.json` and `scripts/generate.mjs`, then run `node scripts/generate.mjs`; never hand-edit generated entrypoints.
 - Run `node scripts/generate.mjs --check` and `python3 scripts/validate.py`; see `docs/BRANDING.md` and `docs/PROJECT.md`.
