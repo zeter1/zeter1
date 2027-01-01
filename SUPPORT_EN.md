@@ -1,8 +1,21 @@
 **[Русский](SUPPORT.md) · English**
 
-[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/docs/support-en-dark.svg">
+  <img src="assets/docs/support-en-light.svg" alt="Support center" width="640">
+</picture>
 
 # ZeTer support center
+
+**On this page:** [Troubleshoot step by step](#troubleshoot-step-by-step) · [Before opening an issue](#before-opening-an-issue) · [Copyable template](#copyable-template) · [How to suggest a feature](#how-to-suggest-a-feature) · [A useful bug report](#a-useful-bug-report) · [What should not be published](#what-should-not-be-published) · [Project-specific diagnostics](#project-specific-diagnostics) · [Security reports](#security-reports) · [Contribute improvements](#contribute-improvements)
+
+
+[Diagnostics and log reference for all 16 projects](docs/DIAGNOSTICS_EN.md) · [Compatibility](docs/COMPATIBILITY_EN.md) · [Security](SECURITY_EN.md)
+
+Choose a symptom, preserve working data and locate the relevant project. Exact log paths and recovery procedures depend on the build.
+
 
 ## Troubleshoot step by step
 

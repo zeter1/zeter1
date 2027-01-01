@@ -1,8 +1,19 @@
 **Русский · [English](EVIDENCE_EN.md)**
 
-[Профиль](../README.md) · [Каталог и руководства](../USER_GUIDE.md) · [Техническое портфолио](../REVIEW_GUIDE.md) · [Поддержка](../SUPPORT.md) · [Безопасность](../SECURITY.md) · [История](../CHANGELOG.md)
+[Профиль](../README.md) · [Каталог и руководства](../USER_GUIDE.md) · [Техническое портфолио](../REVIEW_GUIDE.md) · [Поддержка](../SUPPORT.md) · [Безопасность](../SECURITY.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/docs/evidence-ru-dark.svg">
+  <img src="../assets/docs/evidence-ru-light.svg" alt="Инженерные решения" width="640">
+</picture>
 
 # Инженерные решения и качество разработки
+
+**Содержание:** [Инженерные кейсы](#инженерные-кейсы) · [Подробные технические разборы](#подробные-технические-разборы) · [Исторический срез проверок](#исторический-срез-проверок)
+
+
+[Атлас архитектуры](ARCHITECTURE_ATLAS.md) · [Карта технологий](TECHNOLOGY.md) · [Актуальный CI](STATUS.md)
+
 
 Кейсы связывают задачу, решение, исходный код и наблюдаемую проверку. Ссылки на SHA - исторические доказательства, а не обещание текущего состояния. [Актуальный автоматически обновляемый отчёт](STATUS.md) показывает релизы и CI для последнего среза. [Инженерный подход](../ENGINEERING.md).
 
@@ -51,18 +62,116 @@
 
 Media Converter описывает проверку медиарезультатов и диагностику FFmpeg/FFprobe. Для работы на конкретном оборудовании нужны отдельные проверки. [README](https://github.com/zeter1/ZeTer-Media-Converter#readme)
 
+## Подробные технические разборы
+
+Материалы привязаны к проверенным деревьям исходников; наличие теста не означает, что он был запущен при обновлении документации.
+
+### ZeTer Video Translator: ZIP-обмен и проверка перевода
+
+**Проблема:** Длинное видео необходимо разбивать на части без потери соответствия реплик.
+
+**Решение:** Экспорт и импорт заданий, идентификаторы реплик и проверка полноты перед сборкой.
+
+**Архитектура:** [Схема и исходники](ARCHITECTURE_ATLAS.md#zeter-video-translator)
+
+**Материал для проверки:** [tests/test_chatgpt_zip_exchange.py](https://github.com/zeter1/ZeTer-Video-Translator/blob/2fdd9047ae3e60e020dc1797fa9403da8b03c582/tests/test_chatgpt_zip_exchange.py) · [Actions](https://github.com/zeter1/ZeTer-Video-Translator/actions)
+
+**Ограничение:** Качество ответа внешней нейросети и синхронизация реального видео требуют отдельной проверки.
+
+### ZeTer VoiceFlow: Безопасная вставка текста
+
+**Проблема:** Распознанный текст не должен попадать в неожиданное окно.
+
+**Решение:** Отделение распознавания от доставки текста; проверка целевого окна и системной вставки.
+
+**Архитектура:** [Схема и исходники](ARCHITECTURE_ATLAS.md#zeter-voiceflow)
+
+**Материал для проверки:** [tests/test_desktop_delivery.py](https://github.com/zeter1/ZeTer-VoiceFlow/blob/a5499365783744ced2f3302dc235b7c99341e380/tests/test_desktop_delivery.py) · [Actions](https://github.com/zeter1/ZeTer-VoiceFlow/actions)
+
+**Ограничение:** Поведение конкретного приложения Windows и микрофона не гарантируется одним тестом.
+
+### ZeTer Photo Editor: Границы редактирования
+
+**Проблема:** Команды и фоновые операции могут конфликтовать с состоянием документа.
+
+**Решение:** Контроллеры документа, композиция Canvas и ограничение ответственности по архитектурному контракту.
+
+**Архитектура:** [Схема и исходники](ARCHITECTURE_ATLAS.md#zeter-photo-editor)
+
+**Материал для проверки:** [docs/architecture/BOUNDARIES.md](https://github.com/zeter1/ZeTer-Photo-Editor/blob/fdc01e6606692cdb5769c3e0d8b36c748685fd29/docs/architecture/BOUNDARIES.md) · [Actions](https://github.com/zeter1/ZeTer-Photo-Editor/actions)
+
+**Ограничение:** Архитектурный документ сам по себе не доказывает успешный тест или производительность.
+
+### Forest Hunter: Разделение игровой логики
+
+**Проблема:** Сложные игровые правила и рендеринг необходимо проверять отдельно.
+
+**Решение:** Разделение игрового цикла, AI, правил боя и экономики.
+
+**Архитектура:** [Схема и исходники](ARCHITECTURE_ATLAS.md#forest-hunter)
+
+**Материал для проверки:** [docs/ARCHITECTURE.md](https://github.com/zeter1/ForestHunter/blob/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/ARCHITECTURE.md) · [Actions](https://github.com/zeter1/ForestHunter/actions)
+
+**Ограничение:** Реальные FPS, мышь и оборудование проверяются отдельно.
+
+### ZeTer Screen Recorder: Восстановление записи
+
+**Проблема:** При сбое захвата нельзя без проверки уничтожать исходные сегменты.
+
+**Решение:** Отдельные проверки восстановления захвата и безопасности сохранения.
+
+**Архитектура:** [Схема и исходники](ARCHITECTURE_ATLAS.md#zeter-screen-recorder)
+
+**Материал для проверки:** [tests/verify_capture_recovery.py](https://github.com/zeter1/zeter-screen-recorder/blob/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/tests/verify_capture_recovery.py) · [Actions](https://github.com/zeter1/zeter-screen-recorder/actions)
+
+**Ограничение:** Проверка конкретного монитора, звука и драйвера требует реальной среды.
+
+### ZeTer OS: Раздельное хранение состояния
+
+**Проблема:** Браузер и настольная оболочка используют разные хранилища.
+
+**Решение:** Явная граница состояния, резервное копирование и экспорт.
+
+**Архитектура:** [Схема и исходники](ARCHITECTURE_ATLAS.md#zeter-os)
+
+**Материал для проверки:** [docs/ARCHITECTURE.md](https://github.com/zeter1/ZeTer-OS/blob/4001f9a746af09715df9d1aed89cd8f09c1378f3/docs/ARCHITECTURE.md) · [Actions](https://github.com/zeter1/ZeTer-OS/actions)
+
+**Ограничение:** Наличие схемы не доказывает восстановление всех пользовательских данных.
+
 ## Исторический срез проверок
 
 Ниже - исторический срез GitHub Actions на **9 декабря 2026 года**. Для каждого из шести проектов успешный запуск совпадал с SHA ветки `main` на момент проверки. Ссылки ведут к конкретным запускам и их результатам, а не к общему бейджу.
 
-| Проект | Успешный запуск / SHA | Выполненные проверки |
-| --- | --- | --- |
-| ZeTer Photo Editor | [70c7a1f0](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48249765946) | Chromium `file://`, PSD16/PSB32, Undo/Redo, изоляция и отмена операций |
-| Zeter Video Editor | [9d171a06](https://github.com/zeter1/zeter-video-editor/actions/runs/47623334632) | Rust и frontend tests, WebView2 E2E, A/V sync, debug bundle smoke |
-| ZeTer Screen Recorder | [7371ca3f](https://github.com/zeter1/zeter-screen-recorder/actions/runs/47542304287) | Python 3.12/3.13, архитектурные контракты, изолированные проверки |
-| ZeTer Video Translator | [fdcc0461](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/43923984586) | Компиляция и offline regression tests; упаковка в этом запуске пропущена |
-| ZeTer OS | [761e3d29](https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499) | Регрессии конфиденциальности и верификация проекта; сборка EXE пропущена |
-| CYBER RACE | [3cd24e2e](https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028) | Игровые контракты, seeded replay, проверка логики адаптивного качества |
+#### ZeTer Photo Editor
+
+**Успешный запуск / SHA:** [70c7a1f0](https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/48249765946)
+**Выполненные проверки:** Chromium `file://`, PSD16/PSB32, Undo/Redo, изоляция и отмена операций
+
+#### Zeter Video Editor
+
+**Успешный запуск / SHA:** [9d171a06](https://github.com/zeter1/zeter-video-editor/actions/runs/47623334632)
+**Выполненные проверки:** Rust и frontend tests, WebView2 E2E, A/V sync, debug bundle smoke
+
+#### ZeTer Screen Recorder
+
+**Успешный запуск / SHA:** [7371ca3f](https://github.com/zeter1/zeter-screen-recorder/actions/runs/47542304287)
+**Выполненные проверки:** Python 3.12/3.13, архитектурные контракты, изолированные проверки
+
+#### ZeTer Video Translator
+
+**Успешный запуск / SHA:** [fdcc0461](https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/43923984586)
+**Выполненные проверки:** Компиляция и offline regression tests; упаковка в этом запуске пропущена
+
+#### ZeTer OS
+
+**Успешный запуск / SHA:** [761e3d29](https://github.com/zeter1/ZeTer-OS/actions/runs/48252379499)
+**Выполненные проверки:** Регрессии конфиденциальности и верификация проекта; сборка EXE пропущена
+
+#### CYBER RACE
+
+**Успешный запуск / SHA:** [3cd24e2e](https://github.com/zeter1/CYBER-RACE/actions/runs/44522291028)
+**Выполненные проверки:** Игровые контракты, seeded replay, проверка логики адаптивного качества
+
 
 Для ZeTer VoiceFlow и BizPilot в просмотренной истории найдены успешные проверки более ранних ревизий:
 [ZeTer VoiceFlow · 0f3a1847](https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/36166293436) · [BizPilot · 72e660e4](https://github.com/zeter1/BizPilot/actions/runs/41202316944).

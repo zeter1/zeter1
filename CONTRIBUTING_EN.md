@@ -1,8 +1,19 @@
 **[Русский](CONTRIBUTING.md) · English**
 
-[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/docs/contributing-en-dark.svg">
+  <img src="assets/docs/contributing-en-light.svg" alt="Contributing" width="640">
+</picture>
 
 # Contributing to ZeTer projects
+
+**On this page:** [Choose a contribution path](#choose-a-contribution-path) · [Before coding](#before-coding) · [Make and verify the change](#make-and-verify-the-change)
+
+
+Choose a contribution route below. For reproducible problems use the [diagnostics reference](docs/DIAGNOSTICS_EN.md); for code review use the [architecture atlas](docs/ARCHITECTURE_ATLAS_EN.md).
+
 
 ## Choose a contribution path
 

@@ -1,0 +1,551 @@
+{
+  "reviewedOn": "2027-01-01",
+  "projects": [
+    {
+      "repo": "ZeTer-Photo-Editor",
+      "name": "ZeTer Photo Editor",
+      "kind": "web",
+      "category": "media",
+      "stack": "JavaScript · Canvas · ICC · PSD/PSB",
+      "reviewedSha": "fdc01e6606692cdb5769c3e0d8b36c748685fd29",
+      "source": "docs/architecture/BOUNDARIES.md",
+      "diagram": {
+        "ru": [
+          "Интерфейс и команды",
+          "Контроллеры документа",
+          "Canvas, Worker, хранилище"
+        ],
+        "en": [
+          "UI and commands",
+          "Document controllers",
+          "Canvas, Worker, storage"
+        ]
+      },
+      "requirements": {
+        "ru": "Современный браузер, Canvas; обычный запуск не требует Python/Node.js.",
+        "en": "Modern browser, Canvas; normal use does not require Python/Node.js."
+      },
+      "privacy": {
+        "ru": "Изображения и проекты; обычная обработка в браузере. Сохраняйте проект в файл; перед очисткой браузера экспортируйте данные.",
+        "en": "Images and projects; normal processing in browser. Save projects as files; export before clearing storage."
+      },
+      "diagnostics": {
+        "ru": "При ошибке инструмента укажите формат, размеры, действие и браузер; сохраните тестовый проект без личных изображений.",
+        "en": "Report format, dimensions, action and browser; save a non-private test project."
+      },
+      "screenshot": null
+    },
+    {
+      "repo": "zeter-video-editor",
+      "name": "Zeter Video Editor",
+      "kind": "desktop",
+      "category": "media",
+      "stack": "Rust · Tauri · React · TypeScript · FFmpeg",
+      "reviewedSha": "93e374a05d1a3189a64905a9a969938fa42b45fd",
+      "source": "PROJECT_STATUS.md",
+      "diagram": {
+        "ru": [
+          "React: монтаж",
+          "Tauri: граница команд",
+          "Rust, FFmpeg"
+        ],
+        "en": [
+          "React: editing",
+          "Tauri: command boundary",
+          "Rust, FFmpeg"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows; WebView2 и зависимости по инструкции разработки. Публичная стабильная сборка не подтверждена.",
+        "en": "Windows; WebView2 and development dependencies per project guide. Public stable build not confirmed."
+      },
+      "privacy": {
+        "ru": "Локальные медиа и проекты .vcut; берегите исходники и рабочие данные. Точные места хранения зависят от сборки.",
+        "en": "Local media and .vcut projects; preserve inputs and working data. Exact paths depend on build."
+      },
+      "diagnostics": {
+        "ru": "Укажите этап импорта, предпросмотра, монтажа или экспорта; версию, параметры медиа и обезличенный диагностический пакет.",
+        "en": "Report import, preview, editing or export stage; version, media parameters and redacted diagnostic bundle."
+      },
+      "screenshot": null
+    },
+    {
+      "repo": "zeter-screen-recorder",
+      "name": "ZeTer Screen Recorder",
+      "kind": "desktop",
+      "category": "media",
+      "stack": "Python · FFmpeg · WinAPI · NVENC",
+      "reviewedSha": "7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8",
+      "source": "Docs/architecture_contract.json",
+      "diagram": {
+        "ru": [
+          "Источники экрана и звука",
+          "Управление записью",
+          "FFmpeg, сохранение"
+        ],
+        "en": [
+          "Screen and audio sources",
+          "Recording control",
+          "FFmpeg, file publication"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows x64; NVENC требует совместимой NVIDIA и драйвера, альтернативы CPU по README.",
+        "en": "Windows x64; NVENC requires a compatible NVIDIA GPU and driver; CPU alternatives per README."
+      },
+      "privacy": {
+        "ru": "Локальные записи и диагностика; логи могут содержать пути, названия устройств и команды FFmpeg. Храните резервные копии записей.",
+        "en": "Local recordings and diagnostics; logs may contain paths, device names and FFmpeg commands. Back up recordings."
+      },
+      "diagnostics": {
+        "ru": "Problem/smoothness/audio diagnostics; укажите FPS, захват, encoder, устройства и драйвер. Точный путь смотрите в интерфейсе/README версии.",
+        "en": "Problem/smoothness/audio diagnostics; report FPS, capture, encoder, devices and driver. Consult version UI/README for exact path."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/zeter-screen-recorder/7aca3ea8f770fa9519c7e4d8f121e1c95a222cc8/Docs/screenshots/01-screen-recording.png"
+    },
+    {
+      "repo": "ZeTer-Video-Translator",
+      "name": "ZeTer Video Translator",
+      "kind": "desktop",
+      "category": "speech",
+      "stack": "Python · Whisper · TinyASR · TTS · FFmpeg",
+      "reviewedSha": "2fdd9047ae3e60e020dc1797fa9403da8b03c582",
+      "source": "tests/test_chatgpt_zip_exchange.py",
+      "diagram": {
+        "ru": [
+          "Локальный ASR",
+          "ZIP / внешний ИИ",
+          "Импорт, TTS, субтитры",
+          "FFmpeg / MP4"
+        ],
+        "en": [
+          "Local ASR",
+          "ZIP / external AI",
+          "Import, TTS, subtitles",
+          "FFmpeg / MP4"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows; модель ASR, память и место для моделей и медиа; голос только для озвучки. Внешний перевод требует доступ к выбранному сервису.",
+        "en": "Windows; ASR model, memory and storage for models/media; voice only for dubbing. External translation requires access to the selected service."
+      },
+      "privacy": {
+        "ru": "Видео, текст, контрольные точки и TTS-cache. Распознавание локальное; экспортированный текст передаёт внешнему ИИ пользователь. Не загружайте конфиденциальный текст без разрешения.",
+        "en": "Video, transcripts, checkpoints and TTS cache. Transcription is local; users transfer exported text to external AI. Do not upload confidential text without permission."
+      },
+      "diagnostics": {
+        "ru": "Журнал задачи, рабочие данные и recovery/checkpoint. Укажите ASR, экспорт/импорт ZIP, язык, режим субтитров/озвучки и этап FFmpeg. Не удаляйте рабочие данные до диагностики.",
+        "en": "Task log, working data and recovery/checkpoint. Report ASR, ZIP export/import, language, subtitle/dubbing mode and FFmpeg stage. Preserve working data."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png"
+    },
+    {
+      "repo": "ZeTer-OS",
+      "name": "ZeTer OS",
+      "kind": "hybrid",
+      "category": "workspace",
+      "stack": "JavaScript · Python · pywebview",
+      "reviewedSha": "4001f9a746af09715df9d1aed89cd8f09c1378f3",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "Рабочая оболочка",
+          "Состояние и экспорт",
+          "Браузер / Python WebView"
+        ],
+        "en": [
+          "Workspace shell",
+          "State and export",
+          "Browser / Python WebView"
+        ]
+      },
+      "requirements": {
+        "ru": "Современный браузер или Windows x64, WebView2 Runtime для Windows.",
+        "en": "Modern browser or Windows x64 with WebView2 Runtime."
+      },
+      "privacy": {
+        "ru": "Браузерное IndexedDB и локальный файл Windows имеют разные хранилища. Экспортируйте резервную копию; очистка браузера может удалить данные.",
+        "en": "Browser IndexedDB and Windows local file use distinct storage. Export backups; clearing browser storage can delete data."
+      },
+      "diagnostics": {
+        "ru": "Укажите desktop/web, модуль, шаг, версию; не публикуйте рабочее состояние или backup. Используйте диагностику из SUPPORT.",
+        "en": "Report desktop/web, module, step and version; do not share working state or backups. Use SUPPORT diagnostics."
+      },
+      "screenshot": null
+    },
+    {
+      "repo": "CYBER-RACE",
+      "name": "CYBER RACE",
+      "kind": "game",
+      "category": "games",
+      "stack": "JavaScript · Three.js · WebGL",
+      "reviewedSha": "a0665b5e3585b1cfa5a756eb3e5a07f40511c82b",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "Ввод и UI",
+          "Runtime и симуляция",
+          "Three.js / WebGL"
+        ],
+        "en": [
+          "Input and UI",
+          "Runtime and simulation",
+          "Three.js / WebGL"
+        ]
+      },
+      "requirements": {
+        "ru": "JavaScript, WebGL; клавиатура, геймпад или экранное управление. HTTP-запуск предпочтителен.",
+        "en": "JavaScript, WebGL; keyboard, gamepad or touch controls. HTTP launch recommended."
+      },
+      "privacy": {
+        "ru": "Настройки, чемпионат и контрольные точки в localStorage; сохраните данные до очистки сайта. Локальная библиотека и CDN fallback описаны в архитектуре.",
+        "en": "Settings, championship and checkpoints in localStorage; preserve data before clearing site storage. Local library and CDN fallback documented."
+      },
+      "diagnostics": {
+        "ru": "Укажите трассу, режим, настройки графики, браузер, FPS и воспроизводимый сценарий; приложите консоль без личных данных.",
+        "en": "Report track, mode, graphics, browser, FPS and reproducible scenario; redact console output."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/CYBER-RACE/a0665b5e3585b1cfa5a756eb3e5a07f40511c82b/docs/screenshots/01-nitro-overtake.jpg"
+    },
+    {
+      "repo": "ZeTer-VoiceFlow",
+      "name": "ZeTer VoiceFlow",
+      "kind": "desktop",
+      "category": "speech",
+      "stack": "Python · Whisper · GigaAM · WebView2 · Windows API",
+      "reviewedSha": "a5499365783744ced2f3302dc235b7c99341e380",
+      "source": "tests/test_desktop_delivery.py",
+      "diagram": {
+        "ru": [
+          "Микрофон и ASR",
+          "Обработка текста",
+          "Граница вставки Windows"
+        ],
+        "en": [
+          "Microphone and ASR",
+          "Text processing",
+          "Windows insertion boundary"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows x64; микрофон, установленная модель, CPU или совместимая CUDA по README.",
+        "en": "Windows x64; microphone, installed model, CPU or compatible CUDA per README."
+      },
+      "privacy": {
+        "ru": "Локальная диктовка и история; модели могут требовать загрузки. Проверяйте целевое окно и удаляйте личную речь из диагностики.",
+        "en": "Local dictation and history; model downloads may require internet. Check target window and redact private speech from diagnostics."
+      },
+      "diagnostics": {
+        "ru": "`Логи проблем/_last_run/`: выберите файлы hotkeys, recording, inference, insertion по этапу; укажите модель и устройство.",
+        "en": "`Логи проблем/_last_run/`: choose relevant hotkey, recording, inference or insertion files; report model and device."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png"
+    },
+    {
+      "repo": "BSOD-Investigator",
+      "name": "BSOD Investigator",
+      "kind": "desktop",
+      "category": "systems",
+      "stack": "Python · WinDbg/CDB · Event Log",
+      "reviewedSha": "73429a0ac1fcbbb3f668012116e79d774dac08d2",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "Dump и Event Log",
+          "Сбор свидетельств",
+          "Гипотезы и отчёт"
+        ],
+        "en": [
+          "Dump and Event Log",
+          "Evidence collection",
+          "Hypotheses and report"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows 10/11; CDB/WinDbg по инструкции; доступ к диагностическим данным.",
+        "en": "Windows 10/11; CDB/WinDbg per guide; access to diagnostic data."
+      },
+      "privacy": {
+        "ru": "Dump и системные события могут содержать чувствительную информацию. Рабочие данные в `%LOCALAPPDATA%/BSODInvestigator`; не публикуйте dump.",
+        "en": "Dumps and events may include sensitive information. Working data in `%LOCALAPPDATA%/BSODInvestigator`; do not share dumps."
+      },
+      "diagnostics": {
+        "ru": "`%LOCALAPPDATA%/BSODInvestigator`: компактный JSON/Markdown-отчёт, версия CDB/WinDbg и безопасные сообщения.",
+        "en": "`%LOCALAPPDATA%/BSODInvestigator`: compact JSON/Markdown report, CDB/WinDbg version and safe messages."
+      },
+      "screenshot": null
+    },
+    {
+      "repo": "BizPilot",
+      "name": "BizPilot",
+      "kind": "web",
+      "category": "workspace",
+      "stack": "JavaScript · localStorage",
+      "reviewedSha": "27e99213cf350808fd8d134f3f5da48523ec2c44",
+      "source": "js/cashflow.js",
+      "diagram": {
+        "ru": [
+          "Интерфейс CRM",
+          "Бизнес-логика",
+          "localStorage / ZIP"
+        ],
+        "en": [
+          "CRM interface",
+          "Business logic",
+          "localStorage / ZIP"
+        ]
+      },
+      "requirements": {
+        "ru": "Современный браузер, JavaScript, localStorage, Blob.",
+        "en": "Modern browser, JavaScript, localStorage, Blob."
+      },
+      "privacy": {
+        "ru": "Клиенты, финансы и задачи в localStorage; серверной синхронизации нет. Экспортируйте ZIP через «Ваши данные»; не публикуйте реальные финансовые данные.",
+        "en": "Customers, finances and tasks in localStorage; no server sync. Export ZIP from Your Data; do not disclose real financial data."
+      },
+      "diagnostics": {
+        "ru": "Укажите операцию, браузер, шаг и сообщение boot diagnostics; проверьте на вымышленных данных. Не прикладывайте реальный ZIP.",
+        "en": "Report operation, browser, step and boot diagnostic message; reproduce with fictitious data. Do not attach real ZIP."
+      },
+      "screenshot": null
+    },
+    {
+      "repo": "ZAP-ZONE",
+      "name": "ZAP ZONE",
+      "kind": "game",
+      "category": "games",
+      "stack": "JavaScript · Three.js · WebGL",
+      "reviewedSha": "34cec5c77934dc8dc27abdd3b50cbe63a7649c7b",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "Ввод и игровой цикл",
+          "AI, бой, оружие",
+          "Three.js / WebGL"
+        ],
+        "en": [
+          "Input and game loop",
+          "AI, combat, weapons",
+          "Three.js / WebGL"
+        ]
+      },
+      "requirements": {
+        "ru": "Настольный браузер, JavaScript, WebGL, клавиатура и мышь; интернет для CDN.",
+        "en": "Desktop browser, JavaScript, WebGL, keyboard and mouse; CDN connectivity."
+      },
+      "privacy": {
+        "ru": "Игровые настройки и состояние браузера; проверьте сохранения перед очисткой. Загрузка CDN требует сети.",
+        "en": "Browser game settings and state; check saves before clearing. CDN loading needs connectivity."
+      },
+      "diagnostics": {
+        "ru": "Укажите карту, сложность, оружие, браузер и ошибку консоли; при сбое загрузки проверьте WebGL и интернет.",
+        "en": "Report map, difficulty, weapon, browser and console error; check WebGL and network for load failures."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/34cec5c77934dc8dc27abdd3b50cbe63a7649c7b/docs/screenshots/01-rifle-firefight.jpg"
+    },
+    {
+      "repo": "ForestHunter",
+      "name": "Forest Hunter",
+      "kind": "game",
+      "category": "games",
+      "stack": "JavaScript · Three.js · WebGL",
+      "reviewedSha": "87cc23d1bd4efd541499a8807843e8aa14a5c43d",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "Ввод и игровой мир",
+          "AI и правила боя",
+          "Three.js / WebGL"
+        ],
+        "en": [
+          "Input and world",
+          "AI and combat rules",
+          "Three.js / WebGL"
+        ]
+      },
+      "requirements": {
+        "ru": "Настольный браузер с WebGL, клавиатура и мышь; требования и управление по README.",
+        "en": "Desktop browser with WebGL, keyboard and mouse; requirements and controls per README."
+      },
+      "privacy": {
+        "ru": "Игровые настройки и сохранения браузера; не очищайте данные до проверки возможности восстановления. Диагностика производительности описана в репозитории.",
+        "en": "Browser game settings and saves; check recovery options before clearing. Performance diagnostics documented in repository."
+      },
+      "diagnostics": {
+        "ru": "Укажите место, событие, графику, FPS, браузер, GPU, последовательность действий и доступный диагностический материал.",
+        "en": "Report location, event, graphics, FPS, browser, GPU, sequence and available diagnostics."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ForestHunter/87cc23d1bd4efd541499a8807843e8aa14a5c43d/docs/screenshots/camp-bizon.jpg"
+    },
+    {
+      "repo": "ZeTer-Voice",
+      "name": "ZeTer Voice",
+      "kind": "desktop",
+      "category": "speech",
+      "stack": "Python · Windows SAPI · FFmpeg",
+      "reviewedSha": "26f955826b499b074c1df638e1fa7328a3571a16",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "Текст и голос",
+          "SAPI / Silero",
+          "Воспроизведение / MP3"
+        ],
+        "en": [
+          "Text and voice",
+          "SAPI / Silero",
+          "Playback / MP3"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows 10/11 x64; установленный голос SAPI или модель Silero, сеть для загрузки модели.",
+        "en": "Windows 10/11 x64; installed SAPI voice or Silero model, connectivity for model download."
+      },
+      "privacy": {
+        "ru": "Текст, настройки, незавершённые задачи и резервные копии MP3. Удаляйте личный текст из логов; храните резервные копии.",
+        "en": "Text, settings, unfinished jobs and MP3 backups. Remove private text from logs; keep backups."
+      },
+      "diagnostics": {
+        "ru": "`Логи проблем/`, настройки записи/хранения; укажите движок, голос, вывод MP3 или воспроизведение и устройство.",
+        "en": "`Логи проблем/`, recording/retention settings; report engine, voice, MP3 or playback and device."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Voice/26f955826b499b074c1df638e1fa7328a3571a16/docs/screenshots/zeter-voice-editor-20261123.jpg"
+    },
+    {
+      "repo": "ZeTer-Video-Downloader",
+      "name": "ZeTer Video Downloader",
+      "kind": "desktop",
+      "category": "media",
+      "stack": "Python · yt-dlp · FFmpeg",
+      "reviewedSha": "08abe74c73a0551b6a1a4079632fdc6d2cc385f7",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "URL и очередь",
+          "yt-dlp и сеть",
+          "FFmpeg / файлы"
+        ],
+        "en": [
+          "URL and queue",
+          "yt-dlp and network",
+          "FFmpeg / files"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows x64; сеть и доступ к источнику. Для опубликованного EXE инструменты описаны в SUPPORT; исходники требуют свою среду.",
+        "en": "Windows x64; connectivity and source access. Bundled tools documented in SUPPORT; source needs its own environment."
+      },
+      "privacy": {
+        "ru": "URL, история и медиа; не публикуйте cookies, приватные URL, логи без проверки. Скачивайте разрешённый контент.",
+        "en": "URLs, history and media; do not share cookies, private URLs or unchecked logs. Download permitted content."
+      },
+      "diagnostics": {
+        "ru": "`Логи скачивания/download_log.txt`, `Логи проблем/latest_run.json`, при наличии `Логи проблем/Сессии/<сессия>/session_summary.md`.",
+        "en": "`Логи скачивания/download_log.txt`, `Логи проблем/latest_run.json`, when present `Логи проблем/Сессии/<session>/session_summary.md`."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/08abe74c73a0551b6a1a4079632fdc6d2cc385f7/docs/screenshots/download-queue.jpg"
+    },
+    {
+      "repo": "ZeTer-Media-Converter",
+      "name": "ZeTer Media Converter",
+      "kind": "desktop",
+      "category": "media",
+      "stack": "Python · Tkinter · FFmpeg",
+      "reviewedSha": "24c9f3849197e1cb23dea48deb04bcc1efb2f40a",
+      "source": "docs/ARCHITECTURE.md",
+      "diagram": {
+        "ru": [
+          "Выбор файлов",
+          "FFmpeg / FFprobe",
+          "Проверка результата"
+        ],
+        "en": [
+          "File selection",
+          "FFmpeg / FFprobe",
+          "Output validation"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows 10/11 x64; место для исходников и результата, доступ на запись.",
+        "en": "Windows 10/11 x64; disk space for input/output and write access."
+      },
+      "privacy": {
+        "ru": "Локальные медиа, операции и диагностические пути; проверяйте логи перед передачей. Не удаляйте исходники до проверки результата.",
+        "en": "Local media, operations and diagnostic paths; review logs before sharing. Preserve inputs until validation."
+      },
+      "diagnostics": {
+        "ru": "`Логи проблем` рядом с EXE и «Лог операций»; укажите режим, код FFmpeg, место на диске и входной формат.",
+        "en": "`Логи проблем` next to EXE and operation log; report mode, FFmpeg error, disk space and input format."
+      },
+      "screenshot": null
+    },
+    {
+      "repo": "Windows-PC-Locker",
+      "name": "Windows PC Locker",
+      "kind": "desktop",
+      "category": "systems",
+      "stack": "Python · WinAPI · WTS",
+      "reviewedSha": "7b816ea12cd4a955a65983a3b95e717316b7409b",
+      "source": "SUPPORT.md",
+      "diagram": {
+        "ru": [
+          "Настройки и таймер",
+          "WinAPI / WTS",
+          "Блокировка и питание"
+        ],
+        "en": [
+          "Settings and timer",
+          "WinAPI / WTS",
+          "Lock and power state"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows; проверяйте сборки и параметры питания. Исходники требуют Python по README.",
+        "en": "Windows; check builds and power settings. Source requires Python per README."
+      },
+      "privacy": {
+        "ru": "Настройки питания и диагностические данные. Блокировка не заменяет пароль/PIN; не публикуйте личные данные.",
+        "en": "Power settings and diagnostics. Locking does not replace password/PIN; redact personal data."
+      },
+      "diagnostics": {
+        "ru": "`last_problem.json`, `diagnostic_context.json` или релевантный лог. Укажите таймер и последовательность lock/unlock.",
+        "en": "`last_problem.json`, `diagnostic_context.json` or relevant log. Report timer and lock/unlock sequence."
+      },
+      "screenshot": null
+    },
+    {
+      "repo": "Vacancy-Parser-Pro",
+      "name": "Vacancy Parser Pro",
+      "kind": "desktop",
+      "category": "workspace",
+      "stack": "Python · Tkinter · Excel",
+      "reviewedSha": "86daac5d0c3f35d2faa164fba939ea137be4fe43",
+      "source": "job_scraper.py",
+      "diagram": {
+        "ru": [
+          "Источники вакансий",
+          "Парсинг и фильтры",
+          "GUI / экспорт Excel"
+        ],
+        "en": [
+          "Job sources",
+          "Parsing and filters",
+          "GUI / Excel export"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows; сеть и доступность источников, Python только по инструкции запуска из исходников.",
+        "en": "Windows; network and source availability, Python for source use per guide."
+      },
+      "privacy": {
+        "ru": "Запросы к внешним источникам, результаты и экспорт. Не публикуйте токены, cookie или личные данные из вакансий.",
+        "en": "Remote source queries, results and exports. Do not disclose tokens, cookies or personal data from job listings."
+      },
+      "diagnostics": {
+        "ru": "`Логи проблем/`: источник, HTTP status, категория ошибки и этап парсинга. Не публикуйте секретные параметры.",
+        "en": "`Логи проблем/`: source, HTTP status, error category and parsing stage. Redact secret parameters."
+      },
+      "screenshot": null
+    }
+  ]
+}

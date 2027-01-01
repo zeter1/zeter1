@@ -1,8 +1,31 @@
 **[Русский](REVIEW_GUIDE.md) · English**
 
-[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/docs/portfolio-en-dark.svg">
+  <img src="assets/docs/portfolio-en-light.svg" alt="Technical portfolio" width="640">
+</picture>
 
 # ZeTer technical portfolio
+
+**On this page:** [AI-assisted development methodology](#ai-assisted-development-methodology) · [Development areas](#development-areas) · [How to assess quality](#how-to-assess-quality) · [5-minute review](#5-minute-review) · [Engineering evidence map](#engineering-evidence-map) · [15-minute review](#15-minute-review) · [30-minute review](#30-minute-review) · [Strong signals to look for](#strong-signals-to-look-for) · [More navigation](#more-navigation)
+
+
+## AI-assisted development methodology
+
+ChatGPT and Codex assist with design and implementation but do not replace engineering responsibility.
+
+1. Define scope, constraints and acceptance criteria.
+2. Inspect code, architecture, dependencies and prior decisions.
+3. Reproduce the defect, implement the change and run regressions.
+4. Review diffs, data risks, compatibility, documentation and changelog.
+5. Publish through GitHub and check exact-SHA CI; perform manual environment checks when required.
+
+[Engineering principles](ENGINEERING_EN.md) · [Architecture atlas](docs/ARCHITECTURE_ATLAS_EN.md) · [Technology map](docs/TECHNOLOGY_EN.md) · [Roadmap](docs/ROADMAP_EN.md).
+
+For customers: start with project purpose and practical capabilities. For technical reviewers: inspect architecture, code and specific verification.
+
 
 This portfolio explains architecture, testability and maintenance. Short review routes below are retained for technical interviews, but are not mandatory reading order.
 
@@ -26,11 +49,21 @@ This page provides a short route through the two main tracks of the profile: **W
 
 Choose **one route relevant to the role**. Start with one project and compare a concrete implementation with its checks.
 
-| Area | Code → checks | What to inspect |
-|---|---|---|
-| Web / business applications - **BizPilot** | [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js) → [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs) | How financial calculations are separated from the UI, and which edge cases are checked. |
-| Python / Windows - **ZeTer Screen Recorder** | [`screen_recorder/`](https://github.com/zeter1/zeter-screen-recorder/tree/main/screen_recorder) → [`tests/verify_capture_recovery.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_capture_recovery.py) · [`tests/verify_save_safety.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_save_safety.py) | Capture recovery and output saving, and the scenarios covered by the checks. |
-| Web / graphics - **ZeTer Photo Editor** | [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters) → [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs) | The boundary between file formats and internal image data; color-management checks. |
+#### Web / business applications - **BizPilot**
+
+**Code → checks:** [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js) → [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs)
+**What to inspect:** How financial calculations are separated from the UI, and which edge cases are checked.
+
+#### Python / Windows - **ZeTer Screen Recorder**
+
+**Code → checks:** [`screen_recorder/`](https://github.com/zeter1/zeter-screen-recorder/tree/main/screen_recorder) → [`tests/verify_capture_recovery.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_capture_recovery.py) · [`tests/verify_save_safety.py`](https://github.com/zeter1/zeter-screen-recorder/blob/main/tests/verify_save_safety.py)
+**What to inspect:** Capture recovery and output saving, and the scenarios covered by the checks.
+
+#### Web / graphics - **ZeTer Photo Editor**
+
+**Code → checks:** [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters) → [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs)
+**What to inspect:** The boundary between file formats and internal image data; color-management checks.
+
 
 In five minutes: **1)** read the project description; **2)** open its code and corresponding checks from the table; **3)** inspect what the workflow in `.github/workflows/` runs, and the relevant result under **Actions**. Match the branch and commit: a green run for another revision does not verify the current one.
 
@@ -38,20 +71,78 @@ This route identifies a topic for discussion. It does not replace a detailed rev
 
 ## Engineering evidence map
 
-| What to evaluate | Project | Where to look | What it demonstrates |
-|---|---|---|---|
-| Browser image architecture | ZeTer Photo Editor | [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters), [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs), [CI](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/.github/workflows/ci.yml) | layered document model, PSD/PSB, typed pixel buffers, ICC/CMYK tests |
-| WebGL/game architecture | ZAP ZONE | [`src/core/`](https://github.com/zeter1/ZAP-ZONE/tree/main/src/core), [`src/combat/`](https://github.com/zeter1/ZAP-ZONE/tree/main/src/combat), [`src/weapons/`](https://github.com/zeter1/ZAP-ZONE/tree/main/src/weapons), [validation](https://github.com/zeter1/ZAP-ZONE/blob/main/scripts/validate-structure.mjs), [CI](https://github.com/zeter1/ZAP-ZONE/blob/main/.github/workflows/validate.yml) | modular JavaScript, real-time loop, tactical AI, browser boot smoke test |
-| Local-first web + runtime recovery | BizPilot | [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js), [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs), [`scripts/browser-smoke.sh`](https://github.com/zeter1/BizPilot/blob/main/scripts/browser-smoke.sh), [CI](https://github.com/zeter1/BizPilot/blob/main/.github/workflows/validate.yml) | state lifecycle, cash-flow contract, regression tests, and real browser startup proof |
-| Deterministic gameplay simulation | CYBER RACE | [`src/ai/opponent-brain.js`](https://github.com/zeter1/CYBER-RACE/blob/main/src/ai/opponent-brain.js), [`src/weapons/ballistics.js`](https://github.com/zeter1/CYBER-RACE/blob/main/src/weapons/ballistics.js), [`tests/scenarios.mjs`](https://github.com/zeter1/CYBER-RACE/blob/main/tests/scenarios.mjs), [`cyber-replay.json`](https://github.com/zeter1/CYBER-RACE/blob/main/tests/fixtures/cyber-replay.json), [CI](https://github.com/zeter1/CYBER-RACE/blob/main/.github/workflows/validate.yml) | seeded AI/attack/rocket replay plus a headless WebGL integration gate |
-| Deterministic gameplay simulation | Forest Hunter | [`src/ai/boar-brain.js`](https://github.com/zeter1/ForestHunter/blob/main/src/ai/boar-brain.js), [`src/weapons/combat-rules.js`](https://github.com/zeter1/ForestHunter/blob/main/src/weapons/combat-rules.js), [`tests/scenarios.mjs`](https://github.com/zeter1/ForestHunter/blob/main/tests/scenarios.mjs), [`forest-replay.json`](https://github.com/zeter1/ForestHunter/blob/main/tests/fixtures/forest-replay.json), [CI](https://github.com/zeter1/ForestHunter/blob/main/.github/workflows/validate.yml) | seeded boar/combat/reload/deployable replay plus a headless WebGL integration gate |
-| Multimedia recovery | ZeTer Screen Recorder | `screen_recorder/`, `tests/verify_capture_recovery.py`, `tests/verify_save_safety.py` | FFmpeg lifecycle, recovery, output safety |
-| Windows diagnostics | BSOD Investigator | `bsod_investigator.py`, `docs/`, `--self-test` | crash-evidence processing and reproducible self-check |
-| Local speech-to-text | ZeTer VoiceFlow | `voiceflow.py`, `docs/` | faster-whisper, CPU/CUDA, Windows input |
-| Long AI/multimedia workflow | ZeTer Video Translator | `videotranslator/`, `tests/`, `tools/`, `AGENTS.md` | checkpoints, recovery, staged processing |
-| Hybrid desktop/web | ZeTer OS | `app/`, `tools/check_project.py` | Python/native bridge + modular JavaScript frontend |
-| Windows media converter / standalone EXE | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | [audio pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/audio/folder_workflow.py) · [video pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/video/folder_workflow.py) · [regressions](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/tools/test_audio_regressions.py) · [EXE CI](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/.github/workflows/build-windows.yml) · [v3.3.5 release](https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5) | subprocess lifecycle, previous-MP3 recovery, output validation, diagnostics, packaged-EXE headless smoke; full GUI NOT VERIFIED |
-| Downloader/media pipeline | ZeTer Video Downloader | `src/`, `tests/`, `problem_log_validator.py` | format strategy, validation, and diagnostics |
+#### Browser image architecture
+
+**Project:** ZeTer Photo Editor
+**Where to look:** [`src/adapters/`](https://github.com/zeter1/ZeTer-Photo-Editor/tree/main/src/adapters), [`tests/color-management.test.mjs`](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/tests/color-management.test.mjs), [CI](https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/.github/workflows/ci.yml)
+**What it demonstrates:** layered document model, PSD/PSB, typed pixel buffers, ICC/CMYK tests
+
+#### WebGL/game architecture
+
+**Project:** ZAP ZONE
+**Where to look:** [`src/core/`](https://github.com/zeter1/ZAP-ZONE/tree/main/src/core), [`src/combat/`](https://github.com/zeter1/ZAP-ZONE/tree/main/src/combat), [`src/weapons/`](https://github.com/zeter1/ZAP-ZONE/tree/main/src/weapons), [validation](https://github.com/zeter1/ZAP-ZONE/blob/main/scripts/validate-structure.mjs), [CI](https://github.com/zeter1/ZAP-ZONE/blob/main/.github/workflows/validate.yml)
+**What it demonstrates:** modular JavaScript, real-time loop, tactical AI, browser boot smoke test
+
+#### Local-first web + runtime recovery
+
+**Project:** BizPilot
+**Where to look:** [`js/cashflow.js`](https://github.com/zeter1/BizPilot/blob/main/js/cashflow.js), [`scripts/test-cashflow.mjs`](https://github.com/zeter1/BizPilot/blob/main/scripts/test-cashflow.mjs), [`scripts/browser-smoke.sh`](https://github.com/zeter1/BizPilot/blob/main/scripts/browser-smoke.sh), [CI](https://github.com/zeter1/BizPilot/blob/main/.github/workflows/validate.yml)
+**What it demonstrates:** state lifecycle, cash-flow contract, regression tests, and real browser startup proof
+
+#### Deterministic gameplay simulation
+
+**Project:** CYBER RACE
+**Where to look:** [`src/ai/opponent-brain.js`](https://github.com/zeter1/CYBER-RACE/blob/main/src/ai/opponent-brain.js), [`src/weapons/ballistics.js`](https://github.com/zeter1/CYBER-RACE/blob/main/src/weapons/ballistics.js), [`tests/scenarios.mjs`](https://github.com/zeter1/CYBER-RACE/blob/main/tests/scenarios.mjs), [`cyber-replay.json`](https://github.com/zeter1/CYBER-RACE/blob/main/tests/fixtures/cyber-replay.json), [CI](https://github.com/zeter1/CYBER-RACE/blob/main/.github/workflows/validate.yml)
+**What it demonstrates:** seeded AI/attack/rocket replay plus a headless WebGL integration gate
+
+#### Deterministic gameplay simulation
+
+**Project:** Forest Hunter
+**Where to look:** [`src/ai/boar-brain.js`](https://github.com/zeter1/ForestHunter/blob/main/src/ai/boar-brain.js), [`src/weapons/combat-rules.js`](https://github.com/zeter1/ForestHunter/blob/main/src/weapons/combat-rules.js), [`tests/scenarios.mjs`](https://github.com/zeter1/ForestHunter/blob/main/tests/scenarios.mjs), [`forest-replay.json`](https://github.com/zeter1/ForestHunter/blob/main/tests/fixtures/forest-replay.json), [CI](https://github.com/zeter1/ForestHunter/blob/main/.github/workflows/validate.yml)
+**What it demonstrates:** seeded boar/combat/reload/deployable replay plus a headless WebGL integration gate
+
+#### Multimedia recovery
+
+**Project:** ZeTer Screen Recorder
+**Where to look:** `screen_recorder/`, `tests/verify_capture_recovery.py`, `tests/verify_save_safety.py`
+**What it demonstrates:** FFmpeg lifecycle, recovery, output safety
+
+#### Windows diagnostics
+
+**Project:** BSOD Investigator
+**Where to look:** `bsod_investigator.py`, `docs/`, `--self-test`
+**What it demonstrates:** crash-evidence processing and reproducible self-check
+
+#### Local speech-to-text
+
+**Project:** ZeTer VoiceFlow
+**Where to look:** `voiceflow.py`, `docs/`
+**What it demonstrates:** faster-whisper, CPU/CUDA, Windows input
+
+#### Long AI/multimedia workflow
+
+**Project:** ZeTer Video Translator
+**Where to look:** `videotranslator/`, `tests/`, `tools/`, `AGENTS.md`
+**What it demonstrates:** checkpoints, recovery, staged processing
+
+#### Hybrid desktop/web
+
+**Project:** ZeTer OS
+**Where to look:** `app/`, `tools/check_project.py`
+**What it demonstrates:** Python/native bridge + modular JavaScript frontend
+
+#### Windows media converter / standalone EXE
+
+**Project:** [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter)
+**Where to look:** [audio pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/audio/folder_workflow.py) · [video pipeline](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/videovaudio/video/folder_workflow.py) · [regressions](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/tools/test_audio_regressions.py) · [EXE CI](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/.github/workflows/build-windows.yml) · [v3.3.5 release](https://github.com/zeter1/ZeTer-Media-Converter/releases/tag/v3.3.5)
+**What it demonstrates:** subprocess lifecycle, previous-MP3 recovery, output validation, diagnostics, packaged-EXE headless smoke; full GUI NOT VERIFIED
+
+#### Downloader/media pipeline
+
+**Project:** ZeTer Video Downloader
+**Where to look:** `src/`, `tests/`, `problem_log_validator.py`
+**What it demonstrates:** format strategy, validation, and diagnostics
+
 
 ## 15-minute review
 

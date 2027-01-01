@@ -1,8 +1,19 @@
 **Русский · [English](CONTRIBUTING_EN.md)**
 
-[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [История](CHANGELOG.md)
+[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/docs/contributing-ru-dark.svg">
+  <img src="assets/docs/contributing-ru-light.svg" alt="Участие в развитии" width="640">
+</picture>
 
 # Участие в развитии проектов ZeTer
+
+**Содержание:** [Выберите способ участия](#выберите-способ-участия) · [Перед кодом](#перед-кодом) · [Изменение и проверка](#изменение-и-проверка)
+
+
+Выберите подходящий способ участия ниже. Для воспроизводимых ошибок используйте [справочник диагностики](docs/DIAGNOSTICS.md); для изучения исходников - [атлас архитектуры](docs/ARCHITECTURE_ATLAS.md).
+
 
 ## Выберите способ участия
 

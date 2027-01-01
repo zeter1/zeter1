@@ -16,7 +16,15 @@ Application source, prerequisites, release status, testing and licenses remain o
 
 ## Documentation navigation
 
-The profile links to four primary entrypoints: the application catalog and guides, technical portfolio, support center and canonical changelog. Existing filenames are retained. The user center covers task selection and setup; the technical portfolio links to PROJECTS, EVIDENCE and ENGINEERING; support links to SECURITY and CONTRIBUTING. Each application retains ownership of detailed instructions and its own changelog. The generated STATUS pages are the live dated source for release and CI state. Refreshing metrics must not silently rewrite curated engineering claims or historical evidence.
+The profile links to three primary entrypoints: the project catalog and guides, technical portfolio and support center. The canonical changelog remains a repository file, not a profile navigation item. Existing filenames are retained. The user center covers task selection and setup; the technical portfolio links to PROJECTS, EVIDENCE and ENGINEERING; support links to SECURITY and CONTRIBUTING. Each application retains ownership of detailed instructions and its own changelog. The generated STATUS pages are the live dated source for release and CI state. Refreshing metrics must not silently rewrite curated engineering claims or historical evidence.
+
+## Documentation atlas and refresh
+
+- `data/docs-review.json` holds curated bilingual compatibility, privacy, diagnostics and architecture references pinned to the reviewed SHA for each curated project.
+- `docs/ARCHITECTURE_ATLAS*.md`, `docs/TECHNOLOGY*.md`, `docs/COMPATIBILITY*.md`, `docs/DIAGNOSTICS*.md`, and `docs/ROADMAP*.md` are linked from the existing three routes, not from new profile links.
+- The generator appends a documentation freshness section to STATUS in both languages on every refresh. A changed HEAD triggers a re-review flag, and missing API observations remain unknown. New projects are flagged rather than assigned invented technical content. A match is not a runtime test or a guarantee of complete documentation.
+- When updating claims, inspect the actual source and README, update the reviewed SHA and both language pages together, and run the existing generator and validator. Preserve the historical evidence. Screenshots are pinned to public source revisions, not a claim about a different release.
+- The static SVG banners use 640×128 view boxes and light/dark variants. Mermaid diagrams describe simplified logical responsibilities, not complete call graphs.
 
 ## Verification
 

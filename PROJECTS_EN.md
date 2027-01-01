@@ -1,8 +1,49 @@
 **[Русский](PROJECTS.md) · English**
 
-[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md) · [History](CHANGELOG.md)
+[Profile](README_EN.md) · [Applications and guides](USER_GUIDE_EN.md) · [Technical portfolio](REVIEW_GUIDE_EN.md) · [Support](SUPPORT_EN.md) · [Security](SECURITY_EN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/docs/ecosystem-en-dark.svg">
+  <img src="assets/docs/ecosystem-en-light.svg" alt="Ecosystem map" width="640">
+</picture>
 
 # ZeTer ecosystem map
+
+**On this page:** [Visual map](#visual-map) · [Graphics & media](#graphics--media) · [AI & speech](#ai--speech) · [Productivity](#productivity) · [System tools](#system-tools) · [3D & simulation](#3d--simulation) · [Example workflows](#example-workflows)
+
+
+## Visual map
+
+```mermaid
+flowchart TD
+  Z["ZeTer"]
+  Z --> media["Graphics and media (5)"]
+  media --> media0["ZeTer Photo Editor"]
+  media --> media1["Zeter Video Editor"]
+  media --> media2["ZeTer Screen Recorder"]
+  media --> media3["ZeTer Video Downloader"]
+  media --> media4["ZeTer Media Converter"]
+  Z --> speech["AI and speech (3)"]
+  speech --> speech0["ZeTer Video Translator"]
+  speech --> speech1["ZeTer VoiceFlow"]
+  speech --> speech2["ZeTer Voice"]
+  Z --> workspace["Productivity (3)"]
+  workspace --> workspace0["ZeTer OS"]
+  workspace --> workspace1["BizPilot"]
+  workspace --> workspace2["Vacancy Parser Pro"]
+  Z --> systems["System tools (2)"]
+  systems --> systems0["BSOD Investigator"]
+  systems --> systems1["Windows PC Locker"]
+  Z --> games["3D games (3)"]
+  games --> games0["CYBER RACE"]
+  games --> games1["ZAP ZONE"]
+  games --> games2["Forest Hunter"]
+```
+
+Grouping by purpose, not automatic integration.
+
+[Architecture atlas for all projects](docs/ARCHITECTURE_ATLAS_EN.md) · [Technology map](docs/TECHNOLOGY_EN.md) · [Roadmap](docs/ROADMAP_EN.md)
+
 
 Products are grouped by purpose. Shared technologies do not imply shared storage or automatic integration.
 

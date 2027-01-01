@@ -1,8 +1,49 @@
 **Русский · [English](PROJECTS_EN.md)**
 
-[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [История](CHANGELOG.md)
+[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/docs/ecosystem-ru-dark.svg">
+  <img src="assets/docs/ecosystem-ru-light.svg" alt="Карта экосистемы" width="640">
+</picture>
 
 # Карта экосистемы ZeTer
+
+**Содержание:** [Визуальная карта](#визуальная-карта) · [Графика и видео](#графика-и-видео) · [AI и речь](#ai-и-речь) · [Рабочие приложения](#рабочие-приложения) · [Системные инструменты](#системные-инструменты) · [3D и симуляции](#3d-и-симуляции) · [Сценарии совместного использования](#сценарии-совместного-использования)
+
+
+## Визуальная карта
+
+```mermaid
+flowchart TD
+  Z["ZeTer"]
+  Z --> media["Графика и видео (5)"]
+  media --> media0["ZeTer Photo Editor"]
+  media --> media1["Zeter Video Editor"]
+  media --> media2["ZeTer Screen Recorder"]
+  media --> media3["ZeTer Video Downloader"]
+  media --> media4["ZeTer Media Converter"]
+  Z --> speech["ИИ и речь (3)"]
+  speech --> speech0["ZeTer Video Translator"]
+  speech --> speech1["ZeTer VoiceFlow"]
+  speech --> speech2["ZeTer Voice"]
+  Z --> workspace["Рабочие приложения (3)"]
+  workspace --> workspace0["ZeTer OS"]
+  workspace --> workspace1["BizPilot"]
+  workspace --> workspace2["Vacancy Parser Pro"]
+  Z --> systems["Системные инструменты (2)"]
+  systems --> systems0["BSOD Investigator"]
+  systems --> systems1["Windows PC Locker"]
+  Z --> games["3D-игры (3)"]
+  games --> games0["CYBER RACE"]
+  games --> games1["ZAP ZONE"]
+  games --> games2["Forest Hunter"]
+```
+
+Группировка по назначению, не схема автоматической интеграции.
+
+[Атлас архитектуры всех проектов](docs/ARCHITECTURE_ATLAS.md) · [Карта технологий](docs/TECHNOLOGY.md) · [Дорожная карта](docs/ROADMAP.md)
+
 
 Продукты сгруппированы по задачам. Общие технологии не означают общего хранилища или автоматической интеграции.
 

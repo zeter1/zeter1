@@ -418,10 +418,9 @@ Automatic GitHub API snapshot for public projects. Personal commits are counted 
 
 ## Documentation & contact
 
-- [Applications and user guides](USER_GUIDE_EN.md) - selection, launch, downloads and updates.
+- [Project catalog and user guides](USER_GUIDE_EN.md) - selection, launch, downloads and updates.
 - [Technical portfolio](REVIEW_GUIDE_EN.md) - architecture, engineering cases and project map.
 - [Support center](SUPPORT_EN.md) - diagnostics, security and contributing.
-- [Portfolio changelog](CHANGELOG.md)
 
 Check release status, requirements and checksums. Do not disable Windows protections to run an unverified build.
 

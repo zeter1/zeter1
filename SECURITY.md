@@ -1,8 +1,117 @@
 **Русский · [English](SECURITY_EN.md)**
 
-[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md) · [История](CHANGELOG.md)
+[Профиль](README.md) · [Каталог и руководства](USER_GUIDE.md) · [Техническое портфолио](REVIEW_GUIDE.md) · [Поддержка](SUPPORT.md) · [Безопасность](SECURITY.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/docs/security-ru-dark.svg">
+  <img src="assets/docs/security-ru-light.svg" alt="Безопасность" width="640">
+</picture>
 
 # Безопасность и конфиденциальность ZeTer
+
+**Содержание:** [Паспорта конфиденциальности по проектам](#паспорта-конфиденциальности-по-проектам) · [Практическая безопасность](#практическая-безопасность) · [Где обрабатываются данные](#где-обрабатываются-данные) · [Сообщение без публичного раскрытия](#сообщение-без-публичного-раскрытия) · [Что происходит дальше](#что-происходит-дальше) · [AI-модели и сторонние компоненты](#ai-модели-и-сторонние-компоненты)
+
+
+## Паспорта конфиденциальности по проектам
+
+Сводка по документации, не независимый аудит. Для удаления данных сначала создайте резервную копию, закройте приложение и следуйте документации версии. Не удаляйте общие системные каталоги.
+
+### ZeTer Photo Editor
+
+Изображения и проекты; обычная обработка в браузере. Сохраняйте проект в файл; перед очисткой браузера экспортируйте данные.
+
+[README](https://github.com/zeter1/ZeTer-Photo-Editor#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-photo-editor)
+
+### Zeter Video Editor
+
+Локальные медиа и проекты .vcut; берегите исходники и рабочие данные. Точные места хранения зависят от сборки.
+
+[README](https://github.com/zeter1/zeter-video-editor#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-video-editor)
+
+### ZeTer Screen Recorder
+
+Локальные записи и диагностика; логи могут содержать пути, названия устройств и команды FFmpeg. Храните резервные копии записей.
+
+[README](https://github.com/zeter1/zeter-screen-recorder#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-screen-recorder)
+
+### ZeTer Video Translator
+
+Видео, текст, контрольные точки и TTS-cache. Распознавание локальное; экспортированный текст передаёт внешнему ИИ пользователь. Не загружайте конфиденциальный текст без разрешения.
+
+[README](https://github.com/zeter1/ZeTer-Video-Translator#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-video-translator)
+
+### ZeTer OS
+
+Браузерное IndexedDB и локальный файл Windows имеют разные хранилища. Экспортируйте резервную копию; очистка браузера может удалить данные.
+
+[README](https://github.com/zeter1/ZeTer-OS#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-os)
+
+### CYBER RACE
+
+Настройки, чемпионат и контрольные точки в localStorage; сохраните данные до очистки сайта. Локальная библиотека и CDN fallback описаны в архитектуре.
+
+[README](https://github.com/zeter1/CYBER-RACE#readme) · [Диагностика](docs/DIAGNOSTICS.md#cyber-race)
+
+### ZeTer VoiceFlow
+
+Локальная диктовка и история; модели могут требовать загрузки. Проверяйте целевое окно и удаляйте личную речь из диагностики.
+
+[README](https://github.com/zeter1/ZeTer-VoiceFlow#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-voiceflow)
+
+### BSOD Investigator
+
+Dump и системные события могут содержать чувствительную информацию. Рабочие данные в `%LOCALAPPDATA%/BSODInvestigator`; не публикуйте dump.
+
+[README](https://github.com/zeter1/BSOD-Investigator#readme) · [Диагностика](docs/DIAGNOSTICS.md#bsod-investigator)
+
+### BizPilot
+
+Клиенты, финансы и задачи в localStorage; серверной синхронизации нет. Экспортируйте ZIP через «Ваши данные»; не публикуйте реальные финансовые данные.
+
+[README](https://github.com/zeter1/BizPilot#readme) · [Диагностика](docs/DIAGNOSTICS.md#bizpilot)
+
+### ZAP ZONE
+
+Игровые настройки и состояние браузера; проверьте сохранения перед очисткой. Загрузка CDN требует сети.
+
+[README](https://github.com/zeter1/ZAP-ZONE#readme) · [Диагностика](docs/DIAGNOSTICS.md#zap-zone)
+
+### Forest Hunter
+
+Игровые настройки и сохранения браузера; не очищайте данные до проверки возможности восстановления. Диагностика производительности описана в репозитории.
+
+[README](https://github.com/zeter1/ForestHunter#readme) · [Диагностика](docs/DIAGNOSTICS.md#forest-hunter)
+
+### ZeTer Voice
+
+Текст, настройки, незавершённые задачи и резервные копии MP3. Удаляйте личный текст из логов; храните резервные копии.
+
+[README](https://github.com/zeter1/ZeTer-Voice#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-voice)
+
+### ZeTer Video Downloader
+
+URL, история и медиа; не публикуйте cookies, приватные URL, логи без проверки. Скачивайте разрешённый контент.
+
+[README](https://github.com/zeter1/ZeTer-Video-Downloader#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-video-downloader)
+
+### ZeTer Media Converter
+
+Локальные медиа, операции и диагностические пути; проверяйте логи перед передачей. Не удаляйте исходники до проверки результата.
+
+[README](https://github.com/zeter1/ZeTer-Media-Converter#readme) · [Диагностика](docs/DIAGNOSTICS.md#zeter-media-converter)
+
+### Windows PC Locker
+
+Настройки питания и диагностические данные. Блокировка не заменяет пароль/PIN; не публикуйте личные данные.
+
+[README](https://github.com/zeter1/Windows-PC-Locker#readme) · [Диагностика](docs/DIAGNOSTICS.md#windows-pc-locker)
+
+### Vacancy Parser Pro
+
+Запросы к внешним источникам, результаты и экспорт. Не публикуйте токены, cookie или личные данные из вакансий.
+
+[README](https://github.com/zeter1/Vacancy-Parser-Pro#readme) · [Диагностика](docs/DIAGNOSTICS.md#vacancy-parser-pro)
+
 
 ## Практическая безопасность
 
@@ -47,3 +156,7 @@
 Автор проекта может уточнить условия воспроизведения, оценить применимость и подготовить исправление с тестом. **Фиксированного срока ответа, программы вознаграждений и SLA нет**. До согласования публикации не раскрывайте детали, позволяющие использовать уязвимость против других пользователей.
 
 Для обычных ошибок, пожеланий и вопросов установки используйте [инструкцию поддержки](SUPPORT.md). Для безопасного участия в разработке - [руководство по вкладу](CONTRIBUTING.md).
+
+## AI-модели и сторонние компоненты
+
+Проверяйте источник загрузки, лицензию модели, версию зависимости и опубликованные контрольные суммы. Локальное выполнение не гарантирует, что загрузка моделей или дополнительные сетевые функции отключены. Не передавайте секреты внешним сервисам; условия использования проверяйте отдельно.

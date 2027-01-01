@@ -14,7 +14,8 @@ for path in root.glob('assets/**/*.svg'):
 generated_pages = ['README.md', 'README_EN.md', 'docs/STATUS.md', 'docs/STATUS_EN.md',
                    'docs/DASHBOARD.md', 'docs/DASHBOARD_EN.md']
 documentation_stems = ['USER_GUIDE', 'PROJECTS', 'REVIEW_GUIDE', 'docs/EVIDENCE',
-                       'SUPPORT', 'SECURITY', 'CONTRIBUTING']
+                       'SUPPORT', 'SECURITY', 'CONTRIBUTING', 'docs/COMPATIBILITY', 'docs/ARCHITECTURE_ATLAS',
+                       'docs/DIAGNOSTICS', 'docs/TECHNOLOGY', 'docs/ROADMAP']
 documentation_pages = [stem + suffix + '.md' for stem in documentation_stems for suffix in ('', '_EN')]
 # Static guides must not silently lose curated projects or their language counterparts.
 for suffix in ('', '_EN'):
@@ -31,7 +32,50 @@ for suffix in ('', '_EN'):
     footer = readme.split(heading, 1)[1].split('**Contacts & social profiles**' if suffix else '**Контакты и социальные сети**', 1)[0]
     assert re.findall(r'^- \[[^\]]+\]\(([^)]+)\)', footer, re.M) == [
         'USER_GUIDE' + suffix + '.md', 'REVIEW_GUIDE' + suffix + '.md',
-        'SUPPORT' + suffix + '.md', 'CHANGELOG.md'], (suffix, 'documentation navigation')
+        'SUPPORT' + suffix + '.md'], (suffix, 'documentation navigation')
+
+review = json.loads((root / 'data/docs-review.json').read_text(encoding='utf-8'))
+assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', review['reviewedOn'])
+reviewed = {p['repo']: p for p in review['projects']}
+assert len(reviewed) == len(review['projects'])
+assert set(reviewed) == curated, 'review coverage differs from curated project catalog'
+for suffix, lang in (('', 'ru'), ('_EN', 'en')):
+    for stem in ('docs/COMPATIBILITY', 'docs/ARCHITECTURE_ATLAS', 'docs/DIAGNOSTICS', 'docs/ROADMAP'):
+        content = (root / (stem + suffix + '.md')).read_text(encoding='utf-8')
+        for project in reviewed.values():
+            assert project['name'] in content and 'https://github.com/zeter1/' + project['repo'] in content, (stem, lang, project['repo'])
+    status_page = (root / ('docs/STATUS' + suffix + '.md')).read_text(encoding='utf-8')
+    for project in reviewed.values():
+        assert re.fullmatch(r'[a-f0-9]{40}', project['reviewedSha']), project['repo']
+        assert project['reviewedSha'] in status_page, project['repo']
+        for field in ('diagram', 'requirements', 'privacy', 'diagnostics'):
+            assert project[field][lang], (project['repo'], field, lang)
+    cards = json.loads((root / 'data/cards.json').read_text(encoding='utf-8'))
+    for project in reviewed.values():
+        head = cards['projects'].get(project['repo'], {}).get('sha')
+        valid = isinstance(head, str) and re.fullmatch(r'[a-f0-9]{40}', head, re.I)
+        if not valid:
+            label = 'Нет свежих данных' if lang == 'ru' else 'No current data'
+        elif head == project['reviewedSha']:
+            label = 'Ревизия совпадает' if lang == 'ru' else 'Revision matches'
+        else:
+            label = 'Нужна повторная проверка' if lang == 'ru' else 'Review needed'
+        prefix = '- **[' + project['name'] + '](https://github.com/zeter1/' + project['repo'] + ')**: ' + label
+        assert prefix in status_page, (lang, project['repo'], label)
+    for name in set(cards['projects']) - set(reviewed):
+        label = 'Новый проект - требуется содержательная документация' if lang == 'ru' else 'New project - curated documentation needed'
+        assert '- **[' + name + '](https://github.com/zeter1/' + name + ')**: ' + label in status_page
+    atlas = (root / ('docs/ARCHITECTURE_ATLAS' + suffix + '.md')).read_text(encoding='utf-8')
+    assert atlas.count('```mermaid') == len(reviewed), 'architecture diagram coverage'
+    for stem, banner in [('USER_GUIDE', 'guide'), ('PROJECTS', 'ecosystem'),
+                         ('REVIEW_GUIDE', 'portfolio'), ('docs/EVIDENCE', 'evidence'),
+                         ('SUPPORT', 'support'), ('SECURITY', 'security'), ('CONTRIBUTING', 'contributing'),
+                         ('docs/COMPATIBILITY', 'compatibility'), ('docs/ARCHITECTURE_ATLAS', 'architecture'),
+                         ('docs/DIAGNOSTICS', 'diagnostics'), ('docs/TECHNOLOGY', 'technology'), ('docs/ROADMAP', 'roadmap')]:
+        page = (root / (stem + suffix + '.md')).read_text(encoding='utf-8')
+        for theme in ('light', 'dark'):
+            asset = f'assets/docs/{banner}-{lang}-{theme}.svg'
+            assert asset in page and (root / asset).is_file(), (stem, lang, theme)
 
 for f in generated_pages + documentation_pages:
     page = root / f
