@@ -31,7 +31,9 @@ My goal is to create functional, reliable, and user-friendly software that solve
 
 #### <a href="https://github.com/zeter1/ZeTer-Photo-Editor">ZeTer Photo Editor</a>
 
-Layered image editor with masks and color management.
+A feature-rich browser-based image editor for photo editing, retouching, design and layered documents. It supports layers, masks, color correction, filters, effects, text and vector tools, PSD/PSB workflows and its own editable project format.
+
+AI-assisted background and object removal, undo/redo history and recovery of unsaved documents complement the editing tools. Images are processed in the browser without requiring uploads to an external server for normal editing.
 
 <a href="https://dkoles.com/servisi/PhotoEditor/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Photo-Editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -49,7 +51,9 @@ Layered image editor with masks and color management.
 
 #### <a href="https://github.com/zeter1/zeter-video-editor">Zeter Video Editor</a>
 
-Multitrack video editor for Windows; see the repository for development status and features.
+A multitrack video editor for Windows designed for YouTube, TikTok, Shorts, Reels and other content platforms.
+
+The project combines conventional editing, audio tracks, transitions, text and color correction with local AI for automatic subtitles, silence removal and highlight detection. Hardware acceleration is part of the design. The project is undergoing post-MVP stabilization; a stable public release has not yet been confirmed.
 
 <a href="https://github.com/zeter1/zeter-video-editor/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-video-editor/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -69,7 +73,9 @@ Multitrack video editor for Windows; see the repository for development status a
 
 #### <a href="https://github.com/zeter1/zeter-screen-recorder">ZeTer Screen Recorder</a>
 
-Screen and audio recording, screenshots and capture recovery.
+A versatile screen recording and screenshot application for tutorials, learning materials and software demonstrations.
+
+Record selected regions or monitors, microphone and system audio, with NVIDIA hardware acceleration, hotkeys, cursor highlighting and on-screen annotations. Built-in tools let users trim recordings, create GIF animations and manage saved media without separate editing software.
 
 <a href="https://github.com/zeter1/zeter-screen-recorder/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/zeter-screen-recorder/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -103,7 +109,9 @@ Screen and audio recording, screenshots and capture recovery.
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Downloader">ZeTer Video Downloader</a>
 
-Queued video and audio downloads and processing.
+An application for downloading and automatically processing video from YouTube, Vimeo and Dailymotion. Queue multiple videos, save MP4 files at up to Full HD and automatically extract MP3 audio.
+
+Features include parallel downloads, video list import, available subtitles, audio merging, duplicate detection, retrying failed downloads and detailed diagnostics. Download availability depends on the source and network.
 
 <a href="https://github.com/zeter1/ZeTer-Video-Downloader/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Downloader/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -125,7 +133,9 @@ Queued video and audio downloads and processing.
 
 #### <a href="https://github.com/zeter1/ZeTer-Media-Converter">ZeTer Media Converter</a>
 
-Media conversion, merging and output verification.
+A batch media conversion and merging application. Convert videos to MP3, assemble long audio courses, and combine multiple videos into MP4 files with configurable video and audio quality.
+
+It supports automatic discovery of files in folders, processing queues, splitting long recordings into parts of up to ten hours, output verification and protection of previously saved results. Particularly useful for educational courses, lectures, webinars and large video collections.
 
 <a href="https://github.com/zeter1/ZeTer-Media-Converter/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Media-Converter/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -147,7 +157,9 @@ Media conversion, merging and output verification.
 
 #### <a href="https://github.com/zeter1/ZeTer-Video-Translator">ZeTer Video Translator</a>
 
-Speech recognition, translation, video dubbing and subtitles with Pause Sync.
+An AI-assisted application for translating foreign-language video, producing dubbed audio and creating subtitles.
+
+It performs local speech recognition with Whisper or TinyASR, prepares tasks for manual translation in ChatGPT, Codex or Qwen, and imports and validates the returned translations. It supports Russian dubbing, subtitles in a selected language, multiple-video processing and Pause Sync alignment with the video. Designed for courses, lectures, interviews and technical demonstrations.
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Video-Translator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -175,7 +187,9 @@ Speech recognition, translation, video dubbing and subtitles with Pause Sync.
 
 #### <a href="https://github.com/zeter1/ZeTer-VoiceFlow">ZeTer VoiceFlow</a>
 
-Local dictation and text insertion into the active Windows field.
+An intelligent voice input and text processing system for Windows that lets users replace typing with natural speech.
+
+It supports local Whisper and GigaAM speech recognition, multiple text styles, voice commands, custom dictionaries, templates and text insertion into the active application. A built-in editor and optional local AI help prepare documents, messages, articles, coding tasks and prompts for AI agents.
 
 <a href="https://github.com/zeter1/ZeTer-VoiceFlow/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-VoiceFlow/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -209,7 +223,9 @@ Local dictation and text insertion into the active Windows field.
 
 #### <a href="https://github.com/zeter1/ZeTer-Voice">ZeTer Voice</a>
 
-Text-to-speech and MP3 export on Windows.
+A text-to-speech application for listening to written material and creating MP3 audio files.
+
+It supports Windows system voices, local Silero neural voices and online Microsoft Edge TTS. Work with multiple texts in tabs, open text documents and capture selected text from other applications using hotkeys. Useful for listening to or narrating articles, books, notes, scripts and educational material.
 
 <a href="https://github.com/zeter1/ZeTer-Voice/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Voice/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -243,7 +259,9 @@ Text-to-speech and MP3 export on Windows.
 
 #### <a href="https://github.com/zeter1/ZeTer-OS">ZeTer OS</a>
 
-Local-first workspace with windows, tasks and files.
+A digital workspace with an operating-system-style interface, bringing everyday productivity and information management tools together.
+
+It includes desktops, windows, an application menu, file management, notes, tasks, a calendar and backup tools. It supports local data storage and interface personalization. Available in the browser and as a Windows application, it is not a replacement for the operating system itself.
 
 <a href="https://dkoles.com/zeteros/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-OS/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -265,7 +283,9 @@ Local-first workspace with windows, tasks and files.
 
 #### <a href="https://github.com/zeter1/BizPilot">BizPilot</a>
 
-Local-first CRM, orders, invoices and cash-flow forecasting.
+A browser-based workspace for managing a small business, independent work and customer relationships.
+
+It combines CRM, orders, deals, sales, invoices, income and expenses, service catalogs and financial analytics. Cash-flow forecasting, a calendar, notes, reminders and backups are included. Data is stored locally in the browser without requiring a server. Designed for entrepreneurs, freelancers and independent professionals.
 
 <a href="https://dkoles.com/portfolio/bizpilot/index.html"><img alt="Open in browser" src="https://img.shields.io/badge/Open%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BizPilot/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -283,7 +303,9 @@ Local-first CRM, orders, invoices and cash-flow forecasting.
 
 #### <a href="https://github.com/zeter1/Vacancy-Parser-Pro">Vacancy Parser Pro</a>
 
-Job aggregation, filtering, deduplication and export.
+An application for automated job discovery, aggregation and analysis across multiple online sources.
+
+It provides filters for profession, location, salary, experience, work arrangement and publication date. It removes duplicates, displays source-level statistics, saves search profiles and exports results to Excel. It helps streamline job searches, organize employer listings and review the job market.
 
 <a href="https://github.com/zeter1/Vacancy-Parser-Pro/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Vacancy-Parser-Pro/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -305,7 +327,9 @@ Job aggregation, filtering, deduplication and export.
 
 #### <a href="https://github.com/zeter1/BSOD-Investigator">BSOD Investigator</a>
 
-Windows crash investigation with confidence-rated diagnostic hypotheses.
+An engineering tool for investigating Windows crashes and possible causes of blue screens of death (BSOD).
+
+It analyzes memory dumps via Microsoft CDB/WinDbg, system event logs, driver information and crash history. It combines diagnostic evidence, proposes possible causes and rates confidence in its hypotheses. Intended for system administrators, support specialists and users troubleshooting computers.
 
 <a href="https://github.com/zeter1/BSOD-Investigator/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/BSOD-Investigator/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -325,7 +349,9 @@ Windows crash investigation with confidence-rated diagnostic hypotheses.
 
 #### <a href="https://github.com/zeter1/Windows-PC-Locker">Windows PC Locker</a>
 
-Windows session locking and sleep prevention during background work.
+A Windows utility for locking the computer while long-running background processes continue.
+
+It can prevent automatic sleep during downloads, video processing, computations and other lengthy tasks. It includes a safety timer and power-management controls. It relies on standard Windows security mechanisms without replacing the system lock screen or storing user passwords.
 
 <a href="https://github.com/zeter1/Windows-PC-Locker/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/Windows-PC-Locker/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -347,7 +373,9 @@ Windows session locking and sleep prevention during background work.
 
 #### <a href="https://github.com/zeter1/CYBER-RACE">CYBER RACE</a>
 
-3D racing, car combat, AI opponents and replay.
+A fast-paced browser-based 3D game combining racing, vehicular combat and vehicle progression.
+
+Compete in races and championships against AI opponents using weapons, nitro boosts and pickups. Explore different tracks, a garage, multiple vehicle classes, engine, tire and armor upgrades, contracts and rewards. Keyboard, gamepad and touch controls are supported.
 
 <a href="https://dkoles.com/Games/cyber-race/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/CYBER-RACE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -375,7 +403,9 @@ Windows session locking and sleep prevention during background work.
 
 #### <a href="https://github.com/zeter1/ZAP-ZONE">ZAP ZONE</a>
 
-Browser-based team 3D FPS with AI bots.
+A tactical browser-based 3D first-person shooter featuring 5v5 team battles with adaptive AI allies and opponents.
+
+Gameplay combines zone capture, varied weapons, ballistics, teamwork and tactical decisions. AI characters use cover, suppression and flanking maneuvers and adapt to the player's actions. Single-player matches showcase complex game systems built with modern web technologies.
 
 <a href="https://dkoles.com/Games/ZAP_ZONE/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZAP-ZONE/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
@@ -403,7 +433,9 @@ Browser-based team 3D FPS with AI bots.
 
 #### <a href="https://github.com/zeter1/ForestHunter">Forest Hunter</a>
 
-3D game with contracts, progression and a boss.
+An atmospheric browser-based 3D first-person game blending hunting, survival, forest exploration, tactical combat and character progression.
+
+Explore the world, track enemies, complete contracts, collect trophies, trade with NPCs and acquire weapons and equipment. Features include an economy and reputation system, character upgrades, multiple AI enemy types, interactive buildings, traps and dynamic environmental effects. The ultimate goal is to defeat the Alpha Boar.
 
 <a href="https://dkoles.com/Games/ForestHunter/index.html"><img alt="Play in browser" src="https://img.shields.io/badge/Play%20in%20browser-22863a?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/archive/refs/heads/main.zip"><img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-22863a?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ForestHunter/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
 
