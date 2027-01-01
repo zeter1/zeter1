@@ -178,13 +178,13 @@
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Технический обзор</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png" alt="ZeTer Video Translator - скриншот 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/home.png" alt="ZeTer Video Translator - скриншот 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/editor.png" alt="ZeTer Video Translator - скриншот 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/editor.png" alt="ZeTer Video Translator - скриншот 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/light.png" alt="ZeTer Video Translator - скриншот 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/light.png" alt="ZeTer Video Translator - скриншот 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/voices.png" alt="ZeTer Video Translator - скриншот 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/voices.png" alt="ZeTer Video Translator - скриншот 4" width="100%"></a>
 
 ---
 
@@ -208,19 +208,19 @@
 
 <a href="https://github.com/zeter1/ZeTer-VoiceFlow/blob/b6c11cf7971ccd3d04dc8a979c0854513870e766/docs/DELIVERY_PORTS.md">Технический обзор</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow - скриншот 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/01-dictation.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/01-dictation.png" alt="ZeTer VoiceFlow - скриншот 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/02-editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/02-editor.png" alt="ZeTer VoiceFlow - скриншот 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/02-editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/02-editor.png" alt="ZeTer VoiceFlow - скриншот 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/03-models.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/03-models.png" alt="ZeTer VoiceFlow - скриншот 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/03-models.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/03-models.png" alt="ZeTer VoiceFlow - скриншот 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/04-dictionary.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/04-dictionary.png" alt="ZeTer VoiceFlow - скриншот 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/04-dictionary.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/04-dictionary.png" alt="ZeTer VoiceFlow - скриншот 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/05-commands.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/05-commands.png" alt="ZeTer VoiceFlow - скриншот 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/05-commands.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/05-commands.png" alt="ZeTer VoiceFlow - скриншот 5" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/06-compact.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/06-compact.png" alt="ZeTer VoiceFlow - скриншот 6" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/06-compact.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/06-compact.png" alt="ZeTer VoiceFlow - скриншот 6" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/07-settings.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/07-settings.png" alt="ZeTer VoiceFlow - скриншот 7" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/07-settings.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/07-settings.png" alt="ZeTer VoiceFlow - скриншот 7" width="100%"></a>
 
 ---
 

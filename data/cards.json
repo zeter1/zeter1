@@ -355,10 +355,10 @@
       "screenshots": []
     },
     "ZeTer-OS": {
-      "sha": "4001f9a746af09715df9d1aed89cd8f09c1378f3",
+      "sha": "a1e5698316ee7c101e47b95fd191fd024e75afd9",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:21:44Z",
+      "updated": "2027-01-01T13:06:52Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -382,7 +382,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/52989728079"
+        "url": "https://github.com/zeter1/ZeTer-OS/actions/runs/53142704743"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -485,10 +485,10 @@
       ]
     },
     "ZeTer-Video-Translator": {
-      "sha": "2fdd9047ae3e60e020dc1797fa9403da8b03c582",
+      "sha": "ae79f8e14136c76bf82dc4e04735d45689f4243e",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T21:37:04Z",
+      "updated": "2027-01-01T13:07:11Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -513,9 +513,9 @@
         "Batchfile"
       ],
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53042283099"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53142743687"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -534,10 +534,10 @@
       ],
       "version": "2027.01.01.47",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/home.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/editor.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/light.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/2fdd9047ae3e60e020dc1797fa9403da8b03c582/docs/screenshots/voices.png"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/home.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/editor.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/light.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/ae79f8e14136c76bf82dc4e04735d45689f4243e/docs/screenshots/voices.png"
       ]
     },
     "ZeTer-Voice": {
@@ -597,10 +597,10 @@
       ]
     },
     "ZeTer-VoiceFlow": {
-      "sha": "a5499365783744ced2f3302dc235b7c99341e380",
+      "sha": "c363672e82ad1bde73ceea73257782f0abc0f721",
       "branch": "main",
       "main": true,
-      "updated": "2026-12-31T15:09:23Z",
+      "updated": "2027-01-01T13:07:16Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -625,9 +625,9 @@
         "HTML"
       ],
       "ci": {
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/52987870888"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/zeter1/ZeTer-VoiceFlow/actions/runs/53142753302"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -646,13 +646,13 @@
       ],
       "version": null,
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/01-dictation.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/02-editor.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/03-models.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/04-dictionary.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/05-commands.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/06-compact.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/a5499365783744ced2f3302dc235b7c99341e380/docs/Screenshots/07-settings.png"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/01-dictation.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/02-editor.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/03-models.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/04-dictionary.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/05-commands.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/06-compact.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-VoiceFlow/c363672e82ad1bde73ceea73257782f0abc0f721/docs/Screenshots/07-settings.png"
       ]
     },
     "zeter-screen-recorder": {
