@@ -124,7 +124,7 @@
 
 **Технологии:** Python · yt-dlp · FFmpeg
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - скриншот 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/d1c9233b7eed0e19c90bcaa35b2899324ad46f73/docs/screenshots/download-queue.jpg"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/d1c9233b7eed0e19c90bcaa35b2899324ad46f73/docs/screenshots/download-queue.jpg" alt="ZeTer Video Downloader - скриншот 1" width="100%"></a>
 
 ---
 
@@ -166,9 +166,17 @@
 
 <a href="https://github.com/zeter1/ZeTer-Audio-Sync/blob/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/docs/PROJECT.md">Технический обзор</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png" alt="ZeTer Audio Sync - скриншот 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png" alt="ZeTer Audio Sync - скриншот 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png" alt="ZeTer Audio Sync - скриншот 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png" alt="ZeTer Audio Sync - скриншот 2" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/03-sound-guide.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/03-sound-guide.png" alt="ZeTer Audio Sync - скриншот 3" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/04-videos-saved.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/04-videos-saved.png" alt="ZeTer Audio Sync - скриншот 4" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/05-organize-folder.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/05-organize-folder.png" alt="ZeTer Audio Sync - скриншот 5" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/06-matched-files.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/06-matched-files.png" alt="ZeTer Audio Sync - скриншот 6" width="100%"></a>
 
 ---
 
@@ -192,13 +200,13 @@
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Технический обзор</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/home.png" alt="ZeTer Video Translator - скриншот 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/home.png" alt="ZeTer Video Translator - скриншот 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/editor.png" alt="ZeTer Video Translator - скриншот 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/editor.png" alt="ZeTer Video Translator - скриншот 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/light.png" alt="ZeTer Video Translator - скриншот 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/light.png" alt="ZeTer Video Translator - скриншот 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/voices.png" alt="ZeTer Video Translator - скриншот 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/voices.png" alt="ZeTer Video Translator - скриншот 4" width="100%"></a>
 
 ---
 
@@ -444,21 +452,21 @@
 
 **Технологии:** JavaScript · Three.js · WebGL
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter - скриншот 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/camp-bizon.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/camp-bizon.jpg" alt="Forest Hunter - скриншот 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/coast-akm.jpg" alt="Forest Hunter - скриншот 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/coast-akm.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/coast-akm.jpg" alt="Forest Hunter - скриншот 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter - скриншот 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/lookout-crossbow.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/lookout-crossbow.jpg" alt="Forest Hunter - скриншот 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter - скриншот 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/alpha-grom.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/alpha-grom.jpg" alt="Forest Hunter - скриншот 4" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter - скриншот 5" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/forest-arsenal.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/forest-arsenal.jpg" alt="Forest Hunter - скриншот 5" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter - скриншот 6" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/taiga-shop.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/taiga-shop.jpg" alt="Forest Hunter - скриншот 6" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/menu-forest.jpg" alt="Forest Hunter - скриншот 7" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/menu-forest.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/menu-forest.jpg" alt="Forest Hunter - скриншот 7" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter - скриншот 8" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/01-main-menu.jpg"><img src="https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/01-main-menu.jpg" alt="Forest Hunter - скриншот 8" width="100%"></a>
 
 ---
 

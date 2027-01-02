@@ -127,10 +127,10 @@
       ]
     },
     "ForestHunter": {
-      "sha": "7cd63477e340364476fdd56623fdae8c6f3623cd",
+      "sha": "6adbef662541a93460f1c142f4f991d51e759768",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T13:12:13Z",
+      "updated": "2027-01-02T09:23:02Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -149,33 +149,33 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ForestHunter/actions/runs/53143311496"
+        "url": "https://github.com/zeter1/ForestHunter/actions/runs/53277954875"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
+        {
+          "title": "2027-01-02T10:28:10+03:00 — 2027.01.02-improved / R138 (старт в магазине и погоня за охотником)",
+          "date": null,
+          "version": "2027.01.02-improved",
+          "excerpt": "Изменение и польза: охота начинается в «Лесном арсенале» лицом к прилавку. У двери уже стоит один боец с АКМ. Альфу нужно искать в лесу. Когда он замечает охотника на открытой линии обзора до 80 м или получает от него ур…"
+        },
         {
           "title": "2026-12-30T20:32:00+03:00 — 2026.12.30-improved / R137 (тайники егерей и воздушные грузы)",
           "date": null,
           "version": "2026.12.30-improved",
           "excerpt": "На острове появились 15 видов тайников с пятью уровнями редкости. В начале охоты размещаются семь тайников, всего на карте может быть до 15. Подойдите на 2,5 м, посмотрите на тайник и нажмите E. Если клавиша занята, испо…"
-        },
-        {
-          "title": "2026-12-30T15:10:16+03:00 — 2026.12.30-improved / R136 (подсказка Opera и стрельба из «Бизона»)",
-          "date": null,
-          "version": "2026.12.30-improved",
-          "excerpt": "В Opera перед выходом на охоту и в «Управлении» доступна памятка о жестах мышью. Ссылку на раздел настроек можно скопировать. Подсказка содержит снимок с выключенным переключателем и ссылку на справку."
         }
       ],
-      "version": "2026.12.30-improved",
+      "version": "2027.01.02-improved",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/camp-bizon.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/coast-akm.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/lookout-crossbow.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/alpha-grom.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/forest-arsenal.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/taiga-shop.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/menu-forest.jpg",
-        "https://raw.githubusercontent.com/zeter1/ForestHunter/7cd63477e340364476fdd56623fdae8c6f3623cd/docs/screenshots/01-main-menu.jpg"
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/camp-bizon.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/coast-akm.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/lookout-crossbow.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/alpha-grom.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/forest-arsenal.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/taiga-shop.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/menu-forest.jpg",
+        "https://raw.githubusercontent.com/zeter1/ForestHunter/6adbef662541a93460f1c142f4f991d51e759768/docs/screenshots/01-main-menu.jpg"
       ]
     },
     "Vacancy-Parser-Pro": {
@@ -307,30 +307,47 @@
       ]
     },
     "ZeTer-Audio-Sync": {
-      "sha": "ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4",
+      "sha": "82240456c52e2689bfe81ed239cc6b90c1e4dcd8",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-02T09:03:51Z",
+      "updated": "2027-01-02T10:50:04Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
-      "latest": null,
-      "stable": null,
-      "downloads": 0,
+      "latest": {
+        "tag": "v1.0.0",
+        "prerelease": false,
+        "binary": true
+      },
+      "stable": {
+        "tag": "v1.0.0",
+        "prerelease": false,
+        "binary": true
+      },
+      "downloads": 6,
       "stars": 0,
       "issues": 0,
       "license": null,
       "languages": [
         "Python",
+        "Shell",
         "Batchfile"
       ],
-      "ci": null,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Audio-Sync/actions/runs/53286946435"
+      },
       "changelog": "CHANGELOG.md",
       "entries": [],
       "version": null,
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/03-sound-guide.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/04-videos-saved.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/05-organize-folder.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/82240456c52e2689bfe81ed239cc6b90c1e4dcd8/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/06-matched-files.png"
       ]
     },
     "ZeTer-Media-Converter": {
@@ -430,10 +447,10 @@
       "screenshots": []
     },
     "ZeTer-Photo-Editor": {
-      "sha": "f87b2dc5f56aac3293e8036c6e29a87d4f2e05ea",
+      "sha": "67593af1d98c2baedf295c4ba91936aa02f82b53",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T13:11:46Z",
+      "updated": "2027-01-02T10:47:39Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
@@ -453,45 +470,45 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/53143259338"
+        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/53297203094"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
         {
-          "title": "1.60.0 — текущая версия: изолированная RGB16-группа как база обтравки (2026-12-09)",
-          "date": "2026-12-09",
-          "version": "1.60.0",
-          "excerpt": "Единственный журнал проекта. Старые сведения описывают свою версию. Правила будущих записей · Первоначальный текст."
+          "title": "1.61.0 — текущая версия: обтравочные изолированные группы RGB16 (2027-01-02)",
+          "date": "2027-01-02",
+          "version": "1.61.0",
+          "excerpt": "Изменение и польза: Изолированная группа теперь может обтравливаться растровым слоем или другой изолированной группой того же родителя с сохранением нативной точности."
         },
         {
-          "title": "1.59.0 — предыдущая версия: нативная обтравка растров RGB16 (2026-12-09)",
+          "title": "1.60.0 — предыдущая версия: изолированная RGB16-группа как база обтравки (2026-12-09; завершена 2027-01-02)",
           "date": "2026-12-09",
-          "version": "1.59.0",
-          "excerpt": "Исправлено: обтравочные растровые слои в encoded-sRGB16 больше не увеличивают alpha базового слоя и не рисуют за его пределами. Общий typed композитор preview и PSD/PSB; contiguous raster stack одного родителя, 16 поддер…"
+          "version": "1.60.0",
+          "excerpt": "Изменение и польза: Сохранена история ограниченного контракта изолированной группы как базы растровой обтравки."
         }
       ],
-      "version": "1.60.0",
+      "version": "1.61.0",
       "screenshots": []
     },
     "ZeTer-Video-Downloader": {
-      "sha": "7a26ae637eee98c4f8de6847fe31fc287fe4e946",
+      "sha": "d1c9233b7eed0e19c90bcaa35b2899324ad46f73",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T13:11:10Z",
+      "updated": "2027-01-02T09:49:00Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
       "latest": {
-        "tag": "build-3efd49d",
+        "tag": "build-d1c9233",
         "prerelease": false,
         "binary": true
       },
       "stable": {
-        "tag": "build-3efd49d",
+        "tag": "build-d1c9233",
         "prerelease": false,
         "binary": true
       },
-      "downloads": 6,
+      "downloads": 2,
       "stars": 0,
       "issues": 0,
       "license": null,
@@ -502,34 +519,34 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/53143189308"
+        "url": "https://github.com/zeter1/ZeTer-Video-Downloader/actions/runs/53280600752"
       },
       "changelog": "CHANGELOG.md",
       "entries": [],
       "version": null,
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/7a26ae637eee98c4f8de6847fe31fc287fe4e946/docs/screenshots/download-queue.jpg"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Downloader/d1c9233b7eed0e19c90bcaa35b2899324ad46f73/docs/screenshots/download-queue.jpg"
       ]
     },
     "ZeTer-Video-Translator": {
-      "sha": "7f39f95005b22c288091e78916fa2db5b0738cac",
+      "sha": "b6f8c298322daee45705783af14ab31beea9ceb1",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T21:36:06Z",
+      "updated": "2027-01-02T10:26:09Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
       "latest": {
-        "tag": "build-55514da",
+        "tag": "build-b6f8c29",
         "prerelease": false,
         "binary": true
       },
       "stable": {
-        "tag": "build-55514da",
+        "tag": "build-b6f8c29",
         "prerelease": false,
         "binary": true
       },
-      "downloads": 9,
+      "downloads": 8,
       "stars": 0,
       "issues": 0,
       "license": null,
@@ -543,29 +560,29 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53205427322"
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53284473485"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
         {
-          "title": "2027-01-01T23:28:46+03:00 — 2027.01.01.49 · Хранение данных, проверка текста и контроль сборки Windows",
+          "title": "2027-01-02T13:23:38+03:00 — 2027.01.02.52 · Устойчивость запуска WebView2 и диагностика сборки",
           "date": null,
-          "version": "2027.01.01.49",
-          "excerpt": "После замены EXE было трудно определить, где сохранились очередь, голоса и уже переведённые фразы. Пустая вкладка редактора дублировала проверку текста во время перевода. Отдельные окна выглядели иначе, чем основная прог…"
+          "version": "2027.01.02.52",
+          "excerpt": "В сборке GitHub Actions 53280512632 исходный код, автономный EXE, локальные голоса и классический интерфейс прошли проверки. Современный интерфейс не подтвердил готовность. Журналы запуска GUI не были сохранены, поэтому …"
         },
         {
-          "title": "2027-01-01T17:02:17+03:00 — 2027.01.01.48 · Полный список импортируемых ответов и ограничение ожидания Edge TTS",
+          "title": "2027-01-02T12:42:16+03:00 — 2027.01.02.51 · Переход с онлайн-голоса на локальный",
           "date": null,
-          "version": "2027.01.01.48",
-          "excerpt": "При загрузке множества JSON окно подтверждения показывало только первые шесть записей. При нестабильной работе Edge TTS каждая реплика получала собственный долгий лимит восстановления, а журнал мог обещать автоматическую…"
+          "version": "2027.01.02.51",
+          "excerpt": "При нестабильной или медленной озвучке Edge TTS пользователь не мог выбрать другой голос для уже подтверждённого перевода. Даже после добавления автоматического ожидания иногда нужно продолжить работу без интернета."
         }
       ],
-      "version": "2027.01.01.49",
+      "version": "2027.01.02.52",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/home.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/editor.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/light.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/voices.png"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/home.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/editor.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/light.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/b6f8c298322daee45705783af14ab31beea9ceb1/docs/screenshots/voices.png"
       ]
     },
     "ZeTer-Voice": {
