@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "projects": {
     "BSOD-Investigator": {
       "sha": "c95c4a70466271faa7eb3b2c7f133b1327b66ce9",
@@ -424,9 +424,9 @@
         "Shell"
       ],
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/53143259281"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Photo-Editor/actions/runs/53143259338"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -485,24 +485,24 @@
       ]
     },
     "ZeTer-Video-Translator": {
-      "sha": "f4b7e271bc828143efa6ee0e31da8cf0235b5cbb",
+      "sha": "7f39f95005b22c288091e78916fa2db5b0738cac",
       "branch": "main",
       "main": true,
-      "updated": "2027-01-01T13:13:47Z",
+      "updated": "2027-01-01T21:36:06Z",
       "archived": false,
       "hasIssues": true,
       "releaseKnown": true,
       "latest": {
-        "tag": "build-2c3c467",
+        "tag": "build-55514da",
         "prerelease": false,
         "binary": true
       },
       "stable": {
-        "tag": "build-2c3c467",
+        "tag": "build-55514da",
         "prerelease": false,
         "binary": true
       },
-      "downloads": 7,
+      "downloads": 9,
       "stars": 0,
       "issues": 0,
       "license": null,
@@ -510,34 +510,35 @@
         "Python",
         "JavaScript",
         "CSS",
+        "PowerShell",
         "Batchfile"
       ],
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53143489785"
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/zeter1/ZeTer-Video-Translator/actions/runs/53205427322"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
         {
-          "title": "2027-01-01T00:06:41+03:00 — 2027.01.01.47 · Диагностика по видео, история сбоев и проверка восстановления",
+          "title": "2027-01-01T23:28:46+03:00 — 2027.01.01.49 · Хранение данных, проверка текста и контроль сборки Windows",
           "date": null,
-          "version": "2027.01.01.47",
-          "excerpt": "При нескольких переводах за сеанс одинаковые сообщения могли объединиться в одну карточку с данными разных роликов. В отчёте оставались паузы предыдущего видео. Поток предупреждений мог вытеснить первую ошибку из списка …"
+          "version": "2027.01.01.49",
+          "excerpt": "После замены EXE было трудно определить, где сохранились очередь, голоса и уже переведённые фразы. Пустая вкладка редактора дублировала проверку текста во время перевода. Отдельные окна выглядели иначе, чем основная прог…"
         },
         {
-          "title": "2026-12-31T23:28:52+03:00 — 2026.12.31.46 · Субтитры перевода и диагностика финальной сборки",
+          "title": "2027-01-01T17:02:17+03:00 — 2027.01.01.48 · Полный список импортируемых ответов и ограничение ожидания Edge TTS",
           "date": null,
-          "version": "2026.12.31.46",
-          "excerpt": "Нужен способ посмотреть перевод на самом видео, в том числе с исходной речью и музыкой. В журнале ожидание ответа от нейросети могло выглядеть как неудачная обработка 0/1. Показатель скорости записи видео принимали за ус…"
+          "version": "2027.01.01.48",
+          "excerpt": "При загрузке множества JSON окно подтверждения показывало только первые шесть записей. При нестабильной работе Edge TTS каждая реплика получала собственный долгий лимит восстановления, а журнал мог обещать автоматическую…"
         }
       ],
-      "version": "2027.01.01.47",
+      "version": "2027.01.01.49",
       "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/home.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/editor.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/light.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/voices.png"
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/home.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/editor.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/light.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/voices.png"
       ]
     },
     "ZeTer-Voice": {
@@ -685,7 +686,7 @@
       "ci": {
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/53143149041"
+        "url": "https://github.com/zeter1/zeter-screen-recorder/actions/runs/53143149101"
       },
       "changelog": "CHANGELOG.md",
       "entries": [
@@ -729,8 +730,8 @@
         "PowerShell"
       ],
       "ci": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/zeter1/zeter-video-editor/actions/runs/53143301811"
       },
       "changelog": "CHANGELOG.md",

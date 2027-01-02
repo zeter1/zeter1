@@ -168,13 +168,13 @@ It performs local speech recognition with Whisper or TinyASR, prepares tasks for
 
 <a href="https://github.com/zeter1/ZeTer-Video-Translator/blob/fdcc0461ada5574478ded9e76d1d588976b16f3b/docs/ARCHITECTURE.md">Technical review</a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/home.png" alt="ZeTer Video Translator - screenshot 1" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/home.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/home.png" alt="ZeTer Video Translator - screenshot 1" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/editor.png" alt="ZeTer Video Translator - screenshot 2" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/editor.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/editor.png" alt="ZeTer Video Translator - screenshot 2" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/light.png" alt="ZeTer Video Translator - screenshot 3" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/light.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/light.png" alt="ZeTer Video Translator - screenshot 3" width="100%"></a>
 
-<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/f4b7e271bc828143efa6ee0e31da8cf0235b5cbb/docs/screenshots/voices.png" alt="ZeTer Video Translator - screenshot 4" width="100%"></a>
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/voices.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Video-Translator/7f39f95005b22c288091e78916fa2db5b0738cac/docs/screenshots/voices.png" alt="ZeTer Video Translator - screenshot 4" width="100%"></a>
 
 ---
 
