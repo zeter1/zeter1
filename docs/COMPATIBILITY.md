@@ -110,3 +110,9 @@ Windows; сеть и доступность источников, Python тол�
 ## Быстрая самопроверка
 
 В Windows откройте «Диспетчер задач → Производительность» и проверьте CPU, RAM, GPU и свободное место. Для браузера проверьте JavaScript и WebGL; для AI сначала выполните короткий тест выбранной модели. Не используйте оценки потребления памяти другой модели как гарантированное требование.
+
+## ZeTer Audio Sync
+
+Windows; право записи и место для входных файлов и результата. Исходная версия: Python 3.13, NumPy, PySide6 Essentials, FFmpeg и FFprobe.
+
+[README](https://github.com/zeter1/ZeTer-Audio-Sync#readme) · [Releases](https://github.com/zeter1/ZeTer-Audio-Sync/releases)

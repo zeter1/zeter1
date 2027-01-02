@@ -546,6 +546,40 @@
         "en": "`Логи проблем/`: source, HTTP status, error category and parsing stage. Redact secret parameters."
       },
       "screenshot": null
+    },
+    {
+      "repo": "ZeTer-Audio-Sync",
+      "name": "ZeTer Audio Sync",
+      "kind": "desktop",
+      "category": "media",
+      "stack": "Python · PySide6 · NumPy · FFmpeg",
+      "reviewedSha": "ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4",
+      "source": "docs/PROJECT.md",
+      "diagram": {
+        "ru": [
+          "Видео и аудио",
+          "Поиск звуковых совпадений",
+          "Экспорт или копирование"
+        ],
+        "en": [
+          "Video and audio",
+          "Audio matching",
+          "Export or copy"
+        ]
+      },
+      "requirements": {
+        "ru": "Windows; право записи и место для входных файлов и результата. Исходная версия: Python 3.13, NumPy, PySide6 Essentials, FFmpeg и FFprobe.",
+        "en": "Windows; write access and disk space for input/output. Source version: Python 3.13, NumPy, PySide6 Essentials, FFmpeg and FFprobe."
+      },
+      "privacy": {
+        "ru": "Обработка локальная; оригиналы сохраняются. Не публикуйте базы состояния, записи и журналы.",
+        "en": "Local processing preserves original files. Do not publish state databases, recordings or logs."
+      },
+      "diagnostics": {
+        "ru": "Журнал в интерфейсе и «Логи проблем» рядом с EXE; укажите режим и этап ошибки, не передавайте личные пути.",
+        "en": "Use the in-app log and Логи проблем next to the executable; report the mode and failure stage without sharing private paths."
+      },
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png"
     }
   ]
 }

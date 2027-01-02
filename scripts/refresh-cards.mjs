@@ -16,7 +16,7 @@ async function pages(p){
 }
 const optional=async(fn,fallback=null)=>{try{return await fn()}catch(e){if(/budget|rate limit/i.test(e.message))throw e;return fallback}};
 const int=n=>Number.isInteger(n)&&n>=0?n:null;
-const imagePath=p=>/^(?:[^/]+\/)*(?:screenshots?|screen-shots|screen_shots)\/[^/]+(?:\/[^/]+)*\.(?:png|jpe?g|webp|gif)$/i.test(p)&&!/(?:thumb|placeholder|icon)/i.test(p);
+const imagePath=p=>/^(?:[^/]+\/)*(?:screenshots?|screen-shots|screen_shots|Скриншоты)\/[^/]+(?:\/[^/]+)*\.(?:png|jpe?g|webp|gif)$/i.test(p)&&!/(?:thumb|placeholder|icon)/i.test(p);
 const raw=(repo,sha,p)=>'https://raw.githubusercontent.com/zeter1/'+repo+'/'+sha+'/'+p.split('/').map(encodeURIComponent).join('/');
 const rows={};
 for(const name of scope){

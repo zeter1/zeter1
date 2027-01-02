@@ -3,7 +3,7 @@
 
 # ZeTer Engineering Dashboard
 
-Дата среза: **2027-01-02** · Каталог: 16
+Дата среза: **2027-01-02** · Каталог: 17
 
 Прочерк - данные неполны или недоступны. Общая сумма публикуется только при полном охвате нужной метрики.
 
@@ -55,6 +55,7 @@
 | [ZeTer Voice](https://github.com/zeter1/ZeTer-Voice) | 27 / 4 | 1 / 0 | 2 | 2 / 0 | 0 / 0 | 9 / 0 |
 | [ZeTer Video Downloader](https://github.com/zeter1/ZeTer-Video-Downloader) | 45 / 11 | 3 / 0 | 6 | 2 / 0 | 0 / 0 | 16 / 2 |
 | [ZeTer Media Converter](https://github.com/zeter1/ZeTer-Media-Converter) | 14 / 5 | 2 / 0 | 9 | 1 / 0 | 0 / 0 | 11 / 0 |
+| [ZeTer Audio Sync](https://github.com/zeter1/ZeTer-Audio-Sync) | 0 / 0 | 0 / 0 | 0 | 0 / 0 | 0 / 0 | 0 / 0 |
 | [Windows PC Locker](https://github.com/zeter1/Windows-PC-Locker) | 24 / 5 | 0 / 1 | 3 | 1 / 1 | 0 / 0 | 8 / 0 |
 | [Vacancy Parser Pro](https://github.com/zeter1/Vacancy-Parser-Pro) | 26 / 7 | 0 / 1 | 1 | 2 / 1 | 0 / 0 | 11 / 0 |
 
@@ -78,6 +79,7 @@
 | ZeTer Voice | 13 / 1 | 53 / 37 |
 | ZeTer Video Downloader | 23 / 2 | 89 / 39 |
 | ZeTer Media Converter | 2 / 2 | 39 / 23 |
+| ZeTer Audio Sync | 0 / 0 | 0 / 0 |
 | Windows PC Locker | 3 / 2 | 38 / 21 |
 | Vacancy Parser Pro | 0 / 0 | 38 / 22 |
 | Профиль zeter1 | 8 / 1 | 571 / 167 |
@@ -103,10 +105,11 @@
 | ZeTer Voice | 0 (6/7) | 13 (13/14) | 18 (29/30) | 28 (37/90) | 28 (37/365) |
 | ZeTer Video Downloader | 11 | 23 | 58 | 62 (38/90) | 62 (38/365) |
 | ZeTer Media Converter | 1 | 2 | 13 | 13 (38/90) | 13 (38/365) |
+| ZeTer Audio Sync | 0 | 0 (13/14) | 0 (13/30) | 0 (13/90) | 0 (13/365) |
 | Windows PC Locker | 3 | 3 | 14 | 22 (38/90) | 22 (38/365) |
 | Vacancy Parser Pro | 0 | 0 | 4 | 4 (38/90) | 4 (38/365) |
 | Профиль zeter1 | 2 | 8 | 37 | 37 (38/90) | 37 (38/365) |
-| Все проекты | 329 (6/7) | 605 (13/14) | 1017 (29/30) | 1240 (37/90) | 1240 (37/365) |
+| Все проекты | 329 (6/7) | 603 (12/14) | 603 (12/30) | 603 (12/90) | 603 (12/365) |
 
 ### Клоны по периодам
 
@@ -126,10 +129,11 @@
 | ZeTer Voice | 29 (6/7) | 51 (13/14) | 93 (29/30) | 111 (37/90) | 111 (37/365) |
 | ZeTer Video Downloader | 66 | 89 | 373 | 407 (38/90) | 407 (38/365) |
 | ZeTer Media Converter | 28 | 39 | 121 | 124 (38/90) | 124 (38/365) |
+| ZeTer Audio Sync | 0 | 0 (13/14) | 0 (13/30) | 0 (13/90) | 0 (13/365) |
 | Windows PC Locker | 32 | 38 | 89 | 92 (38/90) | 92 (38/365) |
 | Vacancy Parser Pro | 33 | 38 | 99 | 110 (38/90) | 110 (38/365) |
 | Профиль zeter1 | 460 | 571 | 795 | 808 (38/90) | 808 (38/365) |
-| Все проекты | 1695 (6/7) | 2151 (13/14) | 6192 (29/30) | 6765 (37/90) | 6765 (37/365) |
+| Все проекты | 1695 (6/7) | 2130 (12/14) | 2130 (12/30) | 2130 (12/90) | 2130 (12/365) |
 
 Дневные значения просмотров, клонов и их уникальных счётчиков доступны в [data/dashboard-traffic.json](../data/dashboard-traffic.json).
 
@@ -151,6 +155,7 @@
 | ZeTer Voice | 66.5% (5929/8916) | 52.2% (1456/2790) | - | 2027-01-01 | [`2f66d46ab125`](https://github.com/zeter1/ZeTer-Voice/actions/runs/53143175983) |
 | ZeTer Video Downloader | - | - | - | - | - |
 | ZeTer Media Converter | 17.1% (708/4145) | 1.9% (23/1226) | - | 2027-01-01 | [`83522f6f276f`](https://github.com/zeter1/ZeTer-Media-Converter/actions/runs/53143306364) |
+| ZeTer Audio Sync | - | - | - | - | - |
 | Windows PC Locker | 27.7% (247/891) | 12.1% (26/214) | - | 2027-01-01 | [`f2fa6d7aa65c`](https://github.com/zeter1/Windows-PC-Locker/actions/runs/53143237212) |
 | Vacancy Parser Pro | 53.6% (1758/3281) | 44.9% (590/1314) | - | 2027-01-01 | [`b78437f1bb14`](https://github.com/zeter1/Vacancy-Parser-Pro/actions/runs/53143180195) |
 
@@ -482,20 +487,20 @@
 | Язык | Байты |
 | --- | ---: |
 | JavaScript | 16311797 |
-| Python | 11440769 |
+| Python | 11586902 |
 | TypeScript | 1431039 |
 | CSS | 981590 |
 | Rust | 819811 |
 | HTML | 369246 |
 | PowerShell | 73860 |
-| Batchfile | 41716 |
+| Batchfile | 41984 |
 | Shell | 3292 |
 
 ## История наблюдений
 
 | Дата UTC | Проекты | Звёзды | Форки | Подписчики | Коммиты | Скачивания | Релизы | Просмотры 14д | Клоны 14д | PR объединены | Issues открыты | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2027-01-02 | 16 | 1 | 1 | 0 | 2078 | 50 | 14 | 710 | 2724 | 602 | 1 | 545 / 87 |
+| 2027-01-02 | 17 | 1 | 1 | 0 | 2078 | 50 | 14 | 710 | 2724 | 602 | 1 | 545 / 87 |
 | 2027-01-01 | 16 | 1 | 1 | 0 | 2030 | 48 | 14 | 621 | 2301 | 600 | 1 | 489 / 72 |
 | 2026-12-31 | 16 | 1 | 1 | 0 | 1966 | 52 | 15 | 603 | 2165 | 600 | 1 | 415 / 69 |
 | 2026-12-30 | 16 | 1 | 1 | 0 | 1948 | 45 | 14 | 496 | 1983 | 600 | 1 | 407 / 65 |

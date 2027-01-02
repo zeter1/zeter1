@@ -34,6 +34,7 @@ Choose an action to jump to the project description below.
 - [Convert text to speech](#zeter-voice) - ZeTer Voice
 - [Download media](#zeter-video-downloader) - ZeTer Video Downloader
 - [Convert and merge media](#zeter-media-converter) - ZeTer Media Converter
+- [Synchronize video and audio](#zeter-audio-sync) - ZeTer Audio Sync
 - [Configure PC lock and sleep](#windows-pc-locker) - Windows PC Locker
 - [Find and filter jobs](#vacancy-parser-pro) - Vacancy Parser Pro
 
@@ -108,6 +109,14 @@ It supports automatic discovery of files in folders, processing queues, splittin
 Windows 10/11 x64; video to MP3 and merge into MP4 using FFmpeg. Check free disk space and write permissions.
 
 [Builds and releases](https://github.com/zeter1/ZeTer-Media-Converter/releases) · [Guide and requirements](https://github.com/zeter1/ZeTer-Media-Converter#readme) · [What's new](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md)
+
+### ZeTer Audio Sync
+
+Windows; write access and disk space for input/output. Source version: Python 3.13, NumPy, PySide6 Essentials, FFmpeg and FFprobe.
+
+Choose a mode and folders, find matches or organize recordings. Check the timeline and output.
+
+[README](https://github.com/zeter1/ZeTer-Audio-Sync/blob/main/README_EN.md) · [Releases](https://github.com/zeter1/ZeTer-Audio-Sync/releases)
 
 ## AI & speech
 

@@ -110,3 +110,9 @@ Windows; network and source availability, Python for source use per guide.
 ## Quick self-check
 
 In Windows, open Task Manager → Performance and check CPU, RAM, GPU and available disk space. For browsers check JavaScript and WebGL; for AI first run a small test with the selected model. Do not treat another model's memory estimates as guaranteed requirements.
+
+## ZeTer Audio Sync
+
+Windows; write access and disk space for input/output. Source version: Python 3.13, NumPy, PySide6 Essentials, FFmpeg and FFprobe.
+
+[README](https://github.com/zeter1/ZeTer-Audio-Sync#readme) · [Releases](https://github.com/zeter1/ZeTer-Audio-Sync/releases)

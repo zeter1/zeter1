@@ -34,6 +34,7 @@
 - [Озвучить текст](#zeter-voice) - ZeTer Voice
 - [Скачать медиа](#zeter-video-downloader) - ZeTer Video Downloader
 - [Конвертировать и объединять медиа](#zeter-media-converter) - ZeTer Media Converter
+- [Синхронизировать видео и звук](#zeter-audio-sync) - ZeTer Audio Sync
 - [Настроить блокировку и сон ПК](#windows-pc-locker) - Windows PC Locker
 - [Искать и фильтровать вакансии](#vacancy-parser-pro) - Vacancy Parser Pro
 
@@ -108,6 +109,14 @@
 Windows 10/11 x64; видео в MP3 и объединение видео в MP4 через FFmpeg. Следите за свободным местом и правом записи.
 
 [Сборки и релизы](https://github.com/zeter1/ZeTer-Media-Converter/releases) · [Инструкция и требования](https://github.com/zeter1/ZeTer-Media-Converter#readme) · [Что нового](https://github.com/zeter1/ZeTer-Media-Converter/blob/main/CHANGELOG.md)
+
+### ZeTer Audio Sync
+
+Windows; право записи и место для входных файлов и результата. Исходная версия: Python 3.13, NumPy, PySide6 Essentials, FFmpeg и FFprobe.
+
+Выберите режим, укажите папки и найдите совпадения или запустите раскладку. Проверьте шкалу и результат.
+
+[README](https://github.com/zeter1/ZeTer-Audio-Sync#readme) · [Releases](https://github.com/zeter1/ZeTer-Audio-Sync/releases)
 
 ## AI и речь
 

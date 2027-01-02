@@ -51,3 +51,5 @@ Plans are not deadline promises. Status reflects published sources; absence of a
 - **Windows PC Locker:** [Issues](https://github.com/zeter1/Windows-PC-Locker/issues) · [CHANGELOG](https://github.com/zeter1/Windows-PC-Locker/blob/main/CHANGELOG.md) · [README](https://github.com/zeter1/Windows-PC-Locker#readme)
 
 - **Vacancy Parser Pro:** [Issues](https://github.com/zeter1/Vacancy-Parser-Pro/issues) · [CHANGELOG](https://github.com/zeter1/Vacancy-Parser-Pro/blob/main/CHANGELOG.md) · [README](https://github.com/zeter1/Vacancy-Parser-Pro#readme)
+
+- **ZeTer Audio Sync:** [Issues](https://github.com/zeter1/ZeTer-Audio-Sync/issues) · [CHANGELOG](https://github.com/zeter1/ZeTer-Audio-Sync/blob/main/CHANGELOG.md) · [README](https://github.com/zeter1/ZeTer-Audio-Sync#readme)

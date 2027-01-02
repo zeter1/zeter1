@@ -17,12 +17,13 @@
 ```mermaid
 flowchart TD
   Z["ZeTer"]
-  Z --> media["Graphics and media (5)"]
+  Z --> media["Graphics and media (6)"]
   media --> media0["ZeTer Photo Editor"]
   media --> media1["Zeter Video Editor"]
   media --> media2["ZeTer Screen Recorder"]
   media --> media3["ZeTer Video Downloader"]
   media --> media4["ZeTer Media Converter"]
+  media --> media5["ZeTer Audio Sync"]
   Z --> speech["AI and speech (3)"]
   speech --> speech0["ZeTer Video Translator"]
   speech --> speech1["ZeTer VoiceFlow"]
@@ -98,6 +99,14 @@ Windows 10/11 x64; video to MP3 and merge into MP4 using FFmpeg. Check free disk
 **What to inspect:** FFmpeg/FFprobe, processing lifecycle, integrity checks and output diagnostics.
 
 [Technical material](https://github.com/zeter1/ZeTer-Media-Converter/blob/4a9f9af710dd70c3bd05ca47688e616ac35f6da5/docs/ARCHITECTURE.md)
+
+### [ZeTer Audio Sync](https://github.com/zeter1/ZeTer-Audio-Sync)
+
+A Windows application for automatic synchronization of video with separately recorded audio. Detects audio matches and offsets, replaces camera audio with external recordings, and falls back to camera audio during gaps.
+
+A separate mode organizes copies of matching videos and recordings into folders while preserving originals. Includes batch processing, an audio timeline and local state storage.
+
+[README](https://github.com/zeter1/ZeTer-Audio-Sync/blob/main/README_EN.md) · [Releases](https://github.com/zeter1/ZeTer-Audio-Sync/releases)
 
 ## AI & speech
 

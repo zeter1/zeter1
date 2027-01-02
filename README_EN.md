@@ -150,6 +150,30 @@ It supports automatic discovery of files in folders, processing queues, splittin
 
 <br><br><br>
 
+---
+
+#### <a href="https://github.com/zeter1/ZeTer-Audio-Sync">ZeTer Audio Sync</a>
+
+A Windows application for automatic synchronization of video with separately recorded audio. Detects audio matches and offsets, replaces camera audio with external recordings, and falls back to camera audio during gaps.
+
+A separate mode organizes copies of matching videos and recordings into folders while preserving originals. Includes batch processing, an audio timeline and local state storage.
+
+<a href="https://github.com/zeter1/ZeTer-Audio-Sync/releases"><img alt="Download" src="https://img.shields.io/badge/Download-22863a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Audio-Sync/blob/main/CHANGELOG.md"><img alt="What's new" src="https://img.shields.io/badge/What's%20new-0969da?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Audio-Sync"><img alt="Repository" src="https://img.shields.io/badge/Repository-59636e?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Audio-Sync#readme"><img alt="Guide" src="https://img.shields.io/badge/Guide-59636e?style=for-the-badge&amp;logoColor=white"></a> <a href="https://github.com/zeter1/ZeTer-Audio-Sync/issues"><img alt="Report issue" src="https://img.shields.io/badge/Report%20issue-59636e?style=for-the-badge&amp;logoColor=white"></a>
+
+**Platform:** Windows
+
+**Technologies:** Python · PySide6 · NumPy · FFmpeg
+
+<a href="https://github.com/zeter1/ZeTer-Audio-Sync/blob/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/docs/PROJECT.md">Technical review</a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png" alt="ZeTer Audio Sync - screenshot 1" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png"><img src="https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png" alt="ZeTer Audio Sync - screenshot 2" width="100%"></a>
+
+---
+
+<br><br><br>
+
 ### AI & speech
 
 ---

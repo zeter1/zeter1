@@ -252,3 +252,12 @@ flowchart TD
 **Стек:** Python · Tkinter · Excel
 
 [Источник на проверенной ревизии](https://github.com/zeter1/Vacancy-Parser-Pro/blob/86daac5d0c3f35d2faa164fba939ea137be4fe43/job_scraper.py) · [Исходники](https://github.com/zeter1/Vacancy-Parser-Pro/tree/86daac5d0c3f35d2faa164fba939ea137be4fe43) · [Actions](https://github.com/zeter1/Vacancy-Parser-Pro/actions)
+
+## ZeTer Audio Sync
+
+```mermaid
+flowchart LR
+  A["Видео и аудио"] --> B["Поиск совпадений"] --> C["Экспорт или копирование"]
+```
+
+[Source](https://github.com/zeter1/ZeTer-Audio-Sync/blob/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/docs/PROJECT.md)

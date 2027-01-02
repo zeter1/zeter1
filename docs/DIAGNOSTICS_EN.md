@@ -118,3 +118,9 @@ Report location, event, graphics, FPS, browser, GPU, sequence and available diag
 **Translation archive rejected:** match task and response, segment identifiers and format; re-export missing parts per README.
 
 **WebGL fails to start:** check supported browser, acceleration, console and CDN access if required.
+
+## ZeTer Audio Sync
+
+Use the in-app log and Логи проблем next to the executable; report the mode and failure stage without sharing private paths.
+
+[README](https://github.com/zeter1/ZeTer-Audio-Sync#readme) · [Issues](https://github.com/zeter1/ZeTer-Audio-Sync/issues)

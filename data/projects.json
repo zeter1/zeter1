@@ -205,6 +205,22 @@
       "kind": "desktop"
     },
     {
+      "repo": "ZeTer-Audio-Sync",
+      "name": "ZeTer Audio Sync",
+      "category": "media",
+      "stack": "Python · PySide6 · NumPy · FFmpeg",
+      "ru": "Программа для автоматической синхронизации видео со звуком внешнего микрофона или диктофона. Находит звуковые совпадения, рассчитывает временные сдвиги и заменяет звук камеры. При отсутствии внешнего сигнала сохраняет звук камеры.\n\nВ отдельном режиме группирует копии видео и соответствующих аудиозаписей по папкам, сохраняя оригиналы. Поддерживает пакетную обработку, шкалу звука и локальное хранение состояния.",
+      "en": "A Windows application for automatic synchronization of video with separately recorded audio. Detects audio matches and offsets, replaces camera audio with external recordings, and falls back to camera audio during gaps.\n\nA separate mode organizes copies of matching videos and recordings into folders while preserving originals. Includes batch processing, an audio timeline and local state storage.",
+      "demo": "",
+      "screenshot": "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png"
+      ],
+      "evidence": "https://github.com/zeter1/ZeTer-Audio-Sync/blob/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/docs/PROJECT.md",
+      "kind": "desktop"
+    },
+    {
       "repo": "Windows-PC-Locker",
       "name": "Windows PC Locker",
       "category": "systems",
