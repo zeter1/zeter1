@@ -306,6 +306,33 @@
         "https://raw.githubusercontent.com/zeter1/ZAP-ZONE/3412c66dc61fc3bb5f2d5b0bec4a529a862f28a1/docs/screenshots/05-smoke-firefight.jpg"
       ]
     },
+    "ZeTer-Audio-Sync": {
+      "sha": "ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4",
+      "branch": "main",
+      "main": true,
+      "updated": "2027-01-02T09:03:51Z",
+      "archived": false,
+      "hasIssues": true,
+      "releaseKnown": true,
+      "latest": null,
+      "stable": null,
+      "downloads": 0,
+      "stars": 0,
+      "issues": 0,
+      "license": null,
+      "languages": [
+        "Python",
+        "Batchfile"
+      ],
+      "ci": null,
+      "changelog": "CHANGELOG.md",
+      "entries": [],
+      "version": null,
+      "screenshots": [
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png",
+        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png"
+      ]
+    },
     "ZeTer-Media-Converter": {
       "sha": "83522f6f276f5f84a4431c88c22de416452af4a3",
       "branch": "main",
@@ -751,33 +778,6 @@
       ],
       "version": "0.1.0-alpha.59",
       "screenshots": []
-    },
-    "ZeTer-Audio-Sync": {
-      "sha": "ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4",
-      "branch": "main",
-      "main": true,
-      "updated": "2027-01-02T09:03:51Z",
-      "archived": false,
-      "hasIssues": true,
-      "releaseKnown": true,
-      "latest": null,
-      "stable": null,
-      "downloads": 0,
-      "stars": 0,
-      "issues": 0,
-      "license": null,
-      "languages": [
-        "Python",
-        "Batchfile"
-      ],
-      "ci": null,
-      "changelog": "CHANGELOG.md",
-      "version": null,
-      "entries": [],
-      "screenshots": [
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/01-getting-started.png",
-        "https://raw.githubusercontent.com/zeter1/ZeTer-Audio-Sync/ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/02-audio-sync.png"
-      ]
     }
   }
 }

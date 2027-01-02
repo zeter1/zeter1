@@ -27,10 +27,10 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 | Closed unmerged PRs | 10 |
 | Open issues | 1 |
 | Closed issues | 3 |
-| Successful CI (30 days) | 545 |
+| Successful CI (30 days) | 549 |
 | Failed CI (30 days) | 87 |
 | Other completed CI (30 days) | 101 |
-| CI success rate | 86.2% |
+| CI success rate | 86.3% |
 | Views (14 days) | 710 |
 | Clones (14 days) | 2724 |
 | Followers | 0 |
@@ -41,7 +41,7 @@ A dash means incomplete or unavailable data. Aggregates are published only when 
 
 | Project | Commits total / 30d | Releases / pre | Downloads | PR merged / open | Issues open / closed | CI success / failure |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 992 / 41 | 0 / 0 | 0 | 442 / 9 | 0 / 2 | 166 / 10 |
+| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 992 / 41 | 0 / 0 | 0 | 442 / 9 | 0 / 2 | 170 / 10 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 258 / 4 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 12 / 11 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 63 / 18 | 2 / 0 | 5 | 5 / 1 | 0 / 0 | 24 / 2 |
 | [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 186 / 152 | 1 / 0 | 9 | 6 / 0 | 0 / 0 | 208 / 47 |
@@ -500,7 +500,7 @@ Daily views, clones and their unique counters are available in [data/dashboard-t
 
 | UTC date | Projects | Stars | Forks | Followers | Commits | Downloads | Releases | Views 14d | Clones 14d | Merged PRs | Open issues | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2027-01-02 | 17 | 1 | 1 | 0 | 2078 | 50 | 14 | 710 | 2724 | 602 | 1 | 545 / 87 |
+| 2027-01-02 | 17 | 1 | 1 | 0 | 2078 | 50 | 14 | 710 | 2724 | 602 | 1 | 549 / 87 |
 | 2027-01-01 | 16 | 1 | 1 | 0 | 2030 | 48 | 14 | 621 | 2301 | 600 | 1 | 489 / 72 |
 | 2026-12-31 | 16 | 1 | 1 | 0 | 1966 | 52 | 15 | 603 | 2165 | 600 | 1 | 415 / 69 |
 | 2026-12-30 | 16 | 1 | 1 | 0 | 1948 | 45 | 14 | 496 | 1983 | 600 | 1 | 407 / 65 |
@@ -542,3 +542,6 @@ History is real daily observations only; removed releases and rewritten history 
 - ZeTer VoiceFlow: coverage: no supported exact-head coverage artifact
 - Forest Hunter: coverage: no supported exact-head coverage artifact
 - ZeTer Video Downloader: coverage: no supported exact-head coverage artifact
+- ZeTer Audio Sync: traffic views: HTTP 403
+- ZeTer Audio Sync: traffic clones: HTTP 403
+- ZeTer Audio Sync: coverage: no supported exact-head coverage artifact

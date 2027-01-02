@@ -1442,6 +1442,10 @@
       ]
     ]
   },
+  "ZeTer-Audio-Sync": {
+    "sha": "ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4",
+    "rows": []
+  },
   "ZeTer-Media-Converter": {
     "sha": "83522f6f276f5f84a4431c88c22de416452af4a3",
     "rows": [
@@ -8390,9 +8394,5 @@
         "2026-09-25"
       ]
     ]
-  },
-  "ZeTer-Audio-Sync": {
-    "sha": "ae4a9d8a340c13dcdb2f98d66029e1f8636a19f4",
-    "rows": []
   }
 }

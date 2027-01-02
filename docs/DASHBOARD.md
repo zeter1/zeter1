@@ -27,10 +27,10 @@
 | Закрытые без merge PR | 10 |
 | Открытые Issues | 1 |
 | Закрытые Issues | 3 |
-| Успешные CI (30 дней) | 545 |
+| Успешные CI (30 дней) | 549 |
 | Ошибочные CI (30 дней) | 87 |
 | Прочие завершённые CI (30 дней) | 101 |
-| Доля успешных CI | 86.2% |
+| Доля успешных CI | 86.3% |
 | Просмотры (14 дней) | 710 |
 | Клонирования (14 дней) | 2724 |
 | Подписчики | 0 |
@@ -41,7 +41,7 @@
 
 | Проект | Коммиты всего / 30д | Релизы / предрелизы | Скачивания | PR merged / open | Issues open / closed | CI success / failure |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 992 / 41 | 0 / 0 | 0 | 442 / 9 | 0 / 2 | 166 / 10 |
+| [ZeTer Photo Editor](https://github.com/zeter1/ZeTer-Photo-Editor) | 992 / 41 | 0 / 0 | 0 | 442 / 9 | 0 / 2 | 170 / 10 |
 | [Zeter Video Editor](https://github.com/zeter1/zeter-video-editor) | 258 / 4 | 0 / 0 | 0 | 89 / 34 | 1 / 1 | 12 / 11 |
 | [ZeTer Screen Recorder](https://github.com/zeter1/zeter-screen-recorder) | 63 / 18 | 2 / 0 | 5 | 5 / 1 | 0 / 0 | 24 / 2 |
 | [ZeTer Video Translator](https://github.com/zeter1/ZeTer-Video-Translator) | 186 / 152 | 1 / 0 | 9 | 6 / 0 | 0 / 0 | 208 / 47 |
@@ -500,7 +500,7 @@
 
 | Дата UTC | Проекты | Звёзды | Форки | Подписчики | Коммиты | Скачивания | Релизы | Просмотры 14д | Клоны 14д | PR объединены | Issues открыты | CI ✓ / ✗ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2027-01-02 | 17 | 1 | 1 | 0 | 2078 | 50 | 14 | 710 | 2724 | 602 | 1 | 545 / 87 |
+| 2027-01-02 | 17 | 1 | 1 | 0 | 2078 | 50 | 14 | 710 | 2724 | 602 | 1 | 549 / 87 |
 | 2027-01-01 | 16 | 1 | 1 | 0 | 2030 | 48 | 14 | 621 | 2301 | 600 | 1 | 489 / 72 |
 | 2026-12-31 | 16 | 1 | 1 | 0 | 1966 | 52 | 15 | 603 | 2165 | 600 | 1 | 415 / 69 |
 | 2026-12-30 | 16 | 1 | 1 | 0 | 1948 | 45 | 14 | 496 | 1983 | 600 | 1 | 407 / 65 |
@@ -542,3 +542,6 @@
 - ZeTer VoiceFlow: coverage: no supported exact-head coverage artifact
 - Forest Hunter: coverage: no supported exact-head coverage artifact
 - ZeTer Video Downloader: coverage: no supported exact-head coverage artifact
+- ZeTer Audio Sync: traffic views: HTTP 403
+- ZeTer Audio Sync: traffic clones: HTTP 403
+- ZeTer Audio Sync: coverage: no supported exact-head coverage artifact
